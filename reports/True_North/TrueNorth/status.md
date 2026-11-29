@@ -663,7 +663,7 @@
 *  [Immersive Diseases-158221-1-2-1757428758.7z](https://www.nexusmods.com/skyrimspecialedition/mods/158221/?tab=files&file_id=664041)
 *  [Immersive Equipment Displays for 1.6.629 and newer-62001-1-7-4-1702213373.zip](https://www.nexusmods.com/skyrimspecialedition/mods/62001/?tab=files&file_id=450465)
 *  [Immersive Equipping Animations-77187-2-02-1706587191.zip](https://www.nexusmods.com/skyrimspecialedition/mods/77187/?tab=files&file_id=466153)
-*  [Immersive Fires (SKSE) 178989 3 2026-11-28T23-35Z 4t2yDurf3.zip](https://www.nexusmods.com/skyrimspecialedition/mods/178989/?tab=files&file_id=846778)
+*  [Immersive Fires (SKSE) 178989 4 2026-11-29T15-59Z s6Og04HiU.zip](https://www.nexusmods.com/skyrimspecialedition/mods/178989/?tab=files&file_id=847204)
 *  [Immersive Illusion Spells-142357-1-3-1-1780220782.rar](https://www.nexusmods.com/skyrimspecialedition/mods/142357/?tab=files&file_id=758170)
 *  [Immersive Interactions - Animated Actions-47670-1-78-1724933859.zip](https://www.nexusmods.com/skyrimspecialedition/mods/47670/?tab=files&file_id=536423)
 *  [Immersive Patrols (Main)-718-3-0b-1710611172.zip](https://www.nexusmods.com/skyrimspecialedition/mods/718/?tab=files&file_id=481214)
@@ -798,7 +798,7 @@
 *  [Markarth Exterior 01 - River Water Fix - ESP-49696-0-1-1620582029.7z](https://www.nexusmods.com/skyrimspecialedition/mods/49696/?tab=files&file_id=202557)
 *  [MaxsuBlockOverhaul-V0.24a.7z](https://github.com/max-su-2019/MaxuBlockOverhaul/releases/download/v0.24/MaxsuBlockOverhaul-V0.24a.7z)
 *  [MCM Helper-53000-1-6-2-1777219181.7z](https://www.nexusmods.com/skyrimspecialedition/mods/53000/?tab=files&file_id=746161)
-*  [MCM Memory 189722 1.5.0 2026-09-14T20-05Z oPpNfUCGr.7z](https://www.nexusmods.com/skyrimspecialedition/mods/189722/?tab=files&file_id=805237)
+*  [MCM Memory 189722 1.6.1 2026-11-29T15-35Z OyYrP2CKf.7z](https://www.nexusmods.com/skyrimspecialedition/mods/189722/?tab=files&file_id=847178)
 *  [Meditation Stone - Exchange Souls For Perks-97490-1-0-1726761356.zip](https://www.nexusmods.com/skyrimspecialedition/mods/97490/?tab=files&file_id=543876)
 *  [Medium.7z](https://www.nexusmods.com/skyrimspecialedition/mods/182638/?tab=files&file_id=763866)
 *  Medium.ini
