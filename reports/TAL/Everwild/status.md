@@ -4,7 +4,7 @@
 ### Invalid (0)
 ### Updated (0)
 ### Mirrored (0)
-### Valid (472)
+### Valid (406)
 *  [1 - DynDOLOD DLL SE - Scripts-57264-2-82-9-1714234014.7z](https://www.nexusmods.com/skyrimspecialedition/mods/57264/?tab=files&file_id=495330)
 *  [1. Majestic Mountains Main File-11052-4-02-1665910537.7z](https://www.nexusmods.com/skyrimspecialedition/mods/11052/?tab=files&file_id=324452)
 *  [1.7.6 HotFix-51874-1-1778098632.zip](https://www.nexusmods.com/skyrimspecialedition/mods/51874/?tab=files&file_id=749437)
@@ -60,7 +60,6 @@
 *  [Bijin NPCs SE 1.2.1-11287-1-2-1.7z](https://www.nexusmods.com/skyrimspecialedition/mods/11287/?tab=files&file_id=30612)
 *  [Bijin Warmaidens SE v3.1.3-1825-3-1-3.7z](https://www.nexusmods.com/skyrimspecialedition/mods/1825/?tab=files&file_id=22452)
 *  [Bijin Wives SE 1.1.2-11247-1-1-2.7z](https://www.nexusmods.com/skyrimspecialedition/mods/11247/?tab=files&file_id=30461)
-*  bink2w64.dll
 *  [BiR Remiel Replacer-85734-1-2-0-1686038880.7z](https://www.nexusmods.com/skyrimspecialedition/mods/85734/?tab=files&file_id=395505)
 *  [Bug Fixes SSE Anniversary (1.7.99.0 And Later) 33261 10 2026-08-26T15-32Z 31i7Iogpd.zip](https://www.nexusmods.com/skyrimspecialedition/mods/33261/?tab=files&file_id=795428)
 *  [Caliente's Vanilla Outfits - v2.1.1-12273-2-1-1.7z](https://www.nexusmods.com/skyrim/mods/12273/?tab=files&file_id=1000164617)
@@ -88,15 +87,12 @@
 *  [COTN Winterhold Patch Collection-40181-2-17-1747801579.7z](https://www.nexusmods.com/skyrimspecialedition/mods/40181/?tab=files&file_id=629416)
 *  [Crafting Categories for SkyUI 81409 1.2.0 2026-08-27T13-29Z xDLPwGadv.7z](https://www.nexusmods.com/skyrimspecialedition/mods/81409/?tab=files&file_id=795909)
 *  [CrashLogger 59818 1.27.0 2026-10-25T06-21Z 31i7IoqRd.7z](https://www.nexusmods.com/skyrimspecialedition/mods/59818/?tab=files&file_id=825684)
-*  CreationKit.exe
-*  CreationKit.ini
 *  [Crows and Ravens (SE-AE)-98555-1-1692315713.rar](https://www.nexusmods.com/skyrimspecialedition/mods/98555/?tab=files&file_id=418076)
 *  [Cult of the World Eater (SPID) 1.3-83274-1-3-1674852111.zip](https://www.nexusmods.com/skyrimspecialedition/mods/83274/?tab=files&file_id=353643)
 *  [Dac0da v110b 134405 1.1.0.b 2026-07-23T22-28Z vlGiB91Xa.rar](https://www.nexusmods.com/skyrimspecialedition/mods/134405/?tab=files&file_id=780410)
 *  [DarkenD 1.4 SSE-10423-1-4.rar](https://www.nexusmods.com/skyrimspecialedition/mods/10423/?tab=files&file_id=44256)
 *  [DBArmorSE-57539-1-1635271446.7z](https://www.nexusmods.com/skyrimspecialedition/mods/57539/?tab=files&file_id=237218)
 *  [Deadly Dragons 23723 7.3.2 2026-10-31T03-36Z pQ0AZ3pY2.7z](https://www.nexusmods.com/skyrimspecialedition/mods/23723/?tab=files&file_id=829448)
-*  Debug.log
 *  [DiskCacheEnabler-1.2-100975-1-2-1705561431.zip](https://www.nexusmods.com/skyrimspecialedition/mods/100975/?tab=files&file_id=462516)
 *  [Dovahkiin Dogs-40885-4-06102021-1623391418.zip](https://www.nexusmods.com/skyrimspecialedition/mods/40885/?tab=files&file_id=208562)
 *  [Dyn FNIS AA functions 175362 3.1.1 2026-09-28T18-50Z tSBIcE4vV.zip](https://www.nexusmods.com/skyrimspecialedition/mods/175362/?tab=files&file_id=811875)
@@ -164,8 +160,6 @@
 *  [Fishing Extension Framework 139626 1.0.1 2026-07-28T08-57Z IoFlhf1co.zip](https://www.nexusmods.com/skyrimspecialedition/mods/139626/?tab=files&file_id=782372)
 *  [Fix for Ogre Club-12680-v7-0-2-1631273076.7z](https://www.nexusmods.com/skyrimspecialedition/mods/12680/?tab=files&file_id=227379)
 *  [Flora Respawn Fix SSE - 2.1.3.zip-13186-2-1-3.zip](https://www.nexusmods.com/skyrimspecialedition/mods/13186/?tab=files&file_id=37491)
-*  flowchartx32.dll
-*  flowchartx64.dll
 *  [FSMP 4.1.1 57339 4.1.1 2026-08-26T19-57Z izKcFpr1Z.zip](https://www.nexusmods.com/skyrimspecialedition/mods/57339/?tab=files&file_id=795580)
 *  [Fuz Ro D'Oh 15109 2.6 2026-10-04T11-17Z eVtX7JAFs.7z](https://www.nexusmods.com/skyrimspecialedition/mods/15109/?tab=files&file_id=814513)
 *  [FYX - Smooth Wells - Water in Wells-66715-1-0-5-1653925402.7z](https://www.nexusmods.com/skyrimspecialedition/mods/66715/?tab=files&file_id=287682)
@@ -182,7 +176,6 @@
 *  [High-Res skin for CBBE-11287-1-2-1.7z](https://www.nexusmods.com/skyrimspecialedition/mods/11287/?tab=files&file_id=30614)
 *  [High-res skin textures for CBBE-1825-3-1-2.7z](https://www.nexusmods.com/skyrimspecialedition/mods/1825/?tab=files&file_id=22211)
 *  [High-resolution skin textures for CBBE-11247-1-1-2.7z](https://www.nexusmods.com/skyrimspecialedition/mods/11247/?tab=files&file_id=30462)
-*  High.ini
 *  [Honed Metal - Additional Materials-35204-1-0-0-1587916376.7z](https://www.nexusmods.com/skyrimspecialedition/mods/35204/?tab=files&file_id=136423)
 *  [Honed Metal 61015 1.27 2026-10-01T01-54Z QRde31p4G.7z](https://www.nexusmods.com/skyrimspecialedition/mods/61015/?tab=files&file_id=812923)
 *  [hummingbirds (SE-AE) v1-78759-1-1668432395.rar](https://www.nexusmods.com/skyrimspecialedition/mods/78759/?tab=files&file_id=331784)
@@ -204,7 +197,6 @@
 *  [Imperious 7.28.0-1315-7-28-0-1631877097.zip](https://www.nexusmods.com/skyrimspecialedition/mods/1315/?tab=files&file_id=228927)
 *  [Inigo - Bloodchill Manor Patch-58317-1-0-0-1636738152.7z](https://www.nexusmods.com/skyrimspecialedition/mods/58317/?tab=files&file_id=240839)
 *  [INIGO_V2.4C SE-1461-2-4C.7z](https://www.nexusmods.com/skyrimspecialedition/mods/1461/?tab=files&file_id=10496)
-*  installscript.vdf
 *  [Interesting NPCs - 4.5 to 4.54 Update-29194-4-54-1681353795.zip](https://www.nexusmods.com/skyrimspecialedition/mods/29194/?tab=files&file_id=377786)
 *  [Interesting NPCs 3DNPC-29194-4-5-1660791732.7z](https://www.nexusmods.com/skyrimspecialedition/mods/29194/?tab=files&file_id=308366)
 *  [Inventory Interface Information Injector (SE) 85702 1.1.1 2026-08-28T16-24Z JrECN23ds.7z](https://www.nexusmods.com/skyrimspecialedition/mods/85702/?tab=files&file_id=796498)
@@ -266,18 +258,8 @@
 *  [Leak Fix (1.2.0) 169302 1.2.0 2026-09-10T16-20Z s6Og0dLf1.7z](https://www.nexusmods.com/skyrimspecialedition/mods/169302/?tab=files&file_id=803370)
 *  [Legacy of the Dragonborn Patches (Official) 30980 6.10.10 2026-09-27T17-52Z oPpNfUSv6.7z](https://www.nexusmods.com/skyrimspecialedition/mods/30980/?tab=files&file_id=811375)
 *  [LegacyoftheDragonborn 11802 6.11.0 2026-10-27T21-06Z Ae46W7AWq.7z](https://www.nexusmods.com/skyrimspecialedition/mods/11802/?tab=files&file_id=827339)
-*  lex_accent.tlx
-*  lex_ssceam.tlx
-*  lex_ssceam2.clx
-*  lex_sscebr.tlx
-*  lex_sscebr2.clx
-*  lex_ssceca2.clx
-*  lex_tech.tlx
-*  lex_User_correct.tlx
-*  lex_User_userdic.tlx
 *  [Light Refracting Glass Armors and Weapons-4899-1-2-7b-1655523724.7z](https://www.nexusmods.com/skyrimspecialedition/mods/4899/?tab=files&file_id=291939)
 *  [LORKHAN - Soundtrack Replacer-115096-1-0-1711479257.zip](https://www.nexusmods.com/skyrimspecialedition/mods/115096/?tab=files&file_id=484391)
-*  Low.ini
 *  [Lucien - Anniversary Edition - All-In-One Creation Club Patch-20035-1-6-3a-1656001522.rar](https://www.nexusmods.com/skyrimspecialedition/mods/20035/?tab=files&file_id=293450)
 *  [Lucien - Moonpath to Elsweyr Patch-20035-1-0-0.rar](https://www.nexusmods.com/skyrimspecialedition/mods/20035/?tab=files&file_id=67131)
 *  [Lucien 20035 1.7.2 2026-06-30T22-11Z uhRBKsylB.zip](https://www.nexusmods.com/skyrimspecialedition/mods/20035/?tab=files&file_id=770173)
@@ -285,7 +267,6 @@
 *  [MagelightUI 1.9.3 193303 1.9.3 2026-11-18T01-21Z 6XybdtXpD.zip](https://www.nexusmods.com/skyrimspecialedition/mods/193303/?tab=files&file_id=840717)
 *  [MCM Helper 53000 1.6.3 2026-08-26T18-07Z kATsMWjPO.7z](https://www.nexusmods.com/skyrimspecialedition/mods/53000/?tab=files&file_id=795510)
 *  [Media Keys Fix 92948 1.0.2 2026-08-21T18-58Z Yj6wQRo26.zip](https://www.nexusmods.com/skyrimspecialedition/mods/92948/?tab=files&file_id=792882)
-*  Medium.ini
 *  [Merlin the Corgi 56433 2.0.8 2026-08-13T16-00Z FpnkHZup7.zip](https://www.nexusmods.com/skyrimspecialedition/mods/56433/?tab=files&file_id=789412)
 *  [Midwood Isle - Heavy file size 28120 3.15 2026-07-10T17-41Z 587RqTYpJ.zip](https://www.nexusmods.com/skyrimspecialedition/mods/28120/?tab=files&file_id=774159)
 *  [Missing walls hotfix-10423-1-4.rar](https://www.nexusmods.com/skyrimspecialedition/mods/10423/?tab=files&file_id=52330)
@@ -312,20 +293,11 @@
 *  [Opulent Thieves Guild Patch Collection-35261-2-3-2-1683592665.7z](https://www.nexusmods.com/skyrimspecialedition/mods/35261/?tab=files&file_id=386198)
 *  [Opulent Thieves Guild-931-2-0-2.rar](https://www.nexusmods.com/skyrimspecialedition/mods/931/?tab=files&file_id=16658)
 *  [Ordinator 9.35.0-1137-9-35-0-1760289511.zip](https://www.nexusmods.com/skyrimspecialedition/mods/1137/?tab=files&file_id=675234)
-*  p4com64.dll
 *  [Paired Animation Improvements 99621 1.0.3 2026-08-31T16-20Z FpnkHZY0N.7z](https://www.nexusmods.com/skyrimspecialedition/mods/99621/?tab=files&file_id=798216)
 *  [PAN_NPCs - Dawnguard - USSEP-24135-1-3-1668084119.rar](https://www.nexusmods.com/skyrimspecialedition/mods/24135/?tab=files&file_id=330570)
 *  [PAN_NPCs - Males SE-42043-1-1-1639414959.rar](https://www.nexusmods.com/skyrimspecialedition/mods/42043/?tab=files&file_id=248825)
 *  [Pandora Behaviour Engine v5.0.0-beta 133232 5.0.0-beta 2026-10-01T16-11Z pQ0AZ3F4B.zip](https://www.nexusmods.com/skyrimspecialedition/mods/133232/?tab=files&file_id=813165)
 *  [Pandorable's NPCs - Dragonborn SE-30680-1-1-1575120229.rar](https://www.nexusmods.com/skyrimspecialedition/mods/30680/?tab=files&file_id=114755)
-*  Papyrus Compiler_antlr.runtime.dll
-*  Papyrus Compiler_Antlr3.Runtime.dll
-*  Papyrus Compiler_Antlr3.Utility.dll
-*  Papyrus Compiler_PapyrusAssembler.exe
-*  Papyrus Compiler_PapyrusCompiler.exe
-*  Papyrus Compiler_PCompiler.dll
-*  Papyrus Compiler_ScriptCompile.bat
-*  Papyrus Compiler_StringTemplate.dll
 *  [Papyrus Extender 22854 6.5.2 2026-09-05T12-53Z Sx9oEwOl7.7z](https://www.nexusmods.com/skyrimspecialedition/mods/22854/?tab=files&file_id=800720)
 *  [Papyrus Tweaks 4.2.1 77779 4.2.1 2026-09-25T03-07Z 31i7Iobp0.zip](https://www.nexusmods.com/skyrimspecialedition/mods/77779/?tab=files&file_id=810308)
 *  [PapyrusUtil AE SE - Scripting Utility Functions 13048 4.8 2026-08-30T01-51Z OyYrPu3oN.zip](https://www.nexusmods.com/skyrimspecialedition/mods/13048/?tab=files&file_id=797330)
@@ -372,13 +344,7 @@
 *  [Skyrim Priority SE AE-50129-3-4-0-1675213326.zip](https://www.nexusmods.com/skyrimspecialedition/mods/50129/?tab=files&file_id=355110)
 *  [Skyrim Script Extender (SKSE64) Steam 30379 2.3.1 2026-08-27T16-52Z s6Og0dG94.7z](https://www.nexusmods.com/skyrimspecialedition/mods/30379/?tab=files&file_id=795992)
 *  [Skyrim Sewers 415-9320-4-15-1549828167.rar](https://www.nexusmods.com/skyrimspecialedition/mods/9320/?tab=files&file_id=81323)
-*  Skyrim_Default.ini
-*  Skyrim_SkyrimPrefs.ini
-*  Skyrim.ccc
 *  [SkyrimNet 1.3.1 198346 1.3.1 2026-11-22T06-39Z kATsM0syP.zip](https://www.nexusmods.com/skyrimspecialedition/mods/198346/?tab=files&file_id=843167)
-*  SkyrimReservedAddOnIndexes.txt
-*  SkyrimSE.exe
-*  SkyrimSELauncher.exe
 *  [SkyTEST - RealisticAnimals N Predators (AE) LATEST-1104-1-65-22-1705785486.7z](https://www.nexusmods.com/skyrimspecialedition/mods/1104/?tab=files&file_id=463271)
 *  [SkyUI-12604-6-11-1778020881.zip](https://www.nexusmods.com/skyrimspecialedition/mods/12604/?tab=files&file_id=749043)
 *  [SMIM SE 2-08-659-2-08.7z](https://www.nexusmods.com/skyrimspecialedition/mods/659/?tab=files&file_id=59069)
@@ -388,7 +354,6 @@
 *  [Squares of Skyrim - NoTofu 1.0.7.7z-127139-1-0-7-1759547498.7z](https://www.nexusmods.com/skyrimspecialedition/mods/127139/?tab=files&file_id=672036)
 *  [SSE Display Tweaks 34705 0.5.25 2026-08-29T20-20Z QRde31FV2.zip](https://www.nexusmods.com/skyrimspecialedition/mods/34705/?tab=files&file_id=797175)
 *  [SSE FPS Stabilizer - FOMOD Installer 38438 1.1.14 2026-08-27T20-08Z uhRBKsxmD.7z](https://www.nexusmods.com/skyrimspecialedition/mods/38438/?tab=files&file_id=796089)
-*  steam_api64.dll
 *  [Summermyst - WACCF Patch-34547-2-1-1723750961.rar](https://www.nexusmods.com/skyrimspecialedition/mods/34547/?tab=files&file_id=531826)
 *  [Summermyst 4.2.0 6285 4.2.0 2026-08-27T17-52Z bqv3tSsQQ.zip](https://www.nexusmods.com/skyrimspecialedition/mods/6285/?tab=files&file_id=796022)
 *  [SunHelm Survival-39414-3-1-4-1661703641.7z](https://www.nexusmods.com/skyrimspecialedition/mods/39414/?tab=files&file_id=311142)
@@ -402,36 +367,6 @@
 *  [Tomato's Whiterun Remake - PBR - 2k 173747 2.3.1 2026-07-27T13-34Z Z3mWyIQ3R.7z](https://www.nexusmods.com/skyrimspecialedition/mods/173747/?tab=files&file_id=781995)
 *  [TomatoRim PBR - Landscapes 4K-177621-1-6-PBR-1778863434.7z](https://www.nexusmods.com/skyrimspecialedition/mods/177621/?tab=files&file_id=752608)
 *  [TomatoRim PBR - Landscapes UPDATE 177621 1.7.PBR 2026-09-18T07-44Z gbrZ4tAGF.7z](https://www.nexusmods.com/skyrimspecialedition/mods/177621/?tab=files&file_id=806998)
-*  Tools_Archive_Archive.exe
-*  Tools_ArtTools_Blender_bgs_skyrim_tools.zip
-*  Tools_ArtTools_Blender_io_scene_bsfbx_skyrim.zip
-*  Tools_AssetWatcher_AssetWatcher.exe
-*  Tools_AssetWatcher_platforms_qminimal.dll
-*  Tools_AssetWatcher_platforms_qoffscreen.dll
-*  Tools_AssetWatcher_platforms_qwindows.dll
-*  Tools_AssetWatcher_Plugins_Skyrim_BSFBXDLL.dll
-*  Tools_AssetWatcher_Plugins_Skyrim_Meshes_Settings.json
-*  Tools_AssetWatcher_Qt5Core.dll
-*  Tools_AssetWatcher_Qt5Gui.dll
-*  Tools_AssetWatcher_Qt5Network.dll
-*  Tools_AssetWatcher_Qt5Svg.dll
-*  Tools_AssetWatcher_Qt5Widgets.dll
-*  Tools_AssetWatcher_SettingsGeneration.py
-*  Tools_AssetWatcher_styles_Default.css
-*  Tools_AssetWatcher_styles_qwindowsvistastyle.dll
-*  Tools_Audio_xwmaencode.exe
-*  Tools_Elric_xg.dll
-*  Tools_Elric_xtexconv.exe
-*  Tools_Exporting Blender Art Assets for Skyrim.pdf
-*  Tools_HavokBehaviorPostProcess_HavokBehaviorPostProcess.exe
-*  Tools_HavokBehaviorPostProcess_readme.txt
-*  Tools_HavokBehaviorPostProcess_UpgradeHavokBehavior.bat
-*  Tools_LipGen_LipFuzer_LIPFuzer.exe
-*  Tools_LipGen_LipFuzer_LIPFuzer.txt
-*  Tools_LipGen_LipGenerator_LipGenerator.exe
-*  Tools_redist_dxwebsetup.exe
-*  Tools_redist_VC_redist.x64.exe
-*  Tools_RoboVoicer.exe
 *  [Trade Routes-12358-3-0-beta-3-1612588897.7z](https://www.nexusmods.com/skyrimspecialedition/mods/12358/?tab=files&file_id=184304)
 *  [Triumvirate 1.8.0-39170-1-8-0-1635603585.zip](https://www.nexusmods.com/skyrimspecialedition/mods/39170/?tab=files&file_id=237933)
 *  [Trophies HOTFIX-47541-1-1-1621455362.7z](https://www.nexusmods.com/skyrimspecialedition/mods/47541/?tab=files&file_id=204396)
@@ -439,7 +374,6 @@
 *  [Turn of the Seasons-63623-1-0-8-1724115506.zip](https://www.nexusmods.com/skyrimspecialedition/mods/63623/?tab=files&file_id=533362)
 *  [UIExtensions v1-2-0-17561-1-2-0.7z](https://www.nexusmods.com/skyrimspecialedition/mods/17561/?tab=files&file_id=55628)
 *  [Ultimate Optimized Scripts Compilation-122999-1-83-1773848722.7z](https://www.nexusmods.com/skyrimspecialedition/mods/122999/?tab=files&file_id=732690)
-*  Ultra.ini
 *  [Ulvenwald 3.3.2-57874-3-3-2-1700583210.rar](https://www.nexusmods.com/skyrimspecialedition/mods/57874/?tab=files&file_id=444742)
 *  [Unlimited Rings and Amulet Collection AE-163869-1-0-1762543319.zip](https://www.nexusmods.com/skyrimspecialedition/mods/163869/?tab=files&file_id=684916)
 *  [Unlimited rings and amulets collection-32290-1-6-0-1606936501.zip](https://www.nexusmods.com/skyrimspecialedition/mods/32290/?tab=files&file_id=172766)
