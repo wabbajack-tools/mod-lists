@@ -4,7 +4,7 @@
 ### Invalid (0)
 ### Updated (0)
 ### Mirrored (0)
-### Valid (1684)
+### Valid (1700)
 *  [[Dint999] BDOR Hairs SSE 0.17.7z](https://authored-files.wabbajack.org/[Dint999] BDOR Hairs SSE 0.17.7z_3c14b05c-adfb-407e-90a3-fc14108fe3f5)
 *  [[Dint999] HairPack02 SSE 1.11 (base).7z](https://authored-files.wabbajack.org/[Dint999] HairPack02 SSE 1.11 (base).7z_6fe2f169-87f6-4cd6-b88b-f4e40911237b)
 *  [00 - Males of Skyrim - Body and textures - SE-37485-1-2-1685821746.7z](https://www.nexusmods.com/skyrimspecialedition/mods/37485/?tab=files&file_id=394715)
@@ -297,7 +297,7 @@
 *  [ConsoleUtilSSE NG-76649-1-5-1-1704108553.7z](https://www.nexusmods.com/skyrimspecialedition/mods/76649/?tab=files&file_id=456904)
 *  [Cooking in Kettles on Campfires-124883-1-2-1764935310.rar](https://www.nexusmods.com/skyrimspecialedition/mods/124883/?tab=files&file_id=694629)
 *  [Cooking Pots in Inns-24507-1-1-1553787973.zip](https://www.nexusmods.com/skyrimspecialedition/mods/24507/?tab=files&file_id=86640)
-*  [Core Impact Framework - Latest Version-146873-1-2-8-1771158591.zip](https://www.nexusmods.com/skyrimspecialedition/mods/146873/?tab=files&file_id=721776)
+*  [Core Impact Framework - Latest Version 146873 2.1.1 2026-11-24T03-41Z EwgfA6fmO.zip](https://www.nexusmods.com/skyrimspecialedition/mods/146873/?tab=files&file_id=844261)
 *  [CoverKhajiits 4K-71067-1-3-1674574021.7z](https://www.nexusmods.com/skyrimspecialedition/mods/71067/?tab=files&file_id=352571)
 *  [Cow 4k textures-94924-1-0-1543417839.zip](https://www.nexusmods.com/skyrim/mods/94924/?tab=files&file_id=1000286772)
 *  [Cozy Cots - Vanilla Replacer - Fur Blanket-134836-1-0-2-1747585583.rar](https://www.nexusmods.com/skyrimspecialedition/mods/134836/?tab=files&file_id=628551)
@@ -325,6 +325,7 @@
 *  [Dark Elf Voices For Bandits-63733-1-04-1655488875.zip](https://www.nexusmods.com/skyrimspecialedition/mods/63733/?tab=files&file_id=291842)
 *  [DarkFaceIssueReporter-42133-2-8-1605654107.7z](https://www.nexusmods.com/skyrimspecialedition/mods/42133/?tab=files&file_id=170508)
 *  Data__ResourcePack.bsa
+*  Data__ResourcePack.esl
 *  Data_ccafdsse001-dwesanctuary.bsa
 *  Data_ccafdsse001-dwesanctuary.esm
 *  Data_ccasvsse001-almsivi.bsa
@@ -476,10 +477,24 @@
 *  Data_Dawnguard.esm
 *  Data_Dragonborn.esm
 *  Data_HearthFires.esm
+*  Data_MarketplaceTextures.bsa
 *  Data_Skyrim - Animations.bsa
 *  Data_Skyrim - Interface.bsa
 *  Data_Skyrim - Meshes0.bsa
 *  Data_Skyrim - Meshes1.bsa
+*  Data_Skyrim - Shaders.bsa
+*  Data_Skyrim - Sounds.bsa
+*  Data_Skyrim - Textures0.bsa
+*  Data_Skyrim - Textures1.bsa
+*  Data_Skyrim - Textures2.bsa
+*  Data_Skyrim - Textures3.bsa
+*  Data_Skyrim - Textures4.bsa
+*  Data_Skyrim - Textures5.bsa
+*  Data_Skyrim - Textures6.bsa
+*  Data_Skyrim - Textures7.bsa
+*  Data_Skyrim - Textures8.bsa
+*  Data_Skyrim - Voices_en0.bsa
+*  Data_Skyrim.esm
 *  Data_Update.esm
 *  Data_Video_BGS_Logo.bik
 *  [Dayspring Canyon Global Markers Enabler for FWMF-61917-1-01-1642279183.zip](https://www.nexusmods.com/skyrimspecialedition/mods/61917/?tab=files&file_id=257014)
@@ -1159,6 +1174,7 @@
 *  [Praedy's Castle Volkihar - SE 2K-51493-3-1-1729400521.7z](https://www.nexusmods.com/skyrimspecialedition/mods/51493/?tab=files&file_id=553839)
 *  [Praedy's Chantry of Auriel AIO 2K-47204-3-0-1727282542.7z](https://www.nexusmods.com/skyrimspecialedition/mods/47204/?tab=files&file_id=546031)
 *  [Praedy's College of Winterhold 2K-46334-3-2-1746971865.7z](https://www.nexusmods.com/skyrimspecialedition/mods/46334/?tab=files&file_id=626072)
+*  [Praedy's repository - AIO-44644-2-5-1729779585.7z](https://www.nexusmods.com/skyrimspecialedition/mods/44644/?tab=files&file_id=555103)
 *  [Praedy's repository - AIO-44644-2-6-1745776743.7z](https://www.nexusmods.com/skyrimspecialedition/mods/44644/?tab=files&file_id=621614)
 *  [Praedy's Soul Cairn 2K-66261-3-1-1729403212.7z](https://www.nexusmods.com/skyrimspecialedition/mods/66261/?tab=files&file_id=553853)
 *  [Praedy's Soul Cairn 2K-66261-3-2-1746654841.7z](https://www.nexusmods.com/skyrimspecialedition/mods/66261/?tab=files&file_id=624760)
@@ -1282,7 +1298,7 @@
 *  [Saints and Seducers Flora ENB Light-64659-1-0-1646687304.7z](https://www.nexusmods.com/skyrimspecialedition/mods/64659/?tab=files&file_id=268722)
 *  [Saints and Seducers Retexture SE - Half res-151116-1-1-0-1764076057.7z](https://www.nexusmods.com/skyrimspecialedition/mods/151116/?tab=files&file_id=691057)
 *  [Saints and Seducers Retexture SE-151116-1-1-0-1764075910.7z](https://www.nexusmods.com/skyrimspecialedition/mods/151116/?tab=files&file_id=691056)
-*  [Sanguine Symphony - Latest Version-148388-1-2-1-1771038858.zip](https://www.nexusmods.com/skyrimspecialedition/mods/148388/?tab=files&file_id=721315)
+*  [Sanguine Symphony - Latest Version 148388 1.3.5 2026-09-02T22-08Z Yj6wQRiSf.zip](https://www.nexusmods.com/skyrimspecialedition/mods/148388/?tab=files&file_id=799454)
 *  [Sassy SnW Hair Retexture - Vanilla 1k-1k-160675-1-0-1760130357.7z](https://www.nexusmods.com/skyrimspecialedition/mods/160675/?tab=files&file_id=674346)
 *  [Sassy SnW Retexture - KS Hairdos HDT-160675-1-02-1-1760197382.7z](https://www.nexusmods.com/skyrimspecialedition/mods/160675/?tab=files&file_id=674609)
 *  [Save Unbaker 85565 1.0.6 2026-08-26T18-44Z PuQ2UKSdz.7z](https://www.nexusmods.com/skyrimspecialedition/mods/85565/?tab=files&file_id=795546)
