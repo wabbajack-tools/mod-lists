@@ -4,7 +4,7 @@
 ### Invalid (0)
 ### Updated (0)
 ### Mirrored (0)
-### Valid (1315)
+### Valid (1229)
 *  [_Fuse00_ArmorHelga_CBBE.rar](https://www.patreon.com/file?h=102750536&m=299316269)
 *  [_Fuse00_HairHilda.rar](https://www.patreon.com/file?h=86395571&m=217122685)
 *  [(0) Alchemy Station Variants - FOMOD-92768-1-4-6-1767891639.7z](https://www.nexusmods.com/skyrimspecialedition/mods/92768/?tab=files&file_id=706913)
@@ -13,7 +13,6 @@
 *  [02) HIMBO V5 - BG-DG-DB Refits-46311-5-8a-1773592661.7z](https://www.nexusmods.com/skyrimspecialedition/mods/46311/?tab=files&file_id=731729)
 *  [1_Deadly Spell Impacts v1.9-12939-1-9-0-1724962001.7z](https://www.nexusmods.com/skyrimspecialedition/mods/12939/?tab=files&file_id=536557)
 *  [1K Mora Tapinella PBR 175588 1 2026-07-05T05-53Z XnIqaCLS1.zip](https://www.nexusmods.com/skyrimspecialedition/mods/175588/?tab=files&file_id=771825)
-*  [1SilverArmorSE-79088-1-1668940618.7z](https://www.nexusmods.com/skyrimspecialedition/mods/79088/?tab=files&file_id=333162)
 *  [1st Person Dual Cast Behavior Fix-164880-1-0-1763519570.zip](https://www.nexusmods.com/skyrimspecialedition/mods/164880/?tab=files&file_id=688954)
 *  [1st Person Interact Animation Teleport Bug Fix-92795-1-0-0-1685907012.zip](https://www.nexusmods.com/skyrimspecialedition/mods/92795/?tab=files&file_id=395075)
 *  [1st Random Weapon Check - Battleaxe-174204-1-2-1773749674.zip](https://www.nexusmods.com/skyrimspecialedition/mods/174204/?tab=files&file_id=732296)
@@ -72,8 +71,6 @@
 *  [Animation Queue Fix-82395-1-0-1-1673338766.7z](https://www.nexusmods.com/skyrimspecialedition/mods/82395/?tab=files&file_id=348271)
 *  [AnimObject Swapper-75167-1-1-0-1666410165.7z](https://www.nexusmods.com/skyrimspecialedition/mods/75167/?tab=files&file_id=325663)
 *  [Antiquarian Outfit for Nehrime Mages-934-1-0-1754725051.zip](https://www.nexusmods.com/enderalspecialedition/mods/934/?tab=files&file_id=3817)
-*  [Apocalypse - Enderal Patch 1093 1.3.0 2026-09-01T21-33Z HqZdnBGFb.7z](https://www.nexusmods.com/enderalspecialedition/mods/1093/?tab=files&file_id=4432)
-*  [Apocalypse 10.3.0 1090 10.3.0 2026-08-23T13-59Z 587RqTfqi.zip](https://www.nexusmods.com/skyrimspecialedition/mods/1090/?tab=files&file_id=793875)
 *  [Apostate - Camera Noise-122440-1-0-1719124769.7z](https://www.nexusmods.com/skyrimspecialedition/mods/122440/?tab=files&file_id=514106)
 *  [Archmage Khadgar's Robes - HIMBO Refit-62709-1-1-1648322228.rar](https://www.nexusmods.com/skyrimspecialedition/mods/62709/?tab=files&file_id=272808)
 *  [Archmage Khadgars Robes - Johnskyrim - 2k-32348-1-4-1687972058.7z](https://www.nexusmods.com/skyrimspecialedition/mods/32348/?tab=files&file_id=401937)
@@ -100,14 +97,18 @@
 *  [AudioOcclusion 184748 1.1.3 2026-09-06T05-07Z OyYrPuWlN.zip](https://www.nexusmods.com/skyrimspecialedition/mods/184748/?tab=files&file_id=801112)
 *  [Aura's Inventory Tweaks-68557-4-5-0-1713935718.zip](https://www.nexusmods.com/skyrimspecialedition/mods/68557/?tab=files&file_id=494229)
 *  [Aurora Fix--77834-1-0-1-1667140513.zip](https://www.nexusmods.com/skyrimspecialedition/mods/77834/?tab=files&file_id=327652)
+*  [AURORA v5 x2048-6021-5-0.7z](https://www.nexusmods.com/skyrimspecialedition/mods/6021/?tab=files&file_id=14898)
 *  [Auto Physics Reset-174098-1-3-1773304783.zip](https://www.nexusmods.com/skyrimspecialedition/mods/174098/?tab=files&file_id=730579)
+*  [Automatic CRDW - MANUAL INSTALL - MO2 Plugin 189151 1.2.7 2026-08-23T05-04Z izKcFprfu.zip](https://www.nexusmods.com/skyrimspecialedition/mods/189151/?tab=files&file_id=793720)
 *  [AW 3BA presets pack-162809-1-0-1761508235.zip](https://www.nexusmods.com/skyrimspecialedition/mods/162809/?tab=files&file_id=680730)
 *  [B.O.O.B.I.E.S (Immsersive Icons) 2.1.3-89241-2-1-3-1730442940.zip](https://www.nexusmods.com/skyrimspecialedition/mods/89241/?tab=files&file_id=557732)
+*  [B.O.O.B.I.E.S Books 196745 1 2026-10-26T20-12Z qTl1Sxq1f.zip](https://www.nexusmods.com/skyrimspecialedition/mods/196745/?tab=files&file_id=826691)
 *  [Babbling Brooks-159249-1-1-1758488384.7z](https://www.nexusmods.com/skyrimspecialedition/mods/159249/?tab=files&file_id=668148)
 *  [Bank of Ark SE-158-1-05-1756930484.rar](https://www.nexusmods.com/enderalspecialedition/mods/158/?tab=files&file_id=3886)
 *  [Barstool Exit Animation Fix-144556-1-00-1741847187.rar](https://www.nexusmods.com/skyrimspecialedition/mods/144556/?tab=files&file_id=605040)
 *  [Barter Limit Fix-77173-1-0-1665868879.7z](https://www.nexusmods.com/skyrimspecialedition/mods/77173/?tab=files&file_id=324312)
 *  [Base Object Swapper-60805-3-4-1-1752606013.7z](https://www.nexusmods.com/skyrimspecialedition/mods/60805/?tab=files&file_id=647525)
+*  [Bathhouse Relit-90-1-0-1618697053.7z](https://www.nexusmods.com/enderalspecialedition/mods/90/?tab=files&file_id=375)
 *  [Beards by Hvergelmir - High Poly Head-65920-1-0-1648964363.zip](https://www.nexusmods.com/skyrimspecialedition/mods/65920/?tab=files&file_id=274520)
 *  [Beards of Power - High Poly Head Version-42635-0-4-2-1735517101.zip](https://www.nexusmods.com/skyrimspecialedition/mods/42635/?tab=files&file_id=577522)
 *  [Bears of the North-47541-1-1-1616859125.7z](https://www.nexusmods.com/skyrimspecialedition/mods/47541/?tab=files&file_id=193903)
@@ -150,14 +151,17 @@
 *  [BodySlide Files for HIMBO-147423-1-0-1744601769.7z](https://www.nexusmods.com/skyrimspecialedition/mods/147423/?tab=files&file_id=617075)
 *  [BodySlide Files for HIMBO-152508-2-0-1749901494.7z](https://www.nexusmods.com/skyrimspecialedition/mods/152508/?tab=files&file_id=637692)
 *  [Bodyslide Files for HIMBO-155419-1-0-1753512866.7z](https://www.nexusmods.com/skyrimspecialedition/mods/155419/?tab=files&file_id=650263)
-*  [Bodyslide Output 1115 2.4 2026-10-10T15-06Z Ls5VAozzm.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4529)
+*  [Bodyslide Output 1115 2.6 2026-11-22T07-52Z M1WtTFK8i.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4820)
 *  [Boggarts vs Elves-166996-1-0-1765644112.7z](https://www.nexusmods.com/skyrimspecialedition/mods/166996/?tab=files&file_id=697596)
+*  [Bonebound Enderal Integration (Alternative) 1174 2 2026-11-10T03-15Z sV63HcB9y.zip](https://www.nexusmods.com/enderalspecialedition/mods/1174/?tab=files&file_id=4760)
 *  [Book Covers of Enderal 4K English Version-733-1-1-3-1722903233.rar](https://www.nexusmods.com/enderalspecialedition/mods/733/?tab=files&file_id=2962)
 *  [BOS Color Variance-114607-1-0-7-1740258575.rar](https://www.nexusmods.com/skyrimspecialedition/mods/114607/?tab=files&file_id=597858)
 *  [Bow Animation Fix-176365-0-1-1775208641.7z](https://www.nexusmods.com/skyrimspecialedition/mods/176365/?tab=files&file_id=738065)
 *  [Breton Apparel - Imperial Renaissance - HIMBO-135362-0-1-1733111256.7z](https://www.nexusmods.com/skyrimspecialedition/mods/135362/?tab=files&file_id=568154)
 *  [Breton Apparel for Mages Robes-934-1-0-1752927203.zip](https://www.nexusmods.com/enderalspecialedition/mods/934/?tab=files&file_id=3733)
 *  [Breton Apparel Imperial Renaissance 0_3-47529-0-3-1616680757.rar](https://www.nexusmods.com/skyrimspecialedition/mods/47529/?tab=files&file_id=193525)
+*  [Breton Field Knight - PBR - 4K-164478-1-1-1763194813.7z](https://www.nexusmods.com/skyrimspecialedition/mods/164478/?tab=files&file_id=687610)
+*  [Breton Field Knight - PBR - Replacement 2K Texture-164478-1-0-1763173978.7z](https://www.nexusmods.com/skyrimspecialedition/mods/164478/?tab=files&file_id=687549)
 *  [Bridges of Enderal - Delectable Docks Patch-615-1-1-1705171753.zip](https://www.nexusmods.com/enderalspecialedition/mods/615/?tab=files&file_id=2625)
 *  [Bridges of Enderal - EOP SE Outposts Patch-615-2-0-1-1746865466.zip](https://www.nexusmods.com/enderalspecialedition/mods/615/?tab=files&file_id=3597)
 *  [Bridges of Enderal-615-2-0-1715292466.zip](https://www.nexusmods.com/enderalspecialedition/mods/615/?tab=files&file_id=2797)
@@ -196,7 +200,6 @@
 *  [Cathedral - Rocks twigs and leaves remover-133986-1-0-1731705644.zip](https://www.nexusmods.com/skyrimspecialedition/mods/133986/?tab=files&file_id=562618)
 *  [Cathedral Mushrooms-26103-1-0-1558993625.7z](https://www.nexusmods.com/skyrimspecialedition/mods/26103/?tab=files&file_id=93887)
 *  [Cathedral PBR plants-135836-2-9-1769792480.zip](https://www.nexusmods.com/skyrimspecialedition/mods/135836/?tab=files&file_id=715374)
-*  [CBBE 3BA Bodyslide Files - Chevalier's Armor-132629-1-1-1733232678.7z](https://www.nexusmods.com/skyrimspecialedition/mods/132629/?tab=files&file_id=568578)
 *  [Chairs Of The North Pbr-175588-1-1774844878.zip](https://www.nexusmods.com/skyrimspecialedition/mods/175588/?tab=files&file_id=736599)
 *  [Chairs of the North-173705-1-0-1772319627.7z](https://www.nexusmods.com/skyrimspecialedition/mods/173705/?tab=files&file_id=726716)
 *  [Chicken and Chicks PBR-133471-2-2-1781097729.zip](https://www.nexusmods.com/skyrimspecialedition/mods/133471/?tab=files&file_id=761955)
@@ -227,8 +230,6 @@
 *  [Common Clothing Expansion Enderal Integration-816-1-10-1737015206.7z](https://www.nexusmods.com/enderalspecialedition/mods/816/?tab=files&file_id=3309)
 *  [Common Clothing Expansion PBR 192909 1.0.0 2026-09-24T07-44Z FpnkHZBtE.7z](https://www.nexusmods.com/skyrimspecialedition/mods/192909/?tab=files&file_id=809934)
 *  [Common Clothing Expansion-134088-1-7-1734795059.zip](https://www.nexusmods.com/skyrimspecialedition/mods/134088/?tab=files&file_id=574611)
-*  [Common Table Replacer PBR 182676 1 2026-08-29T06-05Z eVtX7JkV4.zip](https://www.nexusmods.com/skyrimspecialedition/mods/182676/?tab=files&file_id=796843)
-*  [Common Table Replacer-181151-1--1780098949.rar](https://www.nexusmods.com/skyrimspecialedition/mods/181151/?tab=files&file_id=757674)
 *  [Community Shaders 86492 1.9.1 2026-09-24T12-49Z lNkz9LIZ8.zip](https://www.nexusmods.com/skyrimspecialedition/mods/86492/?tab=files&file_id=810029)
 *  [Community Shaders Emission Plane Fix-990-1-1760231353.7z](https://www.nexusmods.com/enderalspecialedition/mods/990/?tab=files&file_id=3976)
 *  [Compass Navigation Overhaul Enderal Patch 1089 1.1 2026-07-27T16-17Z Nh2GE1a4X.rar](https://www.nexusmods.com/enderalspecialedition/mods/1089/?tab=files&file_id=4338)
@@ -244,7 +245,9 @@
 *  [Court Wizard Robes Variations Full Res-128600-2-2-1759897733.zip](https://www.nexusmods.com/skyrimspecialedition/mods/128600/?tab=files&file_id=673495)
 *  [Crackling Fire-137631-1-2-1737581799.7z](https://www.nexusmods.com/skyrimspecialedition/mods/137631/?tab=files&file_id=586317)
 *  [Crafting Categories for SkyUI-81409-1-1-1-1713865527.7z](https://www.nexusmods.com/skyrimspecialedition/mods/81409/?tab=files&file_id=493920)
+*  [Crash Fix Compendium 198155 1.6.0 2026-11-13T12-54Z 8gJHTOgVx.zip](https://www.nexusmods.com/skyrimspecialedition/mods/198155/?tab=files&file_id=837910)
 *  [CrashLogger-59818-1-24-0-1782605772.7z](https://www.nexusmods.com/skyrimspecialedition/mods/59818/?tab=files&file_id=769017)
+*  [CRDW SE 186434 1.1.4 2026-08-01T17-04Z PuQ2UKyWP.7z](https://www.nexusmods.com/skyrimspecialedition/mods/186434/?tab=files&file_id=784138)
 *  [Crimson Ranger Armor - PBR-158181-1-0-1756653189.zip](https://www.nexusmods.com/skyrimspecialedition/mods/158181/?tab=files&file_id=661116)
 *  [Crimson Ranger Armor SE 1.0-11091-1-0.rar](https://www.nexusmods.com/skyrimspecialedition/mods/11091/?tab=files&file_id=30017)
 *  [CRISP Additional Mod Support-995-1-01-1774068838.7z](https://www.nexusmods.com/enderalspecialedition/mods/995/?tab=files&file_id=4104)
@@ -253,9 +256,10 @@
 *  [CritterSpawn Congestion Fix 1.54-67276-1-54-1711522837.7z](https://www.nexusmods.com/skyrimspecialedition/mods/67276/?tab=files&file_id=484532)
 *  [CS Light-138443-2-0-1-1779929946.zip](https://www.nexusmods.com/skyrimspecialedition/mods/138443/?tab=files&file_id=756910)
 *  [CS Potion Lights - ElSopa Potions Redone-170328-1-0-1-1769032937.zip](https://www.nexusmods.com/skyrimspecialedition/mods/170328/?tab=files&file_id=712347)
-*  [Custom Tomls ini and txts 1115 1 2026-09-24T10-39Z i2zfuW4dT.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4472)
+*  [Custom Ini And Script 1115 1.1 2026-10-19T11-49Z avCPIebZf.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4577)
 *  [CVEO - Miggyluv's Eyes-161391-1-0-1761195355.7z](https://www.nexusmods.com/skyrimspecialedition/mods/161391/?tab=files&file_id=679361)
 *  [Daedric Shrines PBR (2K) 186034 1.0.0 2026-07-21T07-56Z Ks18n0E1Z.7z](https://www.nexusmods.com/skyrimspecialedition/mods/186034/?tab=files&file_id=779332)
+*  [Dal Mercer Relit-134-1-0-1621543522.zip](https://www.nexusmods.com/enderalspecialedition/mods/134/?tab=files&file_id=609)
 *  [Dark Brotherhood Armor SE - CBBE 3BA conversion-57553-2-0-1669933642.zip](https://www.nexusmods.com/skyrimspecialedition/mods/57553/?tab=files&file_id=336534)
 *  [Dark Brotherhood Armor Standalone by Korodic-57539-2-1635583323.7z](https://www.nexusmods.com/skyrimspecialedition/mods/57539/?tab=files&file_id=237893)
 *  [Dark Witch Armor-112260-1-4-1711577253.7z](https://www.nexusmods.com/skyrimspecialedition/mods/112260/?tab=files&file_id=484714)
@@ -273,107 +277,9 @@
 *  Data_Enderal Credits.txt
 *  Data_Enderal SE v2.0.12.4 Changelog.txt
 *  Data_HearthFires.esm
-*  Data_Interface_controls_pc_controlmap.txt
-*  Data_Interface_dialoguemenu.swf
-*  Data_Interface_exported_widgets_skyui_followerpanel.swf
-*  Data_Interface_fontconfig.txt
-*  Data_Interface_fonts_en2.swf
-*  Data_Interface_hudmenu.swf
-*  Data_Interface_quest_journal.swf
-*  Data_Interface_startmenu.swf
-*  Data_Interface_statssheetmenu.swf
-*  Data_Interface_translate_english.txt
-*  Data_Interface_translations_skyui_se_japanese.txt
 *  Data_L - Voices.bsa
-*  Data_meshes_actors_character__1stperson_skeleton.nif
-*  Data_meshes_actors_character_animations_enderal__00e_bedroll_frontexit.hkx
-*  Data_meshes_actors_character_animations_enderal__00e_bedrollfrontexit.hkx
-*  Data_meshes_actors_character_animations_enderal__00e_catch_breath.hkx
-*  Data_meshes_actors_character_animations_enderal_1hm_shout_exhale_medium.hkx
-*  Data_meshes_actors_character_animations_enderal_cannibal_feedcrouching.hkx
-*  Data_meshes_actors_character_animations_enderal_cast_magic_easy.hkx
-*  Data_meshes_actors_character_animations_enderal_chair_idlecrosslegged_enter.hkx
-*  Data_meshes_actors_character_animations_enderal_chair_idlecrosslegged_exit.hkx
-*  Data_meshes_actors_character_animations_enderal_chair_idlecrosslegged_loop.hkx
-*  Data_meshes_actors_character_animations_enderal_child_birdplay.hkx
-*  Data_meshes_actors_character_animations_enderal_child_jumping_onspot.hkx
-*  Data_meshes_actors_character_animations_enderal_child_playing_bird.hkx
-*  Data_meshes_actors_character_animations_enderal_dancing_belly.hkx
-*  Data_meshes_actors_character_animations_enderal_dancing_chacha.hkx
-*  Data_meshes_actors_character_animations_enderal_dancing_chinese.hkx
-*  Data_meshes_actors_character_animations_enderal_dancing_onspot_side.hkx
-*  Data_meshes_actors_character_animations_enderal_dancing_samba_a.hkx
-*  Data_meshes_actors_character_animations_enderal_dancing_sensual_b.hkx
-*  Data_meshes_actors_character_animations_enderal_dancing_shaman.hkx
-*  Data_meshes_actors_character_animations_enderal_desperate.hkx
-*  Data_meshes_actors_character_animations_enderal_examine_wall.hkx
-*  Data_meshes_actors_character_animations_enderal_faint.hkx
-*  Data_meshes_actors_character_animations_enderal_fallingdown.hkx
-*  Data_meshes_actors_character_animations_enderal_fit_of_rage.hkx
-*  Data_meshes_actors_character_animations_enderal_fnis_enderal_list.txt
-*  Data_meshes_actors_character_animations_enderal_mq105_braced painshort.hkx
-*  Data_meshes_actors_character_animations_enderal_mq105_silentbow.hkx
-*  Data_meshes_actors_character_animations_enderal_mt_shout_exhale_long.hkx
-*  Data_meshes_actors_character_animations_enderal_mt_shout_exhale.hkx
-*  Data_meshes_actors_character_animations_enderal_pa_calia_massacre.hkx
-*  Data_meshes_actors_character_animations_enderal_paired_calia_massacre.hkx
-*  Data_meshes_actors_character_animations_enderal_paired_hugb.hkx
-*  Data_meshes_actors_character_animations_enderal_paired_kiss_2female.hkx
-*  Data_meshes_actors_character_animations_enderal_paired_kiss_2male.hkx
-*  Data_meshes_actors_character_animations_enderal_paired_kiss_female_male.hkx
-*  Data_meshes_actors_character_animations_enderal_paired_kiss_male_female.hkx
-*  Data_meshes_actors_character_animations_enderal_pipesmokingcrosslegged.hkx
-*  Data_meshes_actors_character_animations_enderal_pipesmokingcrossleggedblazed.hkx
-*  Data_meshes_actors_character_animations_enderal_pipesmokingcrossleggedenter.hkx
-*  Data_meshes_actors_character_animations_enderal_pipesmokingcrossleggedexit.hkx
-*  Data_meshes_actors_character_animations_enderal_pipesmokingcrossleggedstartblaze.hkx
-*  Data_meshes_actors_character_animations_enderal_shadowboxing.hkx
-*  Data_meshes_actors_character_animations_enderal_sing_and_drink.hkx
-*  Data_meshes_actors_character_animations_enderal_sneak1hm_shout_exhale_long.hkx
-*  Data_meshes_actors_character_animations_enderal_sneak1hm_shout_exhale_medium.hkx
-*  Data_meshes_actors_character_animations_enderal_sneak1hm_shout_exhale.hkx
-*  Data_meshes_actors_character_animations_enderal_sneak1hm_whirlwindsprint_long.hkx
-*  Data_meshes_actors_character_animations_enderal_sneak1hm_whirlwindsprint_longest.hkx
-*  Data_meshes_actors_character_animations_enderal_sneak1hm_whirlwindsprint_medium.hkx
-*  Data_meshes_actors_character_animations_enderal_special_chinesedance.hkx
-*  Data_meshes_actors_character_animations_enderal_special_cicerodance1.hkx
-*  Data_meshes_actors_character_animations_enderal_special_cicerodance2.hkx
-*  Data_meshes_actors_character_animations_enderal_special_cicerodance3.hkx
-*  Data_meshes_actors_character_animations_enderal_special_cicerohappy.hkx
-*  Data_meshes_actors_character_animations_enderal_special_waveover.hkx
-*  Data_meshes_actors_character_animations_enderal_stomp.hkx
-*  Data_meshes_actors_character_animations_enderal_testidle.hkx
-*  Data_meshes_actors_character_animations_enderal_wall_pipesmoking.hkx
-*  Data_meshes_actors_character_animations_enderal_whirlwindsprint_long - kopie.hkx
-*  Data_meshes_actors_character_animations_enderal_whirlwindsprint_long - original.hkx
-*  Data_meshes_actors_character_animations_enderal_whirlwindsprint_longest - original.hkx
-*  Data_meshes_actors_character_animations_enderal_whirlwindsprint_longest.hkx
-*  Data_meshes_actors_character_animations_enderal_whirlwindsprint_medium.hkx
-*  Data_meshes_actors_character_animations_enderal_whirlwindsprint_short.hkx
-*  Data_meshes_actors_character_animations_enderal_wounded_enter.hkx
-*  Data_meshes_actors_character_animations_enderal_wounded_exit.hkx
-*  Data_meshes_actors_character_animations_enderal_wounded_idle.hkx
-*  Data_meshes_actors_character_animations_pipesmoking_fnis_pipesmoking_list.txt
-*  Data_meshes_actors_character_behaviors_0_master.hkx
-*  Data_meshes_actors_character_behaviors_FNIS_Enderal_Behavior.hkx
-*  Data_meshes_actors_character_behaviors_FNIS_FNISBase_Behavior.hkx
-*  Data_meshes_actors_character_behaviors_FNIS_PaleTest04_Behavior.hkx
-*  Data_meshes_actors_character_behaviors_FNIS_PipeSmoking_Behavior.hkx
-*  Data_meshes_actors_character_behaviors_idlebehavior.hkx
-*  Data_meshes_actors_character_behaviors_mt_behavior.hkx
-*  Data_meshes_actors_character_behaviors_sprintbehavior.hkx
 *  Data_meshes_actors_character_character assets female_skeleton_female.nif
-*  Data_meshes_actors_character_character assets female_skeletonbeast_female.nif
-*  Data_meshes_actors_character_character assets_skeleton.nif
-*  Data_meshes_actors_character_character assets_skeletonbeast.nif
-*  Data_meshes_actors_character_characters female_defaultfemale.hkx
-*  Data_meshes_actors_character_characters_defaultmale.hkx
-*  Data_meshes_animationdatasinglefile.txt
-*  Data_meshes_animationsetdatasinglefile.txt
 *  Data_Report a bug in Enderal SE.url
-*  Data_Scripts_Game.pex
-*  Data_Scripts_SKI_ConfigMenu.pex
-*  Data_Scripts_SKI_FavoritesManager.pex
 *  Data_ScriptsEnderal.zip
 *  Data_SKSE_Plugins_EnderalSE.dll
 *  Data_SKSE_Plugins_EnderalSE.ini
@@ -410,13 +316,6 @@
 *  Data_SkyUI_SE.bsa
 *  Data_SkyUI_SE.esp
 *  Data_SkyUI_SE.ini
-*  Data_Source_Scripts_Game.psc
-*  Data_Strings_enderal - forgotten stories_english.dlstrings
-*  Data_Strings_enderal - forgotten stories_english.ilstrings
-*  Data_Strings_enderal - forgotten stories_english.strings
-*  Data_Strings_skyrim_english.dlstrings
-*  Data_Strings_skyrim_english.ilstrings
-*  Data_Strings_skyrim_english.strings
 *  Data_Update.esm
 *  Data_Video_Enderal_Credits.bik
 *  Data_Video_EnderalIntro.bik
@@ -434,7 +333,6 @@
 *  [Deadly Spell Impact - Audio Overhaul Patch-146299-1-0-1743393992.zip](https://www.nexusmods.com/skyrimspecialedition/mods/146299/?tab=files&file_id=611995)
 *  [Deadly Spell Impact - Immersive Sounds Patch-146299-1-0-1743395162.zip](https://www.nexusmods.com/skyrimspecialedition/mods/146299/?tab=files&file_id=611999)
 *  [Deadly Spell Impacts 2K-74526-1-1-1662133943.7z](https://www.nexusmods.com/skyrimspecialedition/mods/74526/?tab=files&file_id=312554)
-*  [Dear Diary - RaceMenu Patch-97355-v1-1-1757966154.7z](https://www.nexusmods.com/skyrimspecialedition/mods/97355/?tab=files&file_id=666128)
 *  [Death and Ragdoll Behavior Fix-171129-1-01-1769722598.zip](https://www.nexusmods.com/skyrimspecialedition/mods/171129/?tab=files&file_id=715133)
 *  [Deep Slumber - A Dwemer Bed Replacer(LessPoly)-165691-1-0-1764336629.rar](https://www.nexusmods.com/skyrimspecialedition/mods/165691/?tab=files&file_id=692167)
 *  [Deep Slumber - BOS Distributed-131560-1-0-4-1748467705.rar](https://www.nexusmods.com/skyrimspecialedition/mods/131560/?tab=files&file_id=632331)
@@ -460,6 +358,7 @@
 *  [Draw Fix - Move Equip Animation Fix 1.2-147478-1-2-1747508951.zip](https://www.nexusmods.com/skyrimspecialedition/mods/147478/?tab=files&file_id=628174)
 *  [DrJacopo's - 3D Grass Library - Meshes-80687-16-53-1763626250.zip](https://www.nexusmods.com/skyrimspecialedition/mods/80687/?tab=files&file_id=689307)
 *  [Drogon-497-1-0-1669988313.7z](https://www.nexusmods.com/enderalspecialedition/mods/497/?tab=files&file_id=2214)
+*  [Drunken Bee Relit-219-1-0-1627937071.7z](https://www.nexusmods.com/enderalspecialedition/mods/219/?tab=files&file_id=950)
 *  [Drunken Bee Sign 1.0-118-1-0-1620550780.zip](https://www.nexusmods.com/enderalspecialedition/mods/118/?tab=files&file_id=517)
 *  [DSI AOS ISC Patch-57465-1-1-1743792639.7z](https://www.nexusmods.com/skyrimspecialedition/mods/57465/?tab=files&file_id=613858)
 *  [Dual Casting Fix-92454-1-0-1685396946.7z](https://www.nexusmods.com/skyrimspecialedition/mods/92454/?tab=files&file_id=393174)
@@ -493,10 +392,9 @@
 *  [DynamicWindSkyrim-177024-1-1776079951.7z](https://www.nexusmods.com/skyrimspecialedition/mods/177024/?tab=files&file_id=741468)
 *  [DynDOLOD DLL NG and Scripts 3.00 97720 Alpha-43 2026-09-09T17-15Z 4t2yDc38N.7z](https://www.nexusmods.com/skyrimspecialedition/mods/97720/?tab=files&file_id=802882)
 *  [DynDOLOD NG - Settings Loader-95193-2-1-1-1728568229.zip](https://www.nexusmods.com/skyrimspecialedition/mods/95193/?tab=files&file_id=550741)
-*  [DynDOLOD Output 1115 1.2 2026-09-24T10-43Z 6MX1ZE9fj.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4473)
+*  [DynDOLOD Output 1115 1.3 2026-10-26T10-22Z QgRn6NEBr.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4641)
 *  [DynDOLOD Resources SE 3.00-52897-Alpha-59-1777722398.7z](https://www.nexusmods.com/skyrimspecialedition/mods/52897/?tab=files&file_id=747879)
 *  [ECPLW (ENB Complex Particle Lights for Windows)-85416-1-3-1759178062.7z](https://www.nexusmods.com/skyrimspecialedition/mods/85416/?tab=files&file_id=670631)
-*  [EFM SE - Racemenu plugin-35785-1-0-1595174244.7z](https://www.nexusmods.com/skyrimspecialedition/mods/35785/?tab=files&file_id=151142)
 *  [Einherjar Armor-100787-2-2-1739226614.rar](https://www.nexusmods.com/skyrimspecialedition/mods/100787/?tab=files&file_id=593162)
 *  [ELLE - Lastriem - PBR-166335-1-0-1764966871.7z](https://www.nexusmods.com/skyrimspecialedition/mods/166335/?tab=files&file_id=694756)
 *  [Elmlock Armor - Color Variants - 2K-107603-1-0-1703386784.7z](https://www.nexusmods.com/skyrimspecialedition/mods/107603/?tab=files&file_id=454626)
@@ -521,6 +419,7 @@
 *  [Enderal - Donkey (Female and Male Version)-107-2-61-1663645727.7z](https://www.nexusmods.com/enderalspecialedition/mods/107/?tab=files&file_id=2093)
 *  [Enderal - Donkey (Optional Saddle Pad)-107-2-61-1663645893.7z](https://www.nexusmods.com/enderalspecialedition/mods/107/?tab=files&file_id=2095)
 *  [Enderal - Fixed Mesh Lighting-826-0-9-1736242118.rar](https://www.nexusmods.com/enderalspecialedition/mods/826/?tab=files&file_id=3297)
+*  [Enderal - One Moon-1008-1-0-1767943551.rar](https://www.nexusmods.com/enderalspecialedition/mods/1008/?tab=files&file_id=4041)
 *  [Enderal Enchanting Stations-1059-1-1779572488.7z](https://www.nexusmods.com/enderalspecialedition/mods/1059/?tab=files&file_id=4206)
 *  [Enderal Fluffworks - Cow-798-1-0-1729899586.7z](https://www.nexusmods.com/enderalspecialedition/mods/798/?tab=files&file_id=3147)
 *  Enderal Launcher.exe
@@ -593,7 +492,6 @@
 *  [Extra Skeleton Nodes - Physics for IED-92244-1-2-1692474966.7z](https://www.nexusmods.com/skyrimspecialedition/mods/92244/?tab=files&file_id=418709)
 *  [Extra Skeleton Nodes-92244-1-5-1721618114.zip](https://www.nexusmods.com/skyrimspecialedition/mods/92244/?tab=files&file_id=523644)
 *  [Face Discoloration Fix SE-42441-1-0-1-1628974769.zip](https://www.nexusmods.com/skyrimspecialedition/mods/42441/?tab=files&file_id=221193)
-*  [Fancy Glowy Blackreach Mushrooms-126543-2-0-0-1727279298.zip](https://www.nexusmods.com/skyrimspecialedition/mods/126543/?tab=files&file_id=546014)
 *  [Far Object LOD Improvement Project SSE-79197-1-1-1673145921.zip](https://www.nexusmods.com/skyrimspecialedition/mods/79197/?tab=files&file_id=347734)
 *  [Faster Cell Lookup 178777 1.7 2026-07-02T15-27Z lNkz9Ldzc.zip](https://www.nexusmods.com/skyrimspecialedition/mods/178777/?tab=files&file_id=770845)
 *  [Faultier's PBR - Dwemer Pipework Reworked patch 2k-125308-3-0-1774908549.7z](https://www.nexusmods.com/skyrimspecialedition/mods/125308/?tab=files&file_id=736890)
@@ -631,6 +529,7 @@
 *  [Frankly HD - PBR Remaster - Half size-155958-1-1-1754399033.7z](https://www.nexusmods.com/skyrimspecialedition/mods/155958/?tab=files&file_id=653067)
 *  [Freak's Floral Fields-125349-3-1-1749469286.zip](https://www.nexusmods.com/skyrimspecialedition/mods/125349/?tab=files&file_id=636196)
 *  [Freaks Grass - Rocks twigs and leaves remover-133986-1-0-1759439429.zip](https://www.nexusmods.com/skyrimspecialedition/mods/133986/?tab=files&file_id=671622)
+*  [Frostcliff Tavern Relit-221-1-0-1628006691.7z](https://www.nexusmods.com/enderalspecialedition/mods/221/?tab=files&file_id=957)
 *  [FSMP 4.0.1 57339 4.0.1 2026-07-05T18-19Z n0oTCm5i9.zip](https://www.nexusmods.com/skyrimspecialedition/mods/57339/?tab=files&file_id=772037)
 *  [Fur Shader Armors - Hands Redone Bodyslides-74118-1-13-1731780998.rar](https://www.nexusmods.com/skyrimspecialedition/mods/74118/?tab=files&file_id=563013)
 *  [Fur Shader Armors - HIMBO V5 Refit-127510-1-4-1742853125.7z](https://www.nexusmods.com/skyrimspecialedition/mods/127510/?tab=files&file_id=609413)
@@ -659,6 +558,7 @@
 *  [Grievous Rose Enderal Integration_No MaskHood-982-1-00-1758307223.7z](https://www.nexusmods.com/enderalspecialedition/mods/982/?tab=files&file_id=3951)
 *  [Grievous Rose Enderal Integration-982-1-00-1758307154.7z](https://www.nexusmods.com/enderalspecialedition/mods/982/?tab=files&file_id=3948)
 *  [Grievous Rose Multicolor 2k-149519-1-3-1750443495.7z](https://www.nexusmods.com/skyrimspecialedition/mods/149519/?tab=files&file_id=639843)
+*  [Grievous Rose PBR 192129 1 2026-10-02T13-39Z xDLPwGSgM.zip](https://www.nexusmods.com/skyrimspecialedition/mods/192129/?tab=files&file_id=813579)
 *  [Gryphonknight Regalia - Breton Noble Armor-107437-1-3-1724880605.zip](https://www.nexusmods.com/skyrimspecialedition/mods/107437/?tab=files&file_id=536252)
 *  [Gryphonknight Regalia - PBR 4k 107437 1 2026-07-22T16-08Z s6Og0dwvg.7z](https://www.nexusmods.com/skyrimspecialedition/mods/107437/?tab=files&file_id=779872)
 *  [Gryphonknight Regalia - SMP patch-107437-1-3-1724880660.zip](https://www.nexusmods.com/skyrimspecialedition/mods/107437/?tab=files&file_id=536253)
@@ -669,7 +569,7 @@
 *  [Hands Redone F CBBE-90713-1-0-0-1684666697.zip](https://www.nexusmods.com/skyrimspecialedition/mods/90713/?tab=files&file_id=390469)
 *  [Happy Little Oinkers - Darker Textures-913-1-0-0-1750892409.zip](https://www.nexusmods.com/enderalspecialedition/mods/913/?tab=files&file_id=3668)
 *  [Happy Little Oinkers - Higher Poly Pigs and Piglet-913-1-0-0-1750892733.zip](https://www.nexusmods.com/enderalspecialedition/mods/913/?tab=files&file_id=3669)
-*  [Havok Solver Crash Fix - SKSE 194392 1.2.3 2026-10-10T10-28Z lNkz9LmbQ.zip](https://www.nexusmods.com/skyrimspecialedition/mods/194392/?tab=files&file_id=817407)
+*  [Havok Solver Crash Fix - SKSE 194392 1.4.0 2026-10-14T08-00Z FpnkHZfVa.zip](https://www.nexusmods.com/skyrimspecialedition/mods/194392/?tab=files&file_id=819978)
 *  [Hay Bale Fix PBR-155815-1-1754340387.7z](https://www.nexusmods.com/skyrimspecialedition/mods/155815/?tab=files&file_id=652905)
 *  [HD Local Map 74722 1.0.4 2026-08-24T21-04Z oPpNfUt8z.zip](https://www.nexusmods.com/skyrimspecialedition/mods/74722/?tab=files&file_id=794635)
 *  [HDR 179371 1.2.2 2026-09-23T19-18Z pQ0AZ39yG.zip](https://www.nexusmods.com/skyrimspecialedition/mods/179371/?tab=files&file_id=809755)
@@ -696,13 +596,11 @@
 *  [Higher Poly Hanging Fabric with Collision-942-1-0-1-1754105556.zip](https://www.nexusmods.com/enderalspecialedition/mods/942/?tab=files&file_id=3769)
 *  [Higher Poly Market Stands - Complex Materials-944-1-0-0-1754166075.zip](https://www.nexusmods.com/enderalspecialedition/mods/944/?tab=files&file_id=3772)
 *  [Higher Poly Vanilla Horses for Fluffworks Quality-95499-1-0-1689452951.rar](https://www.nexusmods.com/skyrimspecialedition/mods/95499/?tab=files&file_id=407404)
+*  [Highlight Quest Markers-140670-1-0-4-1765496247.zip](https://www.nexusmods.com/skyrimspecialedition/mods/140670/?tab=files&file_id=696982)
 *  [HIMBO - Lastriem-172067-1-1-1771173828.7z](https://www.nexusmods.com/skyrimspecialedition/mods/172067/?tab=files&file_id=721837)
-*  [HIMBO Bodyslide Files - Chevalier's Armor-132629-1-0b-1732801794.7z](https://www.nexusmods.com/skyrimspecialedition/mods/132629/?tab=files&file_id=566947)
 *  [HIMBO Court Wizard Robes Variations-135362-1-0-0CWRV-1741911867.7z](https://www.nexusmods.com/skyrimspecialedition/mods/135362/?tab=files&file_id=605311)
 *  [HIMBO KAD KhajiitMonk-82829-1-1-1673996872.7z](https://www.nexusmods.com/skyrimspecialedition/mods/82829/?tab=files&file_id=350584)
-*  [HOA - CBBE 3BA-872-1-0-1744045669.7z](https://www.nexusmods.com/enderalspecialedition/mods/872/?tab=files&file_id=3525)
-*  [HOA - Himbo-872-1-0-1744045710.7z](https://www.nexusmods.com/enderalspecialedition/mods/872/?tab=files&file_id=3526)
-*  [Holy Order Armor-872-1-0-1743110434.7z](https://www.nexusmods.com/enderalspecialedition/mods/872/?tab=files&file_id=3500)
+*  [Hitch Hunter And Fixes 194231 1.2.0 2026-10-14T10-21Z OyYrPudzN.zip](https://www.nexusmods.com/skyrimspecialedition/mods/194231/?tab=files&file_id=820022)
 *  [Horizon Fix 184607 0.5.1 2026-08-07T05-28Z JrECN2nN4.zip](https://www.nexusmods.com/skyrimspecialedition/mods/184607/?tab=files&file_id=786454)
 *  [Horse Jump Fix - OAR-165468-1-0-1764093227.zip](https://www.nexusmods.com/skyrimspecialedition/mods/165468/?tab=files&file_id=691151)
 *  [Horse Mount and Dismount Double Sound Fix-99621-1-0-2-1706717975.7z](https://www.nexusmods.com/skyrimspecialedition/mods/99621/?tab=files&file_id=466552)
@@ -712,6 +610,8 @@
 *  [House at the Marketplace - exterior add-on-259-1-3-1632088824.rar](https://www.nexusmods.com/enderalspecialedition/mods/259/?tab=files&file_id=1149)
 *  [House at the Marketplace - Redone SE-86349-1-8-1614783806.zip](https://www.nexusmods.com/skyrim/mods/86349/?tab=files&file_id=1000333529)
 *  [HQ Pennies 2K-444-1-1-1660552471.zip](https://www.nexusmods.com/enderalspecialedition/mods/444/?tab=files&file_id=1992)
+*  [Hunter Armor HIMBO - Standard 188781 1.0.0 2026-08-18T02-10Z 587RqTwle.zip](https://www.nexusmods.com/skyrimspecialedition/mods/188781/?tab=files&file_id=791463)
+*  [Hunter Armor-173061-1-02-1772629636.rar](https://www.nexusmods.com/skyrimspecialedition/mods/173061/?tab=files&file_id=727892)
 *  [Hvergelmir's Aesthetics - Beards 5.0.1-1067-5-0-1-1553198800.rar](https://www.nexusmods.com/skyrimspecialedition/mods/1067/?tab=files&file_id=85745)
 *  [Hvergelmir's Aesthetics - Brows 4.1-1062-4-1-1553175906.rar](https://www.nexusmods.com/skyrimspecialedition/mods/1062/?tab=files&file_id=85706)
 *  [Ice Claws Retexture - 1K-830-1-0-1737645302.zip](https://www.nexusmods.com/enderalspecialedition/mods/830/?tab=files&file_id=3329)
@@ -756,7 +656,6 @@
 *  [JS Instruments of Skyrim SE - 2k-51959-1-1-1625601690.rar](https://www.nexusmods.com/skyrimspecialedition/mods/51959/?tab=files&file_id=213096)
 *  [JS Purses and Septims SE - FOMOD-37306-1-2-1626039809.rar](https://www.nexusmods.com/skyrimspecialedition/mods/37306/?tab=files&file_id=214078)
 *  [Jump Behavior Overhaul SE-36889-1-5-1664007826.7z](https://www.nexusmods.com/skyrimspecialedition/mods/36889/?tab=files&file_id=318907)
-*  [Jump Slide Fix (Consistency)-132841-1-0-1731814847.zip](https://www.nexusmods.com/skyrimspecialedition/mods/132841/?tab=files&file_id=563115)
 *  [Jump Slide Fix (First Person)-132841-1-0-1730664102.zip](https://www.nexusmods.com/skyrimspecialedition/mods/132841/?tab=files&file_id=558672)
 *  [Jump Slide Fix (For Horses)-132841-1-0-1730461767.zip](https://www.nexusmods.com/skyrimspecialedition/mods/132841/?tab=files&file_id=557789)
 *  [Jump Slide Fix-132841-1-0-1730448424.zip](https://www.nexusmods.com/skyrimspecialedition/mods/132841/?tab=files&file_id=557740)
@@ -815,7 +714,6 @@
 *  [Leviathan Animations II Greatsword Sprint Attacks-92266-1-0-1685181174.7z](https://www.nexusmods.com/skyrimspecialedition/mods/92266/?tab=files&file_id=392323)
 *  [Light Magic VFX Edit-151787-1-2-1749074436.zip](https://www.nexusmods.com/skyrimspecialedition/mods/151787/?tab=files&file_id=634631)
 *  [Light Placer-127557-4-2-1-1778212502.7z](https://www.nexusmods.com/skyrimspecialedition/mods/127557/?tab=files&file_id=749822)
-*  [LionGuard Armor Set for Enderal's City Guards-692-1-02-1713338507.7z](https://www.nexusmods.com/enderalspecialedition/mods/692/?tab=files&file_id=2776)
 *  [Loading Screen Smoke Removed v1.0-4634-1-0.7z](https://www.nexusmods.com/skyrimspecialedition/mods/4634/?tab=files&file_id=9163)
 *  [Local Map Icons-177661-1-0-3-1777250182.zip](https://www.nexusmods.com/skyrimspecialedition/mods/177661/?tab=files&file_id=746313)
 *  [Local Map Upgrade 3.1.0-129756-3-1-0-1734046344.rar](https://www.nexusmods.com/skyrimspecialedition/mods/129756/?tab=files&file_id=571814)
@@ -823,12 +721,10 @@
 *  [LOD Refresh Bug Fix 187070 1.0.1 2026-08-07T16-58Z pQ0AZ3Eqh.zip](https://www.nexusmods.com/skyrimspecialedition/mods/187070/?tab=files&file_id=786629)
 *  [Loram Waterblade Replacer CM with new base texture-735-1-2a-1737791555.rar](https://www.nexusmods.com/enderalspecialedition/mods/735/?tab=files&file_id=3333)
 *  low.ini
-*  [Luma Utility 177961 1.7.0.0 2026-07-13T12-46Z IoFlhf0FB.7z](https://www.nexusmods.com/skyrimspecialedition/mods/177961/?tab=files&file_id=775614)
+*  [Luma Utility 177961 2.1.0.0 2026-11-05T16-47Z izKcFkPTA.7z](https://www.nexusmods.com/skyrimspecialedition/mods/177961/?tab=files&file_id=832718)
 *  [Main archive-154073-1-0-1751574907.7z](https://www.nexusmods.com/skyrimspecialedition/mods/154073/?tab=files&file_id=643838)
-*  [Main File (Required)-115170-0-1-6-1713173724.7z](https://www.nexusmods.com/skyrimspecialedition/mods/115170/?tab=files&file_id=490975)
 *  [Main File-147423-1-0-1744601613.7z](https://www.nexusmods.com/skyrimspecialedition/mods/147423/?tab=files&file_id=617073)
 *  [Main File-155419-1-0-1753512831.7z](https://www.nexusmods.com/skyrimspecialedition/mods/155419/?tab=files&file_id=650262)
-*  [Main file-216-1-1627545674.zip](https://www.nexusmods.com/enderalspecialedition/mods/216/?tab=files&file_id=931)
 *  [Mandragora Sprouts for Enderal-618-1-00-1702721804.7z](https://www.nexusmods.com/enderalspecialedition/mods/618/?tab=files&file_id=2585)
 *  [MaxsuBlockOverhaul-V0.24a.7z](https://github.com/max-su-2019/MaxuBlockOverhaul/releases/download/v0.24/MaxsuBlockOverhaul-V0.24a.7z)
 *  [MCM Helper for Enderal-803-1-1-1731407980.7z](https://www.nexusmods.com/enderalspecialedition/mods/803/?tab=files&file_id=3197)
@@ -836,6 +732,8 @@
 *  [MCM Memory 189722 1.4.0 2026-09-04T14-41Z EwgfAeDc2.7z](https://www.nexusmods.com/skyrimspecialedition/mods/189722/?tab=files&file_id=800179)
 *  [MCM Unlocked - Version 2.1.5 180186 2.1.5 2026-06-17T20-01Z s6Og0dEIX.zip](https://www.nexusmods.com/skyrimspecialedition/mods/180186/?tab=files&file_id=764930)
 *  [Media Keys Fix-92948-1-0-1-1716329765.7z](https://www.nexusmods.com/skyrimspecialedition/mods/92948/?tab=files&file_id=503665)
+*  [Medieval Candlehorns and Sconces PBR and CM Hub 182471 1.0 2026-07-20T08-50Z rvwm2B3uT.7z](https://www.nexusmods.com/skyrimspecialedition/mods/182471/?tab=files&file_id=778943)
+*  [Medieval Candlehorns and Sconces-24324-2-0-0-1561629898.7z](https://www.nexusmods.com/skyrimspecialedition/mods/24324/?tab=files&file_id=97446)
 *  [Medieval Chests HD - SE by Xtudo - SMIM Snowy 2K-106852-1-4-1702509740.7z](https://www.nexusmods.com/skyrimspecialedition/mods/106852/?tab=files&file_id=451646)
 *  [Medieval Mountains   PBR   4k-91559-3-0-1779458702.7z](https://www.nexusmods.com/skyrimspecialedition/mods/91559/?tab=files&file_id=755043)
 *  [Medieval Nordic Fences-121734-2-1780735451.7z](https://www.nexusmods.com/skyrim/mods/121734/?tab=files&file_id=1000382761)
@@ -857,12 +755,13 @@
 *  [Mihail Ravens in Enderal-760-1-00-1722791140.7z](https://www.nexusmods.com/enderalspecialedition/mods/760/?tab=files&file_id=2958)
 *  [Missile's IED Preset-67770-3-2-0-1770694558.zip](https://www.nexusmods.com/skyrimspecialedition/mods/67770/?tab=files&file_id=719840)
 *  [mm_dd_yyyy-89360-2-2-2-op-1730709691.7z](https://www.nexusmods.com/skyrimspecialedition/mods/89360/?tab=files&file_id=558816)
-*  [MMSF 183073 1.1.0.0 2026-07-07T00-43Z izKcFp4Vg.7z](https://www.nexusmods.com/skyrimspecialedition/mods/183073/?tab=files&file_id=772578)
+*  [MMSF 183073 2.1.0.0 2026-11-05T16-46Z IoFlh9mMG.7z](https://www.nexusmods.com/skyrimspecialedition/mods/183073/?tab=files&file_id=832716)
 *  [Mod.Organizer-2.5.2.7z](https://github.com/ModOrganizer2/modorganizer/releases/download/v2.5.2/Mod.Organizer-2.5.2.7z)
 *  [Modding My Business (M.M.B)-129909-1-4-4-1776883368.7z](https://www.nexusmods.com/skyrimspecialedition/mods/129909/?tab=files&file_id=744744)
 *  [Modern Hay PBR 2k-155815-1-1753818227.7z](https://www.nexusmods.com/skyrimspecialedition/mods/155815/?tab=files&file_id=651165)
 *  [Modern NPC Overhaul 1078 1.0.1 2026-08-12T19-45Z 568MePYu3.zip](https://www.nexusmods.com/enderalspecialedition/mods/1078/?tab=files&file_id=4385)
 *  [Modern Wait Menu 117661 2.1.0 2026-06-15T15-42Z pQ0AZ3Nbt.zip](https://www.nexusmods.com/skyrimspecialedition/mods/117661/?tab=files&file_id=764038)
+*  [Modified Optimal Gaze NG 198200 1.1.0 2026-11-07T05-39Z UK35Xqp9z.7z](https://www.nexusmods.com/skyrimspecialedition/mods/198200/?tab=files&file_id=833717)
 *  [Modular SMP Hairstyles-93608-1-031-1712415755.7z](https://www.nexusmods.com/skyrimspecialedition/mods/93608/?tab=files&file_id=488035)
 *  [Moon Monk for Kilean Outfit-934-1-0-1752927454.zip](https://www.nexusmods.com/enderalspecialedition/mods/934/?tab=files&file_id=3741)
 *  [Moon Monk's Robes - 2K-82495-1-2-1731869060.zip](https://www.nexusmods.com/skyrimspecialedition/mods/82495/?tab=files&file_id=563342)
@@ -876,6 +775,7 @@
 *  [MRK Cage 181266 1.1 2026-06-14T14-34Z kATsMWzek.rar](https://www.nexusmods.com/skyrimspecialedition/mods/181266/?tab=files&file_id=763642)
 *  [MRK Cage PBR 182676 1 2026-06-15T03-15Z Ae46W7YMy.zip](https://www.nexusmods.com/skyrimspecialedition/mods/182676/?tab=files&file_id=763851)
 *  [Murder of Songbirds-111766-1-1708131592.7z](https://www.nexusmods.com/skyrimspecialedition/mods/111766/?tab=files&file_id=471610)
+*  [Museum Relit-135-1-1-1628373341.7z](https://www.nexusmods.com/enderalspecialedition/mods/135/?tab=files&file_id=966)
 *  [Mushroom Light Fix-331-1-00-1639666581.rar](https://www.nexusmods.com/enderalspecialedition/mods/331/?tab=files&file_id=1467)
 *  [Music Type Distributor-119571-1-4-0-1723771252.7z](https://www.nexusmods.com/skyrimspecialedition/mods/119571/?tab=files&file_id=531900)
 *  [Myrad Upscaled-614-2-0-1720109373.rar](https://www.nexusmods.com/enderalspecialedition/mods/614/?tab=files&file_id=2859)
@@ -917,7 +817,6 @@
 *  [No More Blinding Fog-87342-0-1-1679219937.7z](https://www.nexusmods.com/skyrimspecialedition/mods/87342/?tab=files&file_id=369937)
 *  [No more screen shake effect-61182-1-0-1641187461.7z](https://www.nexusmods.com/skyrimspecialedition/mods/61182/?tab=files&file_id=253546)
 *  [No Spinning Death Animation-1432-1-31.zip](https://www.nexusmods.com/skyrimspecialedition/mods/1432/?tab=files&file_id=9874)
-*  [Noise DDS-41857-2-0-1680209025.7z](https://www.nexusmods.com/skyrimspecialedition/mods/41857/?tab=files&file_id=373436)
 *  [NoOppositeGenderAnimsNG-101357-1-1-1695727627.7z](https://www.nexusmods.com/skyrimspecialedition/mods/101357/?tab=files&file_id=429101)
 *  [Nordic Stonewall Terraces-115210-2-11-1763396585.zip](https://www.nexusmods.com/skyrimspecialedition/mods/115210/?tab=files&file_id=688537)
 *  [Nordic Stonewalls PBR-127188-1-0-0-1766814442.7z](https://www.nexusmods.com/skyrimspecialedition/mods/127188/?tab=files&file_id=702446)
@@ -952,7 +851,6 @@
 *  [Open Animation Replacer 92109 3.2.0 2026-07-26T22-20Z Yj6wQRvYX.7z](https://www.nexusmods.com/skyrimspecialedition/mods/92109/?tab=files&file_id=781784)
 *  [Open Book Variety-918-1-0-1751796012.7z](https://www.nexusmods.com/enderalspecialedition/mods/918/?tab=files&file_id=3688)
 *  [Open Books Improved - Open Book Variety-948-1-0-0-1754348716.zip](https://www.nexusmods.com/enderalspecialedition/mods/948/?tab=files&file_id=3791)
-*  [Optimised Scripts for Apocalypse-77161-1-1-1-1747056734.zip](https://www.nexusmods.com/skyrimspecialedition/mods/77161/?tab=files&file_id=626394)
 *  [P.E.N.I.S. for B.O.O.B.I.E.S.-90526-1--1694807732.zip](https://www.nexusmods.com/skyrimspecialedition/mods/90526/?tab=files&file_id=426089)
 *  [Paired Animation Improvements-99621-1-0-2-1706671876.7z](https://www.nexusmods.com/skyrimspecialedition/mods/99621/?tab=files&file_id=466426)
 *  [PAPER-73849-2-2-4-1689759531.zip](https://www.nexusmods.com/skyrimspecialedition/mods/73849/?tab=files&file_id=408512)
@@ -968,11 +866,16 @@
 *  [PBR for Rudy HQ Silverware-135776-1-1-1733858240.7z](https://www.nexusmods.com/skyrimspecialedition/mods/135776/?tab=files&file_id=571095)
 *  [PBR Fur Armors-74118-pbr1-1-1778441730.rar](https://www.nexusmods.com/skyrimspecialedition/mods/74118/?tab=files&file_id=750796)
 *  [PBR Landscapes Of Vyn 1069 1.0 2026-06-18T21-51Z cjELBdy4a.zip](https://www.nexusmods.com/enderalspecialedition/mods/1069/?tab=files&file_id=4230)
+*  [PBR Lanscapes Of Vyn - Fixed Plugin 1069 1.0 2026-11-21T20-48Z mNihPMTOL.zip](https://www.nexusmods.com/enderalspecialedition/mods/1069/?tab=files&file_id=4818)
 *  [PBR Stewards of Skyrim 2k-159638-1-1758367939.7z](https://www.nexusmods.com/skyrimspecialedition/mods/159638/?tab=files&file_id=667606)
+*  [Peacekeeper Armour for Spongeman131's CBBE female port.-76801-1-1-4-1665667595.rar](https://www.nexusmods.com/skyrimspecialedition/mods/76801/?tab=files&file_id=323710)
+*  [Peacekeeper Armour PBR-139889-1-0-1-1751811897.7z](https://www.nexusmods.com/skyrimspecialedition/mods/139889/?tab=files&file_id=644715)
+*  [Peacekeeper Armour SE 23661 3.1.1 2026-06-28T21-47Z kATsMWcDC.7z](https://www.nexusmods.com/skyrimspecialedition/mods/23661/?tab=files&file_id=769408)
 *  [Peasant Dreams - Upper Class BOS Color Variance-130488-1-0-7-1741118925.rar](https://www.nexusmods.com/skyrimspecialedition/mods/130488/?tab=files&file_id=601825)
 *  [Peasant Dreams - Upper Class BOS Variance -Enderal-920-1-0-0-1751844365.zip](https://www.nexusmods.com/enderalspecialedition/mods/920/?tab=files&file_id=3697)
 *  [Persistent Favorites-118174-1-0-6-1771713282.7z](https://www.nexusmods.com/skyrimspecialedition/mods/118174/?tab=files&file_id=724185)
 *  [Phoenix Compendium-55221-2-5-4-1759649654.7z](https://www.nexusmods.com/skyrimspecialedition/mods/55221/?tab=files&file_id=672464)
+*  [Pickled PBR AIO Part 1 1178 1.0.0 2026-11-20T23-58Z kRAb8iuBW.zip](https://www.nexusmods.com/enderalspecialedition/mods/1178/?tab=files&file_id=4815)
 *  [Piercing Expert Spells Enderal Integration-991-1-11-1760864864.7z](https://www.nexusmods.com/enderalspecialedition/mods/991/?tab=files&file_id=3984)
 *  [Piercing Expert Spells-112615-1-02-1708953890.zip](https://www.nexusmods.com/skyrimspecialedition/mods/112615/?tab=files&file_id=474724)
 *  [Portal Strict Lights Patcher Framework (SKSE) - SE 190892 2.0.0.0 2026-10-03T21-31Z 31i7IoZ51.7z](https://www.nexusmods.com/skyrimspecialedition/mods/190892/?tab=files&file_id=814214)
@@ -997,7 +900,11 @@
 *  [Racemenu(SKEE) cosave Load Crash Fix-173617-1-1-1-1777300595.zip](https://www.nexusmods.com/skyrimspecialedition/mods/173617/?tab=files&file_id=746443)
 *  [Rain Splashes SKSE 186404 1.1.0 2026-07-25T18-19Z zYsEpQrIv.zip](https://www.nexusmods.com/skyrimspecialedition/mods/186404/?tab=files&file_id=781201)
 *  [Rally's Lava 2K-34695-1-1-1586809087.7z](https://www.nexusmods.com/skyrimspecialedition/mods/34695/?tab=files&file_id=134110)
+*  [Rallys Blackreach Mushroom - 2K-29179-1-0-1569173604.7z](https://www.nexusmods.com/skyrimspecialedition/mods/29179/?tab=files&file_id=107821)
 *  [Rallys Water Foam HQ - 2K-28922-1-1-1568224887.7z](https://www.nexusmods.com/skyrimspecialedition/mods/28922/?tab=files&file_id=106485)
+*  [Rangers Armor - CBBE Patch 185396 1.0 2026-07-16T18-17Z 8gJHT4w9m.rar](https://www.nexusmods.com/skyrimspecialedition/mods/185396/?tab=files&file_id=777336)
+*  [Rangers Armor 185396 1.0 2026-07-25T03-04Z FpnkHZNP6.rar](https://www.nexusmods.com/skyrimspecialedition/mods/185396/?tab=files&file_id=780918)
+*  [Rangers Armor Himbo 186360 2 2026-07-25T05-45Z L5WQbqucm.7z](https://www.nexusmods.com/skyrimspecialedition/mods/186360/?tab=files&file_id=780943)
 *  [Ravens - Optimized textures SE-AE by Xtudo - 1K version-83014-1-1674077580.7z](https://www.nexusmods.com/skyrimspecialedition/mods/83014/?tab=files&file_id=350844)
 *  [Ravens (SE-AE)-82998-1-1674059005.rar](https://www.nexusmods.com/skyrimspecialedition/mods/82998/?tab=files&file_id=350769)
 *  [Read or Take SKSE-69588-1-4-0-1716187218.7z](https://www.nexusmods.com/skyrimspecialedition/mods/69588/?tab=files&file_id=503000)
@@ -1009,10 +916,12 @@
 *  [Regional Sounds Expansion (2.1.0)-77829-2-1-0-1748013115.7z](https://www.nexusmods.com/skyrimspecialedition/mods/77829/?tab=files&file_id=630280)
 *  [RELight - Official Light Addon-174783-4-2-1779655038.zip](https://www.nexusmods.com/skyrimspecialedition/mods/174783/?tab=files&file_id=755801)
 *  [RELight 167186 6.3 2026-08-06T18-05Z 8gJHT4F3f.zip](https://www.nexusmods.com/skyrimspecialedition/mods/167186/?tab=files&file_id=786260)
-*  [Relight Configs 1115 1 2026-09-21T21-31Z Nh2GE1aJZ.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4462)
+*  [Relight Configs 1115 1.2 2026-10-25T16-10Z sV63HcBwa.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4636)
 *  [Remove Fx Fog Mist and Smoke from Dungeons-138441-1-0-1736306359.7z](https://www.nexusmods.com/skyrimspecialedition/mods/138441/?tab=files&file_id=580657)
 *  [RemoveAllItems Freeze Fix-90734-1-1-0-1689633901.zip](https://www.nexusmods.com/skyrimspecialedition/mods/90734/?tab=files&file_id=408042)
 *  [Restoration Forms ID To Make Compatibility Mods-1051-1-1-1778500321.7z](https://www.nexusmods.com/enderalspecialedition/mods/1051/?tab=files&file_id=4190)
+*  [Reticle Arcs - Breath Arc 194515 1.0.0 2026-10-08T14-41Z miUDjFSFn.zip](https://www.nexusmods.com/skyrimspecialedition/mods/194515/?tab=files&file_id=816448)
+*  [Reticle Arcs 193635 1.9.0 2026-10-20T08-12Z gbrZ4t6Wb.zip](https://www.nexusmods.com/skyrimspecialedition/mods/193635/?tab=files&file_id=823242)
 *  [Reverb Interior Sounds Expansion (1.5.0)-77947-1-5-0-1675142342.7z](https://www.nexusmods.com/skyrimspecialedition/mods/77947/?tab=files&file_id=354860)
 *  [Rhaegal-497-1-0-1669988406.7z](https://www.nexusmods.com/enderalspecialedition/mods/497/?tab=files&file_id=2215)
 *  [Rhalata Temple - Original Statue-753-1-0-1723052964.zip](https://www.nexusmods.com/enderalspecialedition/mods/753/?tab=files&file_id=2969)
@@ -1035,6 +944,7 @@
 *  [Samples Of Stools - BOS Distributed 189530 1 2026-08-24T22-44Z Dc5uGkC6v.rar](https://www.nexusmods.com/skyrimspecialedition/mods/189530/?tab=files&file_id=794685)
 *  [Sanguine Symphony - Latest Version 148388 1.3.5 2026-09-02T22-08Z Yj6wQRiSf.zip](https://www.nexusmods.com/skyrimspecialedition/mods/148388/?tab=files&file_id=799454)
 *  [Sanguine Symphony and DBF - PBR 170736 1.22 2026-08-06T07-54Z zYsEpQS9f.7z](https://www.nexusmods.com/skyrimspecialedition/mods/170736/?tab=files&file_id=786099)
+*  [Save and Load Accelerator For SKSE Cosaves 163969 1.5.1 2026-09-09T19-32Z s6Og0dL2M.zip](https://www.nexusmods.com/skyrimspecialedition/mods/163969/?tab=files&file_id=802936)
 *  [Save Unbaker-85565-1-0-4-1677453959.7z](https://www.nexusmods.com/skyrimspecialedition/mods/85565/?tab=files&file_id=363731)
 *  [ScaleformTranslationPP-22603-1-4-1-1586306055.zip](https://www.nexusmods.com/skyrimspecialedition/mods/22603/?tab=files&file_id=132968)
 *  [SCN Fix 193863 1.0.1 2026-10-06T02-56Z 4t2yDcT4p.zip](https://www.nexusmods.com/skyrimspecialedition/mods/193863/?tab=files&file_id=815282)
@@ -1072,12 +982,11 @@
 *  [Sigma - magic 166987 1.0.3 2026-07-29T20-15Z XnIqaCKSW.7z](https://www.nexusmods.com/skyrimspecialedition/mods/166987/?tab=files&file_id=782985)
 *  [Sigma - shield animations-163954-1-0-1762624941.7z](https://www.nexusmods.com/skyrimspecialedition/mods/163954/?tab=files&file_id=685329)
 *  [Sigma-Fists-179060-1-4-1779980180.7z](https://www.nexusmods.com/skyrimspecialedition/mods/179060/?tab=files&file_id=757100)
-*  [silver armor - 3BA-130685-1-0-1727867288.zip](https://www.nexusmods.com/skyrimspecialedition/mods/130685/?tab=files&file_id=548317)
-*  [Silver Armor SE - HIMBO-87675-1-0-1679644733.zip](https://www.nexusmods.com/skyrimspecialedition/mods/87675/?tab=files&file_id=371611)
 *  [Simple Clock-89360-2-2-2-1730709634.7z](https://www.nexusmods.com/skyrimspecialedition/mods/89360/?tab=files&file_id=558813)
 *  [Simple Dual Sheath for 1.5.39 - 1.6.353-50049-1-5-7-1702208576.zip](https://www.nexusmods.com/skyrimspecialedition/mods/50049/?tab=files&file_id=450439)
 *  [Simple Wearable Lanterns - Remastered-132196-v1-1729768639.rar](https://www.nexusmods.com/skyrimspecialedition/mods/132196/?tab=files&file_id=555057)
 *  [Simple Wearable Lanterns Remastered 1K PBR 183581 1 2026-07-01T02-57Z VMSnJrG8n.zip](https://www.nexusmods.com/skyrimspecialedition/mods/183581/?tab=files&file_id=770234)
+*  [Simplicity of Snow Sulfur Ash Moss 192910 0.5 2026-10-23T09-40Z JrECN2OkS.7z](https://www.nexusmods.com/skyrimspecialedition/mods/192910/?tab=files&file_id=824708)
 *  [Simply Better Wolves 2K-122291-1-0-1718842132.zip](https://www.nexusmods.com/skyrimspecialedition/mods/122291/?tab=files&file_id=513267)
 *  [Sirwho Wizard Hats Resources PBR 175588 1 2026-06-26T00-46Z Ks18n0uTn.zip](https://www.nexusmods.com/skyrimspecialedition/mods/175588/?tab=files&file_id=768110)
 *  [Skeleton Replacer HD 2K SE-52845-1-1-1627666084.7z](https://www.nexusmods.com/skyrimspecialedition/mods/52845/?tab=files&file_id=217702)
@@ -1100,6 +1009,7 @@
 *  [Skyrim 3D Furniture-23552-1-9-0-1566328633.7z](https://www.nexusmods.com/skyrimspecialedition/mods/23552/?tab=files&file_id=103767)
 *  [Skyrim 3D Rocks PBR & Complex Material Hub 182471 1 2026-06-14T11-45Z Sx9oEwnDv.7z](https://www.nexusmods.com/skyrimspecialedition/mods/182471/?tab=files&file_id=763582)
 *  [Skyrim 3D Rocks-17732-1-0-3-1589157037.7z](https://www.nexusmods.com/skyrimspecialedition/mods/17732/?tab=files&file_id=139229)
+*  [Skyrim Performance Solution (SPS) 194164 1.0.74 2026-11-18T20-32Z 6XybdtXs2.zip](https://www.nexusmods.com/skyrimspecialedition/mods/194164/?tab=files&file_id=841089)
 *  [Skyrim Remastered - Soul Gems - Plugin Replacer-421-1-0-1655571819.7z](https://www.nexusmods.com/enderalspecialedition/mods/421/?tab=files&file_id=1880)
 *  [Skyrim Remastered - Soul Gems Performance Version-39397-1-30-1598915315.7z](https://www.nexusmods.com/skyrimspecialedition/mods/39397/?tab=files&file_id=158639)
 *  Skyrim_Default.ini
@@ -1183,9 +1093,10 @@
 *  [Terrain Helper 143149 1.1.0 2026-08-27T16-01Z n0oTCmesb.zip](https://www.nexusmods.com/skyrimspecialedition/mods/143149/?tab=files&file_id=795969)
 *  [Terrain Shadow - Height Map for Enderal-987-0-9-1759013567.rar](https://www.nexusmods.com/enderalspecialedition/mods/987/?tab=files&file_id=3959)
 *  [Terrain Variation 148123 1.2.0 2026-09-23T19-17Z MWx0rvH2V.zip](https://www.nexusmods.com/skyrimspecialedition/mods/148123/?tab=files&file_id=809754)
-*  [TexGen Output 1115 1 2026-09-24T04-54Z Ls5VAozNv.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4467)
+*  [TexGen Output 1115 1.2 2026-10-25T19-51Z QgRn6NEBy.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4640)
 *  [Thalgard Tree Replacer PBR 1112 1.0 2026-09-05T20-57Z ClmuoVqnP.zip](https://www.nexusmods.com/enderalspecialedition/mods/1112/?tab=files&file_id=4439)
 *  [The Fat Leoran Signage Restoration-421-1-0-1669602969.7z](https://www.nexusmods.com/enderalspecialedition/mods/421/?tab=files&file_id=2204)
+*  [The Fourth Wall 197923 1.1.2 2026-11-07T03-07Z 2Bej5RENu.zip](https://www.nexusmods.com/skyrimspecialedition/mods/197923/?tab=files&file_id=833669)
 *  [The G.O.A.T fix-906-1-1750019594.7z](https://www.nexusmods.com/enderalspecialedition/mods/906/?tab=files&file_id=3647)
 *  [The Handy Icon Collection Collective-90508-1-7-0-1736494302.zip](https://www.nexusmods.com/skyrimspecialedition/mods/90508/?tab=files&file_id=581428)
 *  [The Notice Board Redefined for Enderal-153-1-0-1623259613.rar](https://www.nexusmods.com/enderalspecialedition/mods/153/?tab=files&file_id=688)
@@ -1220,6 +1131,7 @@
 *  [UIExtensions v1-2-0-17561-1-2-0.7z](https://www.nexusmods.com/skyrimspecialedition/mods/17561/?tab=files&file_id=55628)
 *  [Ultimate Immersion Toggle - UI Toggle-62117-1-5-1762989213.zip](https://www.nexusmods.com/skyrimspecialedition/mods/62117/?tab=files&file_id=686848)
 *  ultra.ini
+*  [Undercity Relit-108-1-0-1619973189.7z](https://www.nexusmods.com/enderalspecialedition/mods/108/?tab=files&file_id=474)
 *  [UNDERDOG Death Animations OAR-108489-2-0-4-1704479515.rar](https://www.nexusmods.com/skyrimspecialedition/mods/108489/?tab=files&file_id=458193)
 *  [Unique sets replacer SE-27-2-3-1619967351.zip](https://www.nexusmods.com/enderalspecialedition/mods/27/?tab=files&file_id=471)
 *  [Unique Shaders Sound FX-128556-1-0-1729874402.7z](https://www.nexusmods.com/skyrimspecialedition/mods/128556/?tab=files&file_id=555423)
@@ -1227,7 +1139,6 @@
 *  [Unofficial Material Fix - Assorted Mesh Fixes Patch-45597-1-11-1615330821.7z](https://www.nexusmods.com/skyrimspecialedition/mods/45597/?tab=files&file_id=190529)
 *  [Unofficial Material Fix-21027-1-18-0-1743165030.7z](https://www.nexusmods.com/skyrimspecialedition/mods/21027/?tab=files&file_id=610851)
 *  [Unsearched Corpses Indicator-177677-1-3-2-1777011434.zip](https://www.nexusmods.com/skyrimspecialedition/mods/177677/?tab=files&file_id=745239)
-*  [Upper Class Furniture Upgrade - PBR 192991 1.3 2026-10-01T23-49Z bqv3tSgNo.rar](https://www.nexusmods.com/skyrimspecialedition/mods/192991/?tab=files&file_id=813320)
 *  [Upscaling 156952 1.4.0 2026-05-31T10-27Z L5WQbqiov.7z](https://www.nexusmods.com/skyrimspecialedition/mods/156952/?tab=files&file_id=758189)
 *  [Use Or Take SKSE-70868-1-0-1657147987.7z](https://www.nexusmods.com/skyrimspecialedition/mods/70868/?tab=files&file_id=296749)
 *  [Utenlands Nordic Tents - Vanilla Replacer-121203-1-2-7-1763313237.rar](https://www.nexusmods.com/skyrimspecialedition/mods/121203/?tab=files&file_id=688204)
@@ -1235,7 +1146,7 @@
 *  [ValArt_hangingmoss_1k-170945-1-1-1769689698.rar](https://www.nexusmods.com/skyrimspecialedition/mods/170945/?tab=files&file_id=714975)
 *  [Vampire King Armor (Vanilla Version)-105620-1-00-1701005429.zip](https://www.nexusmods.com/skyrimspecialedition/mods/105620/?tab=files&file_id=446260)
 *  [Vanaheimr - Mines and Caves - PBR - 2k-137033-5-0-1771702160.7z](https://www.nexusmods.com/skyrimspecialedition/mods/137033/?tab=files&file_id=724119)
-*  [Vanaheimr Landscapes - AIO - PBR - 1k 145439 6.0 2026-08-30T21-48Z Ks18n0f0H.7z](https://www.nexusmods.com/skyrimspecialedition/mods/145439/?tab=files&file_id=797811)
+*  [Vanaheimr Landscapes - AIO - PBR - 1k 145439 7.1 2026-10-13T17-35Z bqv3tSVOW.7z](https://www.nexusmods.com/skyrimspecialedition/mods/145439/?tab=files&file_id=819706)
 *  [Vanargand Animations - Archery-60323-1-0-1639867022.7z](https://www.nexusmods.com/skyrimspecialedition/mods/60323/?tab=files&file_id=250155)
 *  [Vanargand Animations - Dual Wield Attacks-63566-1-0-1644786147.7z](https://www.nexusmods.com/skyrimspecialedition/mods/63566/?tab=files&file_id=263925)
 *  [Vanargand Animations - Dual Wield Sneak Strikes-64216-1-0-1645813777.7z](https://www.nexusmods.com/skyrimspecialedition/mods/64216/?tab=files&file_id=266708)
@@ -1252,12 +1163,11 @@
 *  [Vanilla Ivy Remaster - PBR - Dead Leaves-176636-1-0-PBR-1775483902.7z](https://www.nexusmods.com/skyrimspecialedition/mods/176636/?tab=files&file_id=739116)
 *  [Vanilla Ivy Remaster - PBR-176636-1-0-PBR-1775483858.7z](https://www.nexusmods.com/skyrimspecialedition/mods/176636/?tab=files&file_id=739113)
 *  [Vanilla PBR 174091 1.33 2026-08-17T15-59Z hfH9s6i7b.7z](https://www.nexusmods.com/skyrimspecialedition/mods/174091/?tab=files&file_id=791299)
-*  [Vanilla Table Replacers 2k 1k-33041-1-0-1582624434.zip](https://www.nexusmods.com/skyrimspecialedition/mods/33041/?tab=files&file_id=125783)
-*  [Vanilla Table Replacers PBR-175105-1-0-1-1775544857.zip](https://www.nexusmods.com/skyrimspecialedition/mods/175105/?tab=files&file_id=739409)
 *  [Variadic Collision Dynamics - Resources 184110 1.0.11 2026-08-29T10-20Z JrECN2WCV.7z](https://www.nexusmods.com/skyrimspecialedition/mods/184110/?tab=files&file_id=796932)
 *  [Variadic Collision Dynamics 183892 1.3.6 2026-09-27T18-25Z Ks18n0GLu.7z](https://www.nexusmods.com/skyrimspecialedition/mods/183892/?tab=files&file_id=811389)
 *  [Vatyrs are Wendigos-941-1-1753821559.7z](https://www.nexusmods.com/enderalspecialedition/mods/941/?tab=files&file_id=3766)
 *  [Vatyrs Can Hit You - Precision-1060-1-1779911832.zip](https://www.nexusmods.com/enderalspecialedition/mods/1060/?tab=files&file_id=4210)
+*  [Vel'dun Racemenu DIP-176230-1-0-3-1778881075.7z](https://www.nexusmods.com/skyrimspecialedition/mods/176230/?tab=files&file_id=752687)
 *  [Vel'dun UI - moreHUD Fix 182759 2 2026-07-31T20-10Z gbrZ4tLNY.zip](https://www.nexusmods.com/skyrimspecialedition/mods/182759/?tab=files&file_id=783810)
 *  [Vel'dun UI Enderal 1098 1.5 2026-09-29T18-12Z F5p6KvDD6.7z](https://www.nexusmods.com/enderalspecialedition/mods/1098/?tab=files&file_id=4504)
 *  [Vel'dun UI Overhauls 176230 1.0.6 2026-08-02T21-41Z XnIqaCKk2.7z](https://www.nexusmods.com/skyrimspecialedition/mods/176230/?tab=files&file_id=784721)
@@ -1304,19 +1214,23 @@
 *  [Windcaller-128033-3-0-1755278697.zip](https://www.nexusmods.com/skyrimspecialedition/mods/128033/?tab=files&file_id=655909)
 *  [Wizard Hats - Simple-2385-1-4-1683932830.zip](https://www.nexusmods.com/skyrimspecialedition/mods/2385/?tab=files&file_id=387482)
 *  [Wizard Hats for Mage Hoods-934-1-0-1754724961.zip](https://www.nexusmods.com/enderalspecialedition/mods/934/?tab=files&file_id=3815)
+*  [Woodland Wizard Robe - HIMBO 148012 1.3 2026-08-06T03-47Z oPpNfUJ2O.rar](https://www.nexusmods.com/skyrimspecialedition/mods/148012/?tab=files&file_id=786017)
+*  [Woodland Wizard Robes - 3BA 148012 1.3 2026-08-06T04-51Z 6XybdaL3b.rar](https://www.nexusmods.com/skyrimspecialedition/mods/148012/?tab=files&file_id=786033)
+*  [Woodland Wizard Robes - PBR-147695-1-0-PBR-1745276237.7z](https://www.nexusmods.com/skyrimspecialedition/mods/147695/?tab=files&file_id=619952)
+*  [Woodland Wizard Set ESL-147529-1-2-1761642031.rar](https://www.nexusmods.com/skyrimspecialedition/mods/147529/?tab=files&file_id=681240)
 *  [XEMI Util 159084 1.6.0.0 2026-07-07T01-36Z pQ0AZ3crc.7z](https://www.nexusmods.com/skyrimspecialedition/mods/159084/?tab=files&file_id=772594)
-*  [Xlodgen Output 1115 1.1 2026-09-24T04-54Z KesZRD2ul.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4468)
+*  [Xlodgen Output 1115 1.2 2026-10-25T19-50Z avCPIebM9.7z](https://www.nexusmods.com/enderalspecialedition/mods/1115/?tab=files&file_id=4639)
 *  [Xmead PBR Animated-145140-1-0-2-1742594400.7z](https://www.nexusmods.com/skyrimspecialedition/mods/145140/?tab=files&file_id=608140)
 *  [Xmead_1k-103915-1-3-b-1700016542.rar](https://www.nexusmods.com/skyrimspecialedition/mods/103915/?tab=files&file_id=442725)
 *  [XP32 Maximum Skeleton Special Extended - Fixed Scripts-44252-1-0-1610402131.rar](https://www.nexusmods.com/skyrimspecialedition/mods/44252/?tab=files&file_id=179016)
 *  [XP32 Maximum Skeleton Special Extended-1988-5-06-1707663131.7z](https://www.nexusmods.com/skyrimspecialedition/mods/1988/?tab=files&file_id=469854)
+*  [XPMF 192698 0.8.0 2026-10-24T23-21Z Sx9oEwC3U.zip](https://www.nexusmods.com/skyrimspecialedition/mods/192698/?tab=files&file_id=825520)
 *  [XPMSSE - Nemesis - Script Fix - Enderal Edition-361-4-8-3-1644964407.7z](https://www.nexusmods.com/enderalspecialedition/mods/361/?tab=files&file_id=1709)
 *  [Yaldabaoth 3BA HDT-SMP-106548-0-3-1702117370.zip](https://www.nexusmods.com/skyrimspecialedition/mods/106548/?tab=files&file_id=450094)
 *  [Yaldabaoth Armor (Render Version)-104528-1-1-1700161240.zip](https://www.nexusmods.com/skyrimspecialedition/mods/104528/?tab=files&file_id=443104)
 *  [Yaldabaoth Armor HDT-SMP HIMBO Refit-126192-1-0-1722983829.rar](https://www.nexusmods.com/skyrimspecialedition/mods/126192/?tab=files&file_id=528985)
 *  [Yaldabaoth Armor PBR - My Version - Half Res 190957 1 2026-09-06T15-25Z Ks18n09qA.zip](https://www.nexusmods.com/skyrimspecialedition/mods/190957/?tab=files&file_id=801342)
+*  [YXZ Blended Roads PBR.esp 185823 v1.2 2026-07-22T05-35Z hfH9s6xng.zip](https://www.nexusmods.com/skyrimspecialedition/mods/185823/?tab=files&file_id=779705)
 *  [YXZ Diversity Blended Roads Redone - PBR - 1K 185823 v1.0 2026-07-19T14-25Z cE8hkAC9G.zip](https://www.nexusmods.com/skyrimspecialedition/mods/185823/?tab=files&file_id=778598)
 *  [Zhizhen Brows4K Racemenu (Community Shader Version-138823-1-2-1770218042.7z](https://www.nexusmods.com/skyrimspecialedition/mods/138823/?tab=files&file_id=717351)
-*  [Zhizhen's Female Skin Patch - My Preset-50461-1-0-1731936557.rar](https://www.nexusmods.com/skyrimspecialedition/mods/50461/?tab=files&file_id=563625)
-*  [Zhizhen's Optional water ripple sweat wet material-126288-3-6-1741356555.zip](https://www.nexusmods.com/skyrimspecialedition/mods/126288/?tab=files&file_id=602713)
 *  [Zhizhenfemaleskin4K3BA-126288-3-6-1741347922.zip](https://www.nexusmods.com/skyrimspecialedition/mods/126288/?tab=files&file_id=602674)
