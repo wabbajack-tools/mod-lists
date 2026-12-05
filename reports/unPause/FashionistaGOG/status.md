@@ -4,8 +4,10 @@
 ### Invalid (0)
 ### Updated (0)
 ### Mirrored (0)
-### Valid (1657)
+### Valid (1038)
 *  [AAFVentrue.rar](https://www.moddb.com/addons/start/259073)
+*  [Alternative Main Menu Theme 458 1.0 2026-12-04T01-42Z QiyWsMW0.zip](https://www.nexusmods.com/vampirebloodlines/mods/458/?tab=files&file_id=1947)
+*  [Ancient Lore - Beckett Retexture-115-1-1565440102.zip](https://www.nexusmods.com/vampirebloodlines/mods/115/?tab=files&file_id=271)
 *  [Andrei_Zulu_Warform_Animalism_Beastform_v1.12_Made_By_MooCHa.rar](https://www.moddb.com/addons/start/300008)
 *  [Antitribu Mod Pack by Marius217-125-1-1574554692.rar](https://www.nexusmods.com/vampirebloodlines/mods/125/?tab=files&file_id=306)
 *  [Antitribu_1.1-Repack.zip](https://authored-files.wabbajack.org/Antitribu_1.1-Repack.zip_f9f184c9-157f-4f9a-bd2a-c83665667a0a)
@@ -14,6 +16,7 @@
 *  [asian_gangrel.zip](https://www.moddb.com/addons/start/17574)
 *  [asian_purple_malkavian_girl.zip](https://www.moddb.com/addons/start/17689)
 *  [ATM_crash_fix_v2.7z](https://www.moddb.com/downloads/start/97264)
+*  [Auspex Audio 452 1.0.1 2026-11-28T13-10Z bBDyMOt9.zip](https://www.nexusmods.com/vampirebloodlines/mods/452/?tab=files&file_id=1910)
 *  [BAEO_patch_1.0a.rar](https://www.moddb.com/downloads/start/315152)
 *  [BAEO.rar](https://www.moddb.com/downloads/start/313720)
 *  [Barabbah Addon - Repack.7z](https://authored-files.wabbajack.org/Barabbah Addon - Repack.7z_5b9970da-5ccf-431c-8db2-68df4e9174ee)
@@ -21,17 +24,14 @@
 *  [Beautiful Monster - Female Hands Retexture-74-1-1548960681.zip](https://www.nexusmods.com/vampirebloodlines/mods/74/?tab=files&file_id=169)
 *  [BeautifulMonsterRedux.rar](https://www.moddb.com/addons/start/17687)
 *  [Bimbo Nosferatu by katr-224-1-1659276458.rar](https://www.nexusmods.com/vampirebloodlines/mods/224/?tab=files&file_id=640)
-*  Bin_engine.dll
-*  Bin_loader_bugs_fix.ini
 *  Bin_vampire_python21.dll
 *  [Black-haired_Toreador_reskin.zip](https://www.moddb.com/addons/start/257201)
 *  [Blonde_Malkavian.zip](https://www.moddb.com/addons/start/32806)
 *  [Blood Countess Ventrue and Lasombra by Felizpe V3-51-3-0-1546091611.rar](https://www.nexusmods.com/vampirebloodlines/mods/51/?tab=files&file_id=164)
 *  [Blood Rayne Posters.rar](https://www.nexusmods.com/vampirebloodlines/mods/405/?tab=files&file_id=1557)
-*  [Bloodlines audio fix 207 2.2 2026-09-22T05-00Z MwNCqaJT.zip](https://www.nexusmods.com/vampirebloodlines/mods/207/?tab=files&file_id=1630)
+*  [Bloodlines Script Extender 445 0.7.2 2026-11-26T13-59Z 5lt3AZqs.zip](https://www.nexusmods.com/vampirebloodlines/mods/445/?tab=files&file_id=1871)
 *  [Bloodlines Voices Remastered Mod Version 1.02-307-1-02-1718799820.zip](https://www.nexusmods.com/vampirebloodlines/mods/307/?tab=files&file_id=1010)
-*  [BLOODLINES_EXTREME_2.2.1 - Repack.7z](https://authored-files.wabbajack.org/BLOODLINES_EXTREME_2.2.1 - Repack.7z_bd3f9a2a-3c56-41ba-8c77-6dc53ef25571)
-*  [BLOODLINES_EXTREME_2.2.1.zip](https://www.moddb.com/downloads/start/132997)
+*  [BLOODLINES_EXTREME_v2.2.12.zip](https://www.moddb.com/downloads/start/132997)
 *  [Bloodlines_Prelude_I_18.2.exe](https://www.moddb.com/downloads/start/242991)
 *  [Bloodlines_Prelude_I.7z](https://authored-files.wabbajack.org/Bloodlines_Prelude_I.7z_09041414-3313-4a0d-8d91-6219751083e3)
 *  [Bloodlines_Prelude_II - Repack.7z](https://authored-files.wabbajack.org/Bloodlines_Prelude_II - Repack.7z_6615162e-cf34-441c-8c54-a4523af79541)
@@ -43,35 +43,45 @@
 *  [Brujah opium-335-1-0-1735584083.rar](https://www.nexusmods.com/vampirebloodlines/mods/335/?tab=files&file_id=1143)
 *  [Brujah Replacer - Kit-395-1-5-1771381079.zip](https://www.nexusmods.com/vampirebloodlines/mods/395/?tab=files&file_id=1502)
 *  [Brujah Skin-319-2-0-1722106221.7z](https://www.nexusmods.com/vampirebloodlines/mods/319/?tab=files&file_id=1037)
-*  [CaineCam 436 1.4.0 2026-11-10T22-37Z lM8FDjwX.zip](https://www.nexusmods.com/vampirebloodlines/mods/436/?tab=files&file_id=1781)
-*  [CaineLight 442 1.1.0 2026-11-11T04-45Z z0HkuGUW.zip](https://www.nexusmods.com/vampirebloodlines/mods/442/?tab=files&file_id=1783)
-*  [CainePad Loader 432 1.4.0 2026-11-10T22-35Z inRGPwfH.zip](https://www.nexusmods.com/vampirebloodlines/mods/432/?tab=files&file_id=1778)
-*  [CaineSub Loader 437 1.2.0 2026-11-10T22-30Z KoaqQbZr.zip](https://www.nexusmods.com/vampirebloodlines/mods/437/?tab=files&file_id=1777)
+*  [CaineCam 436 1.6.5 2026-11-29T23-30Z YdZAhkAB.zip](https://www.nexusmods.com/vampirebloodlines/mods/436/?tab=files&file_id=1932)
+*  [CaineHud 439 1.4.2 2026-11-29T23-31Z 5lt3AZ38.zip](https://www.nexusmods.com/vampirebloodlines/mods/439/?tab=files&file_id=1933)
+*  [CaineLight 442 1.8.0 2026-11-15T15-06Z oZs9iBwF.zip](https://www.nexusmods.com/vampirebloodlines/mods/442/?tab=files&file_id=1825)
+*  [CaineLight 442 2.6.2 2026-11-29T23-34Z kxJn5Xn8.zip](https://www.nexusmods.com/vampirebloodlines/mods/442/?tab=files&file_id=1935)
+*  [CainePad Loader 432 1.8.4 2026-11-30T19-01Z mXQwoEwc.zip](https://www.nexusmods.com/vampirebloodlines/mods/432/?tab=files&file_id=1938)
+*  [CaineSub 437 1.4.2 2026-11-29T23-32Z FC1VUeVk.zip](https://www.nexusmods.com/vampirebloodlines/mods/437/?tab=files&file_id=1934)
+*  [CaineWorld 448 1.8.1 2026-11-29T17-48Z C6pEIcEI.zip](https://www.nexusmods.com/vampirebloodlines/mods/448/?tab=files&file_id=1931)
 *  [Camarilla_Edition_Reborn.1.exe](https://www.moddb.com/downloads/start/312734)
 *  [Carpet Texture Pack-152-1-0-1598207727.zip](https://www.nexusmods.com/vampirebloodlines/mods/152/?tab=files&file_id=423)
 *  [Carthian Damsel-225-1-01-1663357231.zip](https://www.nexusmods.com/vampirebloodlines/mods/225/?tab=files&file_id=651)
 *  [Casual Female Malkavian-267-1-0-1689345021.zip](https://www.nexusmods.com/vampirebloodlines/mods/267/?tab=files&file_id=833)
 *  [Character Eyes Improved-164-16-1719680547.rar](https://www.nexusmods.com/vampirebloodlines/mods/164/?tab=files&file_id=1015)
+*  [Cheat Menu 434 0.6 2026-11-18T19-22Z IHKBm2EA.zip](https://www.nexusmods.com/vampirebloodlines/mods/434/?tab=files&file_id=1838)
 *  [Chinatown_vampire.rar](https://www.moddb.com/addons/start/233551)
 *  [Clan_Quest_UPgraded_6-Repack.7z](https://authored-files.wabbajack.org/Clan_Quest_UPgraded_6-Repack.7z_4d441643-d32b-453b-919d-d6177557a1ce)
 *  [Clan_Quest_UPgraded_6.exe](https://www.moddb.com/downloads/start/317154)
+*  [Clan_Quest_UPgraded_Patch_10.exe](https://www.moddb.com/downloads/start/321235)
+*  [Clan_Quest_UPgraded_Patch_9 - Repack.zip](https://authored-files.wabbajack.org/Clan_Quest_UPgraded_Patch_9 - Repack.zip_edd062da-6cf3-4cf1-a1f2-c9b54cc0aa5c)
+*  [Clan_Quest_UPgraded_Patch_9.exe](https://www.moddb.com/downloads/start/319189)
 *  [Companion Mod Models-383-alpha-0-1-1764714074.zip](https://www.nexusmods.com/vampirebloodlines/mods/383/?tab=files&file_id=1398)
 *  [Companion_Mod_Core_Edition_v4 - Repack.7z](https://authored-files.wabbajack.org/Companion_Mod_Core_Edition_v4 - Repack.7z_e3668ef2-0eb9-4e1a-b9aa-0bd6c28c79a6)
 *  [Companion_Mod_Core_Edition_v4.exe](https://www.moddb.com/downloads/start/282830)
-*  [Computer Greeting-365-1-0-1764834066.7z](https://www.nexusmods.com/vampirebloodlines/mods/365/?tab=files&file_id=1400)
 *  [Corporate Goth Tremere-327-1-2-1762662636.rar](https://www.nexusmods.com/vampirebloodlines/mods/327/?tab=files&file_id=1355)
 *  [Corporate Goth Ventrue - male-52-1-0.zip](https://www.nexusmods.com/vampirebloodlines/mods/52/?tab=files&file_id=133)
 *  [Corporate Goth Ventrue-327-1-2-1762662537.rar](https://www.nexusmods.com/vampirebloodlines/mods/327/?tab=files&file_id=1354)
 *  [Cybergoth Girl-81-2-1553964828.zip](https://www.nexusmods.com/vampirebloodlines/mods/81/?tab=files&file_id=184)
 *  [Dalls_Vampire_v2-4-v2-0.7z](https://www.nexusmods.com/vampirebloodlines/mods/4/?tab=files&file_id=132)
 *  [Damon Salvatore Tremere V.5-29-5.rar](https://www.nexusmods.com/vampirebloodlines/mods/29/?tab=files&file_id=84)
+*  [Damsel retext-19-1-0.zip](https://www.nexusmods.com/vampirebloodlines/mods/19/?tab=files&file_id=25)
 *  dbghelp.dll
+*  [Dead Weight 455 b0.8.7 2026-11-28T18-36Z pmOMKVZY.zip](https://www.nexusmods.com/vampirebloodlines/mods/455/?tab=files&file_id=1918)
 *  [demonastery_female_t.zip](https://www.moddb.com/addons/start/259066)
 *  [Deranged_Darling.zip](https://www.moddb.com/addons/start/102284)
 *  [DXVK and DLLs 234 2.4 2026-09-03T16-29Z ADr08nZ2.zip](https://www.nexusmods.com/vampirebloodlines/mods/234/?tab=files&file_id=1607)
 *  [Dzengrave Brujah-380-2-1763535180.rar](https://www.nexusmods.com/vampirebloodlines/mods/380/?tab=files&file_id=1378)
 *  [E Mesh Edit-238-1-1-1671997987.7z](https://www.nexusmods.com/vampirebloodlines/mods/238/?tab=files&file_id=691)
+*  [Engine Fixes and Tweaks 446 1.4 2026-11-29T17-23Z P36Lz9UP.zip](https://www.nexusmods.com/vampirebloodlines/mods/446/?tab=files&file_id=1930)
 *  [Executable Icon Fixer.7z](https://www.nexusmods.com/site/mods/1996/?tab=files&file_id=8185)
+*  [Fashionista BLSE Plugins 365 1.0 2026-11-29T01-01Z xbAflhwa.zip](https://www.nexusmods.com/vampirebloodlines/mods/365/?tab=files&file_id=1921)
 *  [Fashionista Main Menu-365-0-0-1-1761803218.7z](https://www.nexusmods.com/vampirebloodlines/mods/365/?tab=files&file_id=1323)
 *  [Fem Joker Malkavian Skin-44-.zip](https://www.nexusmods.com/vampirebloodlines/mods/44/?tab=files&file_id=110)
 *  [Female Gangrel by Marius217-186-1-1629345561.rar](https://www.nexusmods.com/vampirebloodlines/mods/186/?tab=files&file_id=546)
@@ -79,7 +89,6 @@
 *  [Female Malkavian Outfit Replacer-259-v1-1-1684767973.zip](https://www.nexusmods.com/vampirebloodlines/mods/259/?tab=files&file_id=800)
 *  [Female_Malkavian_Armor_0_Reskin.zip](https://www.moddb.com/addons/start/287743)
 *  [Female_Tremere_Skin_Set_by_Neisseria.rar](https://www.moddb.com/addons/start/48304)
-*  [Fixes Adjustments 1.3 420 1.3 2026-11-06T16-11Z pmOMKVXe.zip](https://www.nexusmods.com/vampirebloodlines/mods/420/?tab=files&file_id=1755)
 *  [FmPc-220-2-0-1654877046.rar](https://www.nexusmods.com/vampirebloodlines/mods/220/?tab=files&file_id=623)
 *  [Food Texture Pack-53-1-0.zip](https://www.nexusmods.com/vampirebloodlines/mods/53/?tab=files&file_id=134)
 *  [Furniture Texture Pack - Base Pack 1.1-88-1-1-1594389794.zip](https://www.nexusmods.com/vampirebloodlines/mods/88/?tab=files&file_id=408)
@@ -90,8 +99,11 @@
 *  [Gangrel_fem.rar](https://www.moddb.com/addons/start/17572)
 *  [Gangrel_Male_by_Kenny_Willian.zip](https://www.moddb.com/addons/start/233356)
 *  [Gangrel_Male_Reskin.zip](https://www.moddb.com/addons/start/25615)
+*  [Generation with Blood Pool 459 1.0 2026-12-04T13-25Z q9cIWyIl.zip](https://www.nexusmods.com/vampirebloodlines/mods/459/?tab=files&file_id=1951)
 *  [Gerri Dandridge (Fright Night 2 New Blood) for Ventrue-50-1-0.rar](https://www.nexusmods.com/vampirebloodlines/mods/50/?tab=files&file_id=126)
 *  [Golden_Rose_v1.5.7z](https://www.moddb.com/addons/start/299724)
+*  [Goth Outfit - No Bracers-73-1-1548586811.zip](https://www.nexusmods.com/vampirebloodlines/mods/73/?tab=files&file_id=167)
+*  [Gunplay 454 1.2 2026-11-27T11-22Z 8NS1e3T7.zip](https://www.nexusmods.com/vampirebloodlines/mods/454/?tab=files&file_id=1886)
 *  [HandsomeNosferatu.1.rar](https://www.moddb.com/addons/start/174198)
 *  [HD Grounds morestuff-34-v1-2.rar](https://www.nexusmods.com/vampirebloodlines/mods/34/?tab=files&file_id=75)
 *  [HD Grounds part 2-34-v1-21.rar](https://www.nexusmods.com/vampirebloodlines/mods/34/?tab=files&file_id=76)
@@ -99,6 +111,12 @@
 *  [Hooded Nosferatu v1.1-100-v1-1-1557952530.rar](https://www.nexusmods.com/vampirebloodlines/mods/100/?tab=files&file_id=239)
 *  [HunterB-350-26-03-2025-1748136552.zip](https://www.nexusmods.com/vampirebloodlines/mods/350/?tab=files&file_id=1218)
 *  [HunterC (light-skinned hunter)-350-29-05-2025-1748542992.zip](https://www.nexusmods.com/vampirebloodlines/mods/350/?tab=files&file_id=1222)
+*  [Identity 457 1.0 2026-12-04T01-14Z reLYSzYc.zip](https://www.nexusmods.com/vampirebloodlines/mods/457/?tab=files&file_id=1943)
+*  [Imalia-214-1-0-1654874825.rar](https://www.nexusmods.com/vampirebloodlines/mods/214/?tab=files&file_id=616)
+*  [Interactive Lockpicking 450 1.0 2026-11-20T02-23Z inRGPw9V.zip](https://www.nexusmods.com/vampirebloodlines/mods/450/?tab=files&file_id=1840)
+*  [Isaac-17-1-0.zip](https://www.nexusmods.com/vampirebloodlines/mods/17/?tab=files&file_id=23)
+*  [Jeanette and therese retexture-14-1-0.zip](https://www.nexusmods.com/vampirebloodlines/mods/14/?tab=files&file_id=19)
+*  [Jeanette mesh edit-222-1-1655221165.7z](https://www.nexusmods.com/vampirebloodlines/mods/222/?tab=files&file_id=626)
 *  [Jenya's female toreador pc-149-1-0-1594830583.zip](https://www.nexusmods.com/vampirebloodlines/mods/149/?tab=files&file_id=412)
 *  [LA By Night - Repack.zip](https://authored-files.wabbajack.org/LA By Night - Repack.zip_e2b1c1c0-2a41-4b19-8f2b-5cd5bd928633)
 *  [LA_by_Night_-_Patch_2.5.6a_hotfix.exe](https://www.moddb.com/downloads/start/313966)
@@ -112,8 +130,6 @@
 *  [Le beard 427 1 2026-10-04T06-45Z UIdbpg6S.rar](https://www.nexusmods.com/vampirebloodlines/mods/427/?tab=files&file_id=1661)
 *  [Libertarian Ventrue-317-1-0-1719329227.zip](https://www.nexusmods.com/vampirebloodlines/mods/317/?tab=files&file_id=1013)
 *  [Lily UV map fix-237-1-1671754711.7z](https://www.nexusmods.com/vampirebloodlines/mods/237/?tab=files&file_id=688)
-*  Loader.dll
-*  Loader.exe
 *  [Lockpicking icons for UP-308-1-0-1717262414.rar](https://www.nexusmods.com/vampirebloodlines/mods/308/?tab=files&file_id=998)
 *  [Lovely Degenerate - Director's Cut-96-2-0-1684714169.zip](https://www.nexusmods.com/vampirebloodlines/mods/96/?tab=files&file_id=798)
 *  [Mad_Malk_V1.rar](https://www.moddb.com/addons/start/17589)
@@ -126,6 +142,7 @@
 *  [malk_noir-45-2-0.zip](https://www.nexusmods.com/vampirebloodlines/mods/45/?tab=files&file_id=115)
 *  [Malkavian Goth Female-378-0-0-2-1773727955.7z](https://www.nexusmods.com/vampirebloodlines/mods/378/?tab=files&file_id=1516)
 *  [Malkavian Replacer - Mads-381-1-5-1771377854.zip](https://www.nexusmods.com/vampirebloodlines/mods/381/?tab=files&file_id=1495)
+*  [Malkavian Whispers Reloaded 1.0.1 365 1.0.1 2026-11-27T19-35Z hOn8j5sW.zip](https://www.nexusmods.com/vampirebloodlines/mods/365/?tab=files&file_id=1899)
 *  [Malkavian Whispers UPgraded Patch-369-1-1-1762064393.zip](https://www.nexusmods.com/vampirebloodlines/mods/369/?tab=files&file_id=1333)
 *  [Malkavian Whispers UPgraded-369-1-0-1762058485.zip](https://www.nexusmods.com/vampirebloodlines/mods/369/?tab=files&file_id=1331)
 *  [Malkavian_-_Goth_Re-skin.rar](https://www.moddb.com/addons/start/51066)
@@ -137,6 +154,7 @@
 *  [MalkGirl-7-1-0.rar](https://www.nexusmods.com/vampirebloodlines/mods/7/?tab=files&file_id=6)
 *  [materials.1.rar](https://www.moddb.com/addons/start/195088)
 *  [MavenCousland Toreador male-379-1-1762749156.zip](https://www.nexusmods.com/vampirebloodlines/mods/379/?tab=files&file_id=1360)
+*  [Maximillian strauss retexture-21-1-0.zip](https://www.nexusmods.com/vampirebloodlines/mods/21/?tab=files&file_id=27)
 *  [Mercurio Retexture - 4096x2048-156-1-1-1599728978.zip](https://www.nexusmods.com/vampirebloodlines/mods/156/?tab=files&file_id=447)
 *  [Metalhead_Gangrel.rar](https://www.moddb.com/addons/start/216669)
 *  [Mingxiao-213-1-0-1654874420.rar](https://www.nexusmods.com/vampirebloodlines/mods/213/?tab=files&file_id=615)
@@ -146,9 +164,7 @@
 *  [Mod.Organizer-2.5.2.7z](https://github.com/ModOrganizer2/modorganizer/releases/download/v2.5.2/Mod.Organizer-2.5.2.7z)
 *  [Model Texture Separation 3 3 234 2.4 2026-08-27T17-24Z UIdbpgeI.zip](https://www.nexusmods.com/vampirebloodlines/mods/234/?tab=files&file_id=1601)
 *  [ModernTorFemale(Fixed)-192-2-1a-1634819804.zip](https://www.nexusmods.com/vampirebloodlines/mods/192/?tab=files&file_id=557)
-*  [Murmurs of Madness brighter VtMB Reshade-361-1-0-1756893396.7z](https://www.nexusmods.com/vampirebloodlines/mods/361/?tab=files&file_id=1267)
-*  [Murmurs of Madness VtMB Reshade-361-1-0-1756893355.7z](https://www.nexusmods.com/vampirebloodlines/mods/361/?tab=files&file_id=1265)
-*  [Music HUSHED-368-1-0-1762028492.7z](https://www.nexusmods.com/vampirebloodlines/mods/368/?tab=files&file_id=1330)
+*  [neck seam FIX-14-.zip](https://www.nexusmods.com/vampirebloodlines/mods/14/?tab=files&file_id=21)
 *  [Neonate Gangrel 408 1 2026-07-09T06-09Z NWgpcFfK.rar](https://www.nexusmods.com/vampirebloodlines/mods/408/?tab=files&file_id=1582)
 *  [Neu Ventrue-371-1-1762325963.rar](https://www.nexusmods.com/vampirebloodlines/mods/371/?tab=files&file_id=1339)
 *  [New Badass Prince LaCroix-56-1-1540324215.rar](https://www.nexusmods.com/vampirebloodlines/mods/56/?tab=files&file_id=139)
@@ -158,7 +174,6 @@
 *  [NewPCMod.1.rar](https://www.moddb.com/addons/start/174197)
 *  [NightIsBlack-215-2-0-1654875399.rar](https://www.nexusmods.com/vampirebloodlines/mods/215/?tab=files&file_id=618)
 *  [No-Eccentric_Malk.1.rar](https://www.moddb.com/addons/start/179610)
-*  [Nocturnal Excess (ENB-ReShade)-102-2-0-1577916841.zip](https://www.nexusmods.com/vampirebloodlines/mods/102/?tab=files&file_id=345)
 *  [Normal Nosferatu-299-1-1714429815.rar](https://www.nexusmods.com/vampirebloodlines/mods/299/?tab=files&file_id=977)
 *  [nosf_male.zip](https://www.moddb.com/addons/start/79181)
 *  [Nosferatu Gentleman-328-1-1727791218.rar](https://www.nexusmods.com/vampirebloodlines/mods/328/?tab=files&file_id=1083)
@@ -175,11 +190,15 @@
 *  [Optional Art and Immersion-234-2-2-1770217647.zip](https://www.nexusmods.com/vampirebloodlines/mods/234/?tab=files&file_id=1488)
 *  [overhauled first-person hands models-271-1-1-1695148376.zip](https://www.nexusmods.com/vampirebloodlines/mods/271/?tab=files&file_id=876)
 *  [Pc for Brujah Male by Marius217-132-1-1584673201.rar](https://www.nexusmods.com/vampirebloodlines/mods/132/?tab=files&file_id=357)
+*  [Petrea's Remastered Textures-144-0-1-1590850460.rar](https://www.nexusmods.com/vampirebloodlines/mods/144/?tab=files&file_id=398)
+*  [Photo Mode 456 1.1 2026-12-04T00-47Z sPCTRqTq.zip](https://www.nexusmods.com/vampirebloodlines/mods/456/?tab=files&file_id=1942)
+*  [Pisha retexture-15-1-0.zip](https://www.nexusmods.com/vampirebloodlines/mods/15/?tab=files&file_id=20)
 *  [Player Characters Improved-163-7-1741784862.rar](https://www.nexusmods.com/vampirebloodlines/mods/163/?tab=files&file_id=1194)
 *  [Posters 2D.rar](https://www.nexusmods.com/vampirebloodlines/mods/405/?tab=files&file_id=1558)
 *  [Posters Mod-231-1-0-1665492400.zip](https://www.nexusmods.com/vampirebloodlines/mods/231/?tab=files&file_id=662)
 *  [Prelude Characters-165-30-1761641912.rar](https://www.nexusmods.com/vampirebloodlines/mods/165/?tab=files&file_id=1313)
 *  [Prelude Male Hunter Improved-370-1-1762071923.rar](https://www.nexusmods.com/vampirebloodlines/mods/370/?tab=files&file_id=1335)
+*  [Pretty as a Flower - A Lily Reskin-130-1-0-1583063947.7z](https://www.nexusmods.com/vampirebloodlines/mods/130/?tab=files&file_id=354)
 *  [Profile Sync-60690-2-2-0-1767828121.zip](https://www.nexusmods.com/skyrimspecialedition/mods/60690/?tab=files&file_id=706651)
 *  [ProudStannerman Toreador-376-1-1762488690.rar](https://www.nexusmods.com/vampirebloodlines/mods/376/?tab=files&file_id=1348)
 *  [ProudStannerman Tremere-376-1-1762480761.rar](https://www.nexusmods.com/vampirebloodlines/mods/376/?tab=files&file_id=1347)
@@ -189,7 +208,6 @@
 *  [Root Builder 5.0.5-31720-5-0-5-1722935359.zip](https://www.nexusmods.com/skyrimspecialedition/mods/31720/?tab=files&file_id=528774)
 *  [Samantha Female Player Replacer-251-1-0-1678950330.zip](https://www.nexusmods.com/vampirebloodlines/mods/251/?tab=files&file_id=752)
 *  [sequined_gown.zip-47-1-3.zip](https://www.nexusmods.com/vampirebloodlines/mods/47/?tab=files&file_id=118)
-*  [Set Malkavians Font to Standard Font-365-1-0-1764834313.7z](https://www.nexusmods.com/vampirebloodlines/mods/365/?tab=files&file_id=1401)
 *  [Sexy Long Hair Female Toreador by Felizpe V3-63-3-0-1568577739.rar](https://www.nexusmods.com/vampirebloodlines/mods/63/?tab=files&file_id=287)
 *  [silentmasqu.7z](https://authored-files.wabbajack.org/silentmasqu.7z_05b139bd-1e6c-4133-b0f8-356b132f4703)
 *  [silentmasqu.exe](https://www.moddb.com/downloads/start/17610)
@@ -199,6 +217,7 @@
 *  [Street Sign Texture Pack-106-1-0-1-1594482809.zip](https://www.nexusmods.com/vampirebloodlines/mods/106/?tab=files&file_id=410)
 *  [Subtle Female Malkavian-1-1-01.7z](https://www.nexusmods.com/vampirebloodlines/mods/1/?tab=files&file_id=1)
 *  [Sweet Heather by Skeletoff-212-1-2-1654873880.rar](https://www.nexusmods.com/vampirebloodlines/mods/212/?tab=files&file_id=614)
+*  [Tainted Love - A Heather Skin Pack-73-1-1548527293.zip](https://www.nexusmods.com/vampirebloodlines/mods/73/?tab=files&file_id=166)
 *  [terrible nosferatu-243-1-0-1673418331.7z](https://www.nexusmods.com/vampirebloodlines/mods/243/?tab=files&file_id=696)
 *  [The Crow Malkavian 1.1-331-1-1-1733951998.zip](https://www.nexusmods.com/vampirebloodlines/mods/331/?tab=files&file_id=1129)
 *  [The Final Nights Characters-165-25-1730823364.rar](https://www.nexusmods.com/vampirebloodlines/mods/165/?tab=files&file_id=1104)
@@ -234,639 +253,6 @@
 *  [Uninterrupted BGM-303-1-0-0-1715531411.7z](https://www.nexusmods.com/vampirebloodlines/mods/303/?tab=files&file_id=988)
 *  [Unique_Gangrel.zip](https://www.moddb.com/addons/start/177681)
 *  [Unofficial Patch-324-1-0-1722433956.zip](https://www.nexusmods.com/vampirebloodlines/mods/324/?tab=files&file_id=1051)
-*  Unofficial_Patch_cfg_autoexec.cfg
-*  Unofficial_Patch_cfg_skill1.cfg
-*  Unofficial_Patch_cfg_user.cfg
-*  Unofficial_Patch_dlg_chinatown_barabus.dlg
-*  Unofficial_Patch_dlg_chinatown_garyphone.dlg
-*  Unofficial_Patch_dlg_chinatown_ji.dlg
-*  Unofficial_Patch_dlg_chinatown_kiki.dlg
-*  Unofficial_Patch_dlg_chinatown_lufang.dlg
-*  Unofficial_Patch_dlg_chinatown_mandarin.dlg
-*  Unofficial_Patch_dlg_chinatown_ricky.dlg
-*  Unofficial_Patch_dlg_chinatown_shu.dlg
-*  Unofficial_Patch_dlg_chinatown_tseng.dlg
-*  Unofficial_Patch_dlg_chinatown_wongho.dlg
-*  Unofficial_Patch_dlg_chinatown_zygaena.dlg
-*  Unofficial_Patch_dlg_downtown la_bishop_vick.dlg
-*  Unofficial_Patch_dlg_downtown la_boris.dlg
-*  Unofficial_Patch_dlg_downtown la_bum_disease_female.dlg
-*  Unofficial_Patch_dlg_downtown la_bum_disease_male.dlg
-*  Unofficial_Patch_dlg_downtown la_bum.dlg
-*  Unofficial_Patch_dlg_downtown la_chunk2.dlg
-*  Unofficial_Patch_dlg_downtown la_chunk3.dlg
-*  Unofficial_Patch_dlg_downtown la_danecopconvo1.dlg
-*  Unofficial_Patch_dlg_downtown la_dema.dlg
-*  Unofficial_Patch_dlg_downtown la_dirty_cop.dlg
-*  Unofficial_Patch_dlg_downtown la_hannah.dlg
-*  Unofficial_Patch_dlg_downtown la_igor.dlg
-*  Unofficial_Patch_dlg_downtown la_jezebel_locke.dlg
-*  Unofficial_Patch_dlg_downtown la_junkie_girl.dlg
-*  Unofficial_Patch_dlg_downtown la_larry.dlg
-*  Unofficial_Patch_dlg_downtown la_milligan.dlg
-*  Unofficial_Patch_dlg_downtown la_prince1.dlg
-*  Unofficial_Patch_dlg_downtown la_prince2.dlg
-*  Unofficial_Patch_dlg_downtown la_skelter.dlg
-*  Unofficial_Patch_dlg_downtown la_tin_can_bill.dlg
-*  Unofficial_Patch_dlg_downtown la_tutorial_security_guard.dlg
-*  Unofficial_Patch_dlg_downtown la_venus.dlg
-*  Unofficial_Patch_dlg_generic_doll1.dlg
-*  Unofficial_Patch_dlg_generic_doll2.dlg
-*  Unofficial_Patch_dlg_generic_doll3.dlg
-*  Unofficial_Patch_dlg_generic_hunter1.dlg
-*  Unofficial_Patch_dlg_generic_hunterv.dlg
-*  Unofficial_Patch_dlg_generic_mcfly.dlg
-*  Unofficial_Patch_dlg_generic_prostitute.dlg
-*  Unofficial_Patch_dlg_giovanni_adam.dlg
-*  Unofficial_Patch_dlg_giovanni_christopher.dlg
-*  Unofficial_Patch_dlg_giovanni_luca.dlg
-*  Unofficial_Patch_dlg_giovanni_maria.dlg
-*  Unofficial_Patch_dlg_giovanni_mira.dlg
-*  Unofficial_Patch_dlg_giovanni_nadia.dlg
-*  Unofficial_Patch_dlg_giovanni_victor.dlg
-*  Unofficial_Patch_dlg_hollywood_andrei.dlg
-*  Unofficial_Patch_dlg_hollywood_ash_lookalike.dlg
-*  Unofficial_Patch_dlg_hollywood_ash.dlg
-*  Unofficial_Patch_dlg_hollywood_courier.dlg
-*  Unofficial_Patch_dlg_hollywood_dhatter.dlg
-*  Unofficial_Patch_dlg_hollywood_flynn.dlg
-*  Unofficial_Patch_dlg_hollywood_isaac.dlg
-*  Unofficial_Patch_dlg_hollywood_misti.dlg
-*  Unofficial_Patch_dlg_hollywood_romero.dlg
-*  Unofficial_Patch_dlg_hollywood_samantha.dlg
-*  Unofficial_Patch_dlg_hollywood_slater.dlg
-*  Unofficial_Patch_dlg_hollywood_sweeper.dlg
-*  Unofficial_Patch_dlg_hollywood_tommy.dlg
-*  Unofficial_Patch_dlg_hollywood_vv.dlg
-*  Unofficial_Patch_dlg_main characters_beckett.dlg
-*  Unofficial_Patch_dlg_main characters_caine.dlg
-*  Unofficial_Patch_dlg_main characters_gary.dlg
-*  Unofficial_Patch_dlg_main characters_heather.dlg
-*  Unofficial_Patch_dlg_main characters_jack_tutorial.dlg
-*  Unofficial_Patch_dlg_main characters_jack.dlg
-*  Unofficial_Patch_dlg_main characters_johansen.dlg
-*  Unofficial_Patch_dlg_main characters_mingxiao.dlg
-*  Unofficial_Patch_dlg_main characters_mingxiao2.dlg
-*  Unofficial_Patch_dlg_main characters_nines.dlg
-*  Unofficial_Patch_dlg_main characters_regent.dlg
-*  Unofficial_Patch_dlg_santa monica_arthur.dlg
-*  Unofficial_Patch_dlg_santa monica_bertram.dlg
-*  Unofficial_Patch_dlg_santa monica_brian.dlg
-*  Unofficial_Patch_dlg_santa monica_cal.dlg
-*  Unofficial_Patch_dlg_santa monica_chunk.dlg
-*  Unofficial_Patch_dlg_santa monica_clinic_guard.dlg
-*  Unofficial_Patch_dlg_santa monica_copper.dlg
-*  Unofficial_Patch_dlg_santa monica_danielle.dlg
-*  Unofficial_Patch_dlg_santa monica_doris.dlg
-*  Unofficial_Patch_dlg_santa monica_e.dlg
-*  Unofficial_Patch_dlg_santa monica_jeanette.dlg
-*  Unofficial_Patch_dlg_santa monica_julius.dlg
-*  Unofficial_Patch_dlg_santa monica_killer.dlg
-*  Unofficial_Patch_dlg_santa monica_knox.dlg
-*  Unofficial_Patch_dlg_santa monica_lily.dlg
-*  Unofficial_Patch_dlg_santa monica_malcolm.dlg
-*  Unofficial_Patch_dlg_santa monica_mercurio.dlg
-*  Unofficial_Patch_dlg_santa monica_noir_cop.dlg
-*  Unofficial_Patch_dlg_santa monica_nurse.dlg
-*  Unofficial_Patch_dlg_santa monica_rosa.dlg
-*  Unofficial_Patch_dlg_santa monica_smblueblood.dlg
-*  Unofficial_Patch_dlg_santa monica_smphone.dlg
-*  Unofficial_Patch_dlg_santa monica_stan_gimble.dlg
-*  Unofficial_Patch_dlg_santa monica_therese.dlg
-*  Unofficial_Patch_dlg_santa monica_thug.dlg
-*  Unofficial_Patch_dlg_santa monica_tourette.dlg
-*  Unofficial_Patch_dlg_santa monica_trip.dlg
-*  Unofficial_Patch_dlg_santa monica_vandal.dlg
-*  Unofficial_Patch_dlg_warrens_imalia.dlg
-*  Unofficial_Patch_dlg_warrens_mitnick.dlg
-*  Unofficial_Patch_maps_ch_cloud_1.bsp
-*  Unofficial_Patch_maps_ch_dragon_1.bsp
-*  Unofficial_Patch_maps_ch_fishmarket_1.bsp
-*  Unofficial_Patch_maps_ch_fulab_1.bsp
-*  Unofficial_Patch_maps_ch_glaze_1.bsp
-*  Unofficial_Patch_maps_ch_hub_1.bsp
-*  Unofficial_Patch_maps_ch_lotus_1.bsp
-*  Unofficial_Patch_maps_ch_ramen_1.bsp
-*  Unofficial_Patch_maps_ch_temple_1.bsp
-*  Unofficial_Patch_maps_ch_temple_2.bsp
-*  Unofficial_Patch_maps_ch_temple_3.bsp
-*  Unofficial_Patch_maps_ch_temple_4.bsp
-*  Unofficial_Patch_maps_ch_tsengs_1.bsp
-*  Unofficial_Patch_maps_graphs_ch_hub_1.ain
-*  Unofficial_Patch_maps_graphs_ch_temple_2.ain
-*  Unofficial_Patch_maps_graphs_hw_warrens_4.ain
-*  Unofficial_Patch_maps_graphs_la_confession_1.ain
-*  Unofficial_Patch_maps_graphs_la_hub_1.ain
-*  Unofficial_Patch_maps_graphs_la_museum_1.ain
-*  Unofficial_Patch_maps_graphs_la_parkinggarage_1.ain
-*  Unofficial_Patch_maps_graphs_sm_hub_1.ain
-*  Unofficial_Patch_maps_graphs_sm_hub_2.ain
-*  Unofficial_Patch_maps_graphs_sm_warehouse_1.ain
-*  Unofficial_Patch_maps_graphs_sp_genesisdevice_1.loc
-*  Unofficial_Patch_maps_graphs_sp_theatre.loc
-*  Unofficial_Patch_maps_graphs_sp_tutorial_1.ain
-*  Unofficial_Patch_maps_graphs_sp_tutorial_1.loc
-*  Unofficial_Patch_maps_hw_609_1.bsp
-*  Unofficial_Patch_maps_hw_ash_sewer_1.bsp
-*  Unofficial_Patch_maps_hw_asphole_1.bsp
-*  Unofficial_Patch_maps_hw_cemetery_1.bsp
-*  Unofficial_Patch_maps_hw_chateau_1.bsp
-*  Unofficial_Patch_maps_hw_chinese_1.bsp
-*  Unofficial_Patch_maps_hw_hub_1.bsp
-*  Unofficial_Patch_maps_hw_jewelry_1.bsp
-*  Unofficial_Patch_maps_hw_luckystar_1.bsp
-*  Unofficial_Patch_maps_hw_metalhead_1.bsp
-*  Unofficial_Patch_maps_hw_netcafe_1.bsp
-*  Unofficial_Patch_maps_hw_redspot_1.bsp
-*  Unofficial_Patch_maps_hw_sinbin_1.bsp
-*  Unofficial_Patch_maps_hw_tawni_1.bsp
-*  Unofficial_Patch_maps_hw_vesuvius_1.bsp
-*  Unofficial_Patch_maps_hw_warrens_1.bsp
-*  Unofficial_Patch_maps_hw_warrens_2.bsp
-*  Unofficial_Patch_maps_hw_warrens_2b.bsp
-*  Unofficial_Patch_maps_hw_warrens_3.bsp
-*  Unofficial_Patch_maps_hw_warrens_5.bsp
-*  Unofficial_Patch_maps_la_abandoned_building_1.bsp
-*  Unofficial_Patch_maps_la_bradbury_1.bsp
-*  Unofficial_Patch_maps_la_bradbury_2.bsp
-*  Unofficial_Patch_maps_la_bradbury_3.bsp
-*  Unofficial_Patch_maps_la_chantry_1.bsp
-*  Unofficial_Patch_maps_la_confession_1.bsp
-*  Unofficial_Patch_maps_la_crackhouse_1.bsp
-*  Unofficial_Patch_maps_la_dane_1.bsp
-*  Unofficial_Patch_maps_la_empire_1.bsp
-*  Unofficial_Patch_maps_la_empire_2.bsp
-*  Unofficial_Patch_maps_la_empire_3.bsp
-*  Unofficial_Patch_maps_la_expipe_1.bsp
-*  Unofficial_Patch_maps_la_hospital_1.bsp
-*  Unofficial_Patch_maps_la_hub_1.bsp
-*  Unofficial_Patch_maps_la_library_1.bsp
-*  Unofficial_Patch_maps_la_malkavian_1.bsp
-*  Unofficial_Patch_maps_la_malkavian_2.bsp
-*  Unofficial_Patch_maps_la_malkavian_3.bsp
-*  Unofficial_Patch_maps_la_malkavian_3b.bsp
-*  Unofficial_Patch_maps_la_malkavian_4.bsp
-*  Unofficial_Patch_maps_la_malkavian_5.bsp
-*  Unofficial_Patch_maps_la_museum_1.bsp
-*  Unofficial_Patch_maps_la_parkinggarage_1.bsp
-*  Unofficial_Patch_maps_la_plaguebearer_sewer_1.bsp
-*  Unofficial_Patch_maps_la_skyline_1.bsp
-*  Unofficial_Patch_maps_la_ventruetower_1.bsp
-*  Unofficial_Patch_maps_la_ventruetower_1b.bsp
-*  Unofficial_Patch_maps_la_ventruetower_2.bsp
-*  Unofficial_Patch_maps_la_ventruetower_3.bsp
-*  Unofficial_Patch_maps_sm_apartment_1.bsp
-*  Unofficial_Patch_maps_sm_asylum_1.bsp
-*  Unofficial_Patch_maps_sm_bailbonds_1.bsp
-*  Unofficial_Patch_maps_sm_basement_1.bsp
-*  Unofficial_Patch_maps_sm_beachhouse_1.bsp
-*  Unofficial_Patch_maps_sm_coffee_1.bsp
-*  Unofficial_Patch_maps_sm_diner_1.bsp
-*  Unofficial_Patch_maps_sm_gallery_1.bsp
-*  Unofficial_Patch_maps_sm_hub_1.bsp
-*  Unofficial_Patch_maps_sm_hub_2.bsp
-*  Unofficial_Patch_maps_sm_junkyard_1.bsp
-*  Unofficial_Patch_maps_sm_medical_1.bsp
-*  Unofficial_Patch_maps_sm_oceanhouse_1.bsp
-*  Unofficial_Patch_maps_sm_oceanhouse_2.bsp
-*  Unofficial_Patch_maps_sm_pawnshop_1.bsp
-*  Unofficial_Patch_maps_sm_pawnshop_2.bsp
-*  Unofficial_Patch_maps_sm_pier_1.bsp
-*  Unofficial_Patch_maps_sm_shreknet_1.bsp
-*  Unofficial_Patch_maps_sm_tattoo.bsp
-*  Unofficial_Patch_maps_sm_warehouse_1.bsp
-*  Unofficial_Patch_maps_sp_endsequences_a.bsp
-*  Unofficial_Patch_maps_sp_endsequences_b.bsp
-*  Unofficial_Patch_maps_sp_epilogue.bsp
-*  Unofficial_Patch_maps_sp_giovanni_1.bsp
-*  Unofficial_Patch_maps_sp_giovanni_2a.bsp
-*  Unofficial_Patch_maps_sp_giovanni_2b.bsp
-*  Unofficial_Patch_maps_sp_giovanni_3.bsp
-*  Unofficial_Patch_maps_sp_giovanni_4.bsp
-*  Unofficial_Patch_maps_sp_masquerade_1.bsp
-*  Unofficial_Patch_maps_sp_ninesintro.bsp
-*  Unofficial_Patch_maps_sp_observatory_1.bsp
-*  Unofficial_Patch_maps_sp_observatory_2.bsp
-*  Unofficial_Patch_maps_sp_soc_1.bsp
-*  Unofficial_Patch_maps_sp_soc_2.bsp
-*  Unofficial_Patch_maps_sp_soc_3.bsp
-*  Unofficial_Patch_maps_sp_soc_4.bsp
-*  Unofficial_Patch_maps_sp_taxiride.bsp
-*  Unofficial_Patch_maps_sp_theatre.bsp
-*  Unofficial_Patch_maps_sp_tutorial_1.bsp
-*  Unofficial_Patch_materials_decals_pictures_loft002.vmt
-*  Unofficial_Patch_materials_decals_pictures_loft003.vmt
-*  Unofficial_Patch_materials_decals_pictures_loft004.vmt
-*  Unofficial_Patch_materials_decals_pictures_loft005.vmt
-*  Unofficial_Patch_materials_decals_pictures_loft006.vmt
-*  Unofficial_Patch_materials_decals_pictures_loft007.vmt
-*  Unofficial_Patch_materials_decals_pictures_loft008.vmt
-*  Unofficial_Patch_materials_decals_pictures_loft009.vmt
-*  Unofficial_Patch_materials_decals_pictures_loft010.vmt
-*  Unofficial_Patch_materials_decals_signs_applications.vmt
-*  Unofficial_Patch_materials_decals_signs_backtoschoolsale.vmt
-*  Unofficial_Patch_materials_decals_signs_chubmenu.vmt
-*  Unofficial_Patch_materials_decals_signs_everett.vmt
-*  Unofficial_Patch_materials_decals_signs_grillmenu.vmt
-*  Unofficial_Patch_materials_decals_signs_orderhere.vmt
-*  Unofficial_Patch_materials_decals_signs_peepshow2.vmt
-*  Unofficial_Patch_materials_decals_signs_securearea.vmt
-*  Unofficial_Patch_materials_decals_signs_smokeshop.vmt
-*  Unofficial_Patch_materials_decals_signs_tata.vmt
-*  Unofficial_Patch_materials_decals_signs_tatb.vmt
-*  Unofficial_Patch_materials_decals_signs_tatc.vmt
-*  Unofficial_Patch_materials_decals_signs_tatd.vmt
-*  Unofficial_Patch_materials_decals_signs_tate.vmt
-*  Unofficial_Patch_materials_decals_signs_tatf.vmt
-*  Unofficial_Patch_materials_decals_signs_tatg.vmt
-*  Unofficial_Patch_materials_decals_signs_tath.vmt
-*  Unofficial_Patch_materials_decals_signs_tati.vmt
-*  Unofficial_Patch_materials_decals_signs_tatj.vmt
-*  Unofficial_Patch_materials_decals_signs_tatk.vmt
-*  Unofficial_Patch_materials_decals_signs_tatl.vmt
-*  Unofficial_Patch_materials_decals_signs_tatm.vmt
-*  Unofficial_Patch_materials_decals_signs_tatn.vmt
-*  Unofficial_Patch_materials_decals_signs_tato.vmt
-*  Unofficial_Patch_materials_decals_signs_tatp.vmt
-*  Unofficial_Patch_materials_decals_signs_tatq.vmt
-*  Unofficial_Patch_materials_decals_signs_tatr.vmt
-*  Unofficial_Patch_materials_decals_signs_tats.vmt
-*  Unofficial_Patch_materials_decals_signs_tatt.vmt
-*  Unofficial_Patch_materials_decals_signs_tatu.vmt
-*  Unofficial_Patch_materials_decals_signs_tatv.vmt
-*  Unofficial_Patch_materials_decals_signs_tatw.vmt
-*  Unofficial_Patch_materials_decals_signs_thomas.vmt
-*  Unofficial_Patch_materials_decals_signs_trnsigna.vmt
-*  Unofficial_Patch_materials_hud_disciplines_bloodheal_fullbright.vmt
-*  Unofficial_Patch_materials_hud_disciplines_divinelight_fullbright.vmt
-*  Unofficial_Patch_materials_hud_disciplines_holysight_fullbright.vmt
-*  Unofficial_Patch_materials_hud_hotkeywindow.tth
-*  Unofficial_Patch_materials_hud_hotkeywindow.ttz
-*  Unofficial_Patch_materials_hud_infobar_icons_inventory_full.vmt
-*  Unofficial_Patch_materials_hud_infobar_icons_lockpicking_skill_success.vmt
-*  Unofficial_Patch_materials_hud_infobar_icons_masquerade_enforced.vmt
-*  Unofficial_Patch_materials_hud_inventory_images_general_items_garys_tape.tth
-*  Unofficial_Patch_materials_hud_inventory_images_general_items_garysphoto.vmt
-*  Unofficial_Patch_materials_hud_new_ui_bloodbarfill.tth
-*  Unofficial_Patch_materials_interface_mainmenu_vtm_title.tth
-*  Unofficial_Patch_materials_interface_mainmenu_vtm_title.ttz
-*  Unofficial_Patch_materials_interface_tipinfoscreen_background_default.tth
-*  Unofficial_Patch_materials_interface_tipinfoscreen_background_default.ttz
-*  Unofficial_Patch_materials_interface_tipinfoscreen_overlay_info.tth
-*  Unofficial_Patch_materials_interface_tipinfoscreen_overlay_info.ttz
-*  Unofficial_Patch_materials_models_character_npc_unique_chinatown_mandarin_mandaringlasses.vmt
-*  Unofficial_Patch_materials_models_character_npc_unique_santa_monica_kilpatrick_kilpatricklens.vmt
-*  Unofficial_Patch_materials_models_character_pc_male_nosferatu_armor2_eyeball_l.vmt
-*  Unofficial_Patch_materials_models_character_pc_male_nosferatu_armor2_eyeball_r.vmt
-*  Unofficial_Patch_materials_models_hands_female_gangrel_FGHandbottom.tth
-*  Unofficial_Patch_materials_models_hands_female_gangrel_FGHandbottom.ttz
-*  Unofficial_Patch_materials_models_hands_female_gangrel_FGHandtop.tth
-*  Unofficial_Patch_materials_models_hands_female_gangrel_FGHandtop.ttz
-*  Unofficial_Patch_materials_models_hands_male_gangrel_MGHandbottom_normal.tth
-*  Unofficial_Patch_materials_models_hands_male_gangrel_MGHandbottom_normal.ttz
-*  Unofficial_Patch_materials_models_hands_male_gangrel_MGHandtop_normal.tth
-*  Unofficial_Patch_materials_models_hands_male_gangrel_MGHandtop_normal.ttz
-*  Unofficial_Patch_materials_models_items_garys_tape_garys_tape.ttz
-*  Unofficial_Patch_materials_models_items_garys_tape_garys_tape.vmt
-*  Unofficial_Patch_materials_models_items_lillyonbeachphoto_beach.tth
-*  Unofficial_Patch_materials_models_items_lillyonbeachphoto_beach.ttz
-*  Unofficial_Patch_materials_models_scenery_furniture_refrigerator_logo.vmt
-*  Unofficial_Patch_materials_models_scenery_furniture_toileta_toiletatanktp.vmt
-*  Unofficial_Patch_materials_models_scenery_misc_bottles_bttla.tth
-*  Unofficial_Patch_materials_models_scenery_misc_bottles_bttla.ttz
-*  Unofficial_Patch_materials_models_scenery_misc_bottles_bttlb.tth
-*  Unofficial_Patch_materials_models_scenery_misc_bottles_bttlb.ttz
-*  Unofficial_Patch_materials_models_scenery_misc_bottles_bttlc.tth
-*  Unofficial_Patch_materials_models_scenery_misc_bottles_bttlc.ttz
-*  Unofficial_Patch_materials_models_scenery_structural_toll_gate_stuff_boothsuper.vmt
-*  Unofficial_Patch_materials_models_scenery_vehicles_1970chevymalibu_1970chevymalibutexture.vmt
-*  Unofficial_Patch_materials_models_scenery_vehicles_yugo_interior.vmt
-*  Unofficial_Patch_materials_objects_vesgirle.tth
-*  Unofficial_Patch_materials_objects_vesgirle.ttz
-*  Unofficial_Patch_materials_signs_animated.vmt
-*  Unofficial_Patch_materials_signs_billboard_1.vmt
-*  Unofficial_Patch_materials_signs_doorsign_office.vmt
-*  Unofficial_Patch_materials_signs_doorsign_utility.vmt
-*  Unofficial_Patch_materials_signs_expipe.vmt
-*  Unofficial_Patch_materials_signs_fire_exit.vmt
-*  Unofficial_Patch_materials_signs_foxy.vmt
-*  Unofficial_Patch_materials_signs_handicapped.vmt
-*  Unofficial_Patch_materials_signs_manager.vmt
-*  Unofficial_Patch_materials_signs_ohlogo.vmt
-*  Unofficial_Patch_materials_signs_stop.vmt
-*  Unofficial_Patch_materials_sprites_moonchinatown.vmt
-*  Unofficial_Patch_materials_wood_brbdoora.vmt
-*  Unofficial_Patch_models_character_monster_animalism_beastform_animalism_beastform.mdl
-*  Unofficial_Patch_models_character_npc_unique_downtown_igor_vdor.mdl
-*  Unofficial_Patch_models_character_npc_unique_malkavian_mansion_bach_buch.mdl
-*  Unofficial_Patch_models_scenery_trash_greendumpster_greendumpster.phy
-*  Unofficial_Patch_models_scenery_trash_yellowdumpster_yellowdumpster.phy
-*  Unofficial_Patch_models_scenery_vehicles_cargotruck_cargotruck.dx80.vtx
-*  Unofficial_Patch_models_scenery_vehicles_cargotruck_cargotruck.mdl
-*  Unofficial_Patch_models_scenery_vehicles_lightningbird_car_idle.dx80.vtx
-*  Unofficial_Patch_models_scenery_vehicles_lightningbird_car_idle.mdl
-*  Unofficial_Patch_models_scenery_vehicles_lightningbird_lightningbird_green.dx80.vtx
-*  Unofficial_Patch_models_scenery_vehicles_lightningbird_lightningbird_green.mdl
-*  Unofficial_Patch_models_scenery_vehicles_lightningbird_lightningBird_Green.phy
-*  Unofficial_Patch_models_scenery_vehicles_lightningbird_lightningbird.dx80.vtx
-*  Unofficial_Patch_models_scenery_vehicles_lightningbird_lightningbird.mdl
-*  Unofficial_Patch_models_scenery_vehicles_omnishpere_copcar.dx80.vtx
-*  Unofficial_Patch_models_scenery_vehicles_omnishpere_copcar.mdl
-*  Unofficial_Patch_models_scenery_vehicles_paneltruck_truck.dx7_2bone.vtx
-*  Unofficial_Patch_models_scenery_vehicles_paneltruck_truckclean.dx7_2bone.vtx
-*  Unofficial_Patch_models_scenery_vehicles_vw_bus_vw_bus.dx80.vtx
-*  Unofficial_Patch_models_scenery_vehicles_vw_bus_vw_bus.mdl
-*  Unofficial_Patch_models_scenery_vehicles_yugo_yugo.dx80.vtx
-*  Unofficial_Patch_models_scenery_vehicles_yugo_yugo.mdl
-*  Unofficial_Patch_particles_barrelfireemitter.txt
-*  Unofficial_Patch_particles_embrace_bleeding_neck2.txt
-*  Unofficial_Patch_python_cemetery_cemetery.py
-*  Unofficial_Patch_python_chinatown_chinatown.py
-*  Unofficial_Patch_python_downtown_downtown.py
-*  Unofficial_Patch_python_fileutil.pyc
-*  Unofficial_Patch_python_fusyndicate_fusyndicate.py
-*  Unofficial_Patch_python_giovanni_giovanni.py
-*  Unofficial_Patch_python_hollywood_hollywood.py
-*  Unofficial_Patch_python_lib_copy_reg.pyc
-*  Unofficial_Patch_python_lib_random.pyc
-*  Unofficial_Patch_python_lib_string.pyc
-*  Unofficial_Patch_python_lib_types.pyc
-*  Unofficial_Patch_python_museum_museum.py
-*  Unofficial_Patch_python_santamonica_santamonica.py
-*  Unofficial_Patch_python_temple_temple.py
-*  Unofficial_Patch_python_theatre_theatre.py
-*  Unofficial_Patch_python_theatre_theatre.pyc
-*  Unofficial_Patch_python_tutorial_tutorial.py
-*  Unofficial_Patch_python_tutorial_tutorial.pyc
-*  Unofficial_Patch_python_vamputil.py
-*  Unofficial_Patch_python_vamputil.pyc
-*  Unofficial_Patch_python_zvtool___init__.pyc
-*  Unofficial_Patch_python_zvtool_zvtool_file.pyc
-*  Unofficial_Patch_python_zvtool_zvtool_globals.pyc
-*  Unofficial_Patch_python_zvtool_zvtool_grabee.pyc
-*  Unofficial_Patch_python_zvtool_zvtool_npc.pyc
-*  Unofficial_Patch_python_zvtool_zvtool_pc.pyc
-*  Unofficial_Patch_python_zvtool_zvtool_util.pyc
-*  Unofficial_Patch_python_zvtool_zvtool.pyc
-*  Unofficial_Patch_resource_gameui_english.txt
-*  Unofficial_Patch_save_autosave.sav
-*  Unofficial_Patch_save_Vampire-000.sav
-*  Unofficial_Patch_scripts_kb_act.lst
-*  Unofficial_Patch_scripts_kb_def.lst
-*  Unofficial_Patch_sound_character_dlg_chinatown_yukie_line1_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_chinatown_yukie_line391_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_downtown la_chunk3_line361_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_downtown la_chunk3_line371_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_downtown la_chunk3_line381_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_downtown la_chunk3_line401_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_downtown la_chunk3_line431_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_downtown la_dema_line3_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_downtown la_tutorial_security_guard_line61_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_downtown la_venus_line51_col_f.vcd
-*  Unofficial_Patch_sound_character_dlg_generic_hunter1_line91_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_generic_stop_line21_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_hollywood_andrei_line287_col_e.lip
-*  Unofficial_Patch_sound_character_dlg_hollywood_flynn_line365_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_main characters_bach_line121_col_e.lip
-*  Unofficial_Patch_sound_character_dlg_main characters_jack_line341_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_santa monica_carson_line51_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_santa monica_smblueblood_line101_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_santa monica_smblueblood_line11_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_santa monica_smblueblood_line21_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_santa monica_smblueblood_line71_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_santa monica_smoke_line11_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_santa monica_smoke_line31_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_santa monica_smoke_line41_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_santa monica_tourette_line17_col_e.lip
-*  Unofficial_Patch_sound_character_dlg_santa monica_tourette_line17_col_e.vcd
-*  Unofficial_Patch_sound_character_dlg_warrens_imalia_line395_col_e.vcd
-*  Unofficial_Patch_sound_cinematic_la_epilogue_epilogue_scene.vcd
-*  Unofficial_Patch_sound_schemes_hw_warrens_5.txt
-*  Unofficial_Patch_sound_schemes_la_expipe_1.txt
-*  Unofficial_Patch_sound_schemes_lotusblossom.txt
-*  Unofficial_Patch_sound_schemes_oceanhouse_interior_floor3.txt
-*  Unofficial_Patch_sound_schemes_oceanhouse_interior.txt
-*  Unofficial_Patch_sound_schemes_sm_basement_1.txt
-*  Unofficial_Patch_sound_schemes_sm_pier_1.txt
-*  Unofficial_Patch_sound_schemes_sm_streets.txt
-*  Unofficial_Patch_sound_schemes_sp_giovanni_2a.txt
-*  Unofficial_Patch_sound_schemes_sp_taxi.txt
-*  Unofficial_Patch_sound_schemes_sp_tutorial_city.txt
-*  Unofficial_Patch_sound_weapons_lockpicks_botch.wav
-*  Unofficial_Patch_sound_weapons_melee_sledgehammer_put_away.wav
-*  Unofficial_Patch_sound_weapons_ranged_desert_eagle_reload.wav
-*  Unofficial_Patch_sound_weapons_ranged_shotgun_reload.wav
-*  Unofficial_Patch_vdata_hackterminals_asianvamp_laptop.txt
-*  Unofficial_Patch_vdata_hackterminals_beachouse_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_bertrams_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_blood_bank_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_carson_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_clinic_administration_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_clinic_cis_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_clinic_security_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_confessione3_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_dane_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_empire_lobby_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_fu_server.txt
-*  Unofficial_Patch_vdata_hackterminals_fu_terminals.txt
-*  Unofficial_Patch_vdata_hackterminals_fu_terminals2.txt
-*  Unofficial_Patch_vdata_hackterminals_hack_charlimits.txt
-*  Unofficial_Patch_vdata_hackterminals_haven_pc.txt
-*  Unofficial_Patch_vdata_hackterminals_jeanette_laptop.txt
-*  Unofficial_Patch_vdata_hackterminals_kilpatricks_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_lucky_pc.txt
-*  Unofficial_Patch_vdata_hackterminals_malcolm_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_milligan_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_morgue_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_museum_computer_2.txt
-*  Unofficial_Patch_vdata_hackterminals_museum_computer_3.txt
-*  Unofficial_Patch_vdata_hackterminals_museum_computer_4.txt
-*  Unofficial_Patch_vdata_hackterminals_museum_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_netcafe_computer_2.txt
-*  Unofficial_Patch_vdata_hackterminals_netcafe_computer_3.txt
-*  Unofficial_Patch_vdata_hackterminals_netcafe_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_prop_keypad.txt
-*  Unofficial_Patch_vdata_hackterminals_shrekhub1_terminal.txt
-*  Unofficial_Patch_vdata_hackterminals_shrekhub2_terminal.txt
-*  Unofficial_Patch_vdata_hackterminals_shrekhub3_metalop.txt
-*  Unofficial_Patch_vdata_hackterminals_shrekhub3_metalsec.txt
-*  Unofficial_Patch_vdata_hackterminals_shrekhub4_terminal1.txt
-*  Unofficial_Patch_vdata_hackterminals_shrekhub4_terminal2.txt
-*  Unofficial_Patch_vdata_hackterminals_shrekhub4_terminal3.txt
-*  Unofficial_Patch_vdata_hackterminals_shrekhub4_terminal5.txt
-*  Unofficial_Patch_vdata_hackterminals_shrekhub4_terminal6.txt
-*  Unofficial_Patch_vdata_hackterminals_sinbin.txt
-*  Unofficial_Patch_vdata_hackterminals_skyline_apt3.txt
-*  Unofficial_Patch_vdata_hackterminals_soc_int_hack.txt
-*  Unofficial_Patch_vdata_hackterminals_tawni_terminal.txt
-*  Unofficial_Patch_vdata_hackterminals_therese_pc.txt
-*  Unofficial_Patch_vdata_hackterminals_tutorial_computer.txt
-*  Unofficial_Patch_vdata_hackterminals_ventruetower2_terminal.txt
-*  Unofficial_Patch_vdata_hackterminals_warrens2_computer.txt
-*  Unofficial_Patch_vdata_items_item_a_body_armor.txt
-*  Unofficial_Patch_vdata_items_item_a_hvy_cloth - vampire.txt
-*  Unofficial_Patch_vdata_items_item_a_hvy_leather - hunter.txt
-*  Unofficial_Patch_vdata_items_item_a_hvy_leather.txt
-*  Unofficial_Patch_vdata_items_item_a_lt_cloth.txt
-*  Unofficial_Patch_vdata_items_item_a_lt_leather - hunter.txt
-*  Unofficial_Patch_vdata_items_item_a_lt_leather.txt
-*  Unofficial_Patch_vdata_items_item_g_astrolite.txt
-*  Unofficial_Patch_vdata_items_item_g_bailbond_receipt.txt
-*  Unofficial_Patch_vdata_items_item_g_bertrams_cd.txt
-*  Unofficial_Patch_vdata_items_item_g_cash_box.txt
-*  Unofficial_Patch_vdata_items_item_g_drugs_drug_box.txt
-*  Unofficial_Patch_vdata_items_item_g_drugs_morphine_bottle.txt
-*  Unofficial_Patch_vdata_items_item_g_drugs_perscription_bottle.txt
-*  Unofficial_Patch_vdata_items_item_g_drugs_pill_bottle.txt
-*  Unofficial_Patch_vdata_items_item_g_edane_print_report.txt
-*  Unofficial_Patch_vdata_items_item_g_edane_report.txt
-*  Unofficial_Patch_vdata_items_item_g_eldervitaepack.txt
-*  Unofficial_Patch_vdata_items_item_g_gargoyle_book.txt
-*  Unofficial_Patch_vdata_items_item_g_garys_cd.txt
-*  Unofficial_Patch_vdata_items_item_g_garys_film.txt
-*  Unofficial_Patch_vdata_items_item_g_garys_tape.txt
-*  Unofficial_Patch_vdata_items_item_g_hannahs_appt_book.txt
-*  Unofficial_Patch_vdata_items_item_g_horrortape_1.txt
-*  Unofficial_Patch_vdata_items_item_g_horrortape_2.txt
-*  Unofficial_Patch_vdata_items_item_g_idol_cat.txt
-*  Unofficial_Patch_vdata_items_item_g_keyring.txt
-*  Unofficial_Patch_vdata_items_item_g_larry_briefcase.txt
-*  Unofficial_Patch_vdata_items_item_g_lilly_diary.txt
-*  Unofficial_Patch_vdata_items_item_g_lilly_photo.txt
-*  Unofficial_Patch_vdata_items_item_g_mercurio_journal.txt
-*  Unofficial_Patch_vdata_items_item_g_oh_diary.txt
-*  Unofficial_Patch_vdata_items_item_g_pisha_book.txt
-*  Unofficial_Patch_vdata_items_item_g_ring_gold.txt
-*  Unofficial_Patch_vdata_items_item_g_ring_serial_killer_1.txt
-*  Unofficial_Patch_vdata_items_item_g_ring_silver.txt
-*  Unofficial_Patch_vdata_items_item_g_ring03.txt
-*  Unofficial_Patch_vdata_items_item_g_wireless_camera_2.txt
-*  Unofficial_Patch_vdata_items_item_p_occult_blood_buff.txt
-*  Unofficial_Patch_vdata_items_item_p_occult_hacking.txt
-*  Unofficial_Patch_vdata_items_item_p_occult_heal_rate.txt
-*  Unofficial_Patch_vdata_items_item_p_research_hg_computers.txt
-*  Unofficial_Patch_vdata_items_item_p_research_hg_dodge.txt
-*  Unofficial_Patch_vdata_items_item_p_research_hg_firearms.txt
-*  Unofficial_Patch_vdata_items_item_p_research_hg_melee.txt
-*  Unofficial_Patch_vdata_items_item_p_research_lg_computers.txt
-*  Unofficial_Patch_vdata_items_item_p_research_lg_dodge.txt
-*  Unofficial_Patch_vdata_items_item_p_research_lg_firearms.txt
-*  Unofficial_Patch_vdata_items_item_p_research_lg_stealth.txt
-*  Unofficial_Patch_vdata_items_item_p_research_mg_brawl.txt
-*  Unofficial_Patch_vdata_items_item_p_research_mg_finance.txt
-*  Unofficial_Patch_vdata_items_item_p_research_mg_melee.txt
-*  Unofficial_Patch_vdata_items_item_p_research_mg_security.txt
-*  Unofficial_Patch_vdata_items_item_s_physicshand-null.txt
-*  Unofficial_Patch_vdata_items_item_w_avamp_blade.txt
-*  Unofficial_Patch_vdata_items_item_w_baton.txt
-*  Unofficial_Patch_vdata_items_item_w_chang_blade.txt
-*  Unofficial_Patch_vdata_items_item_w_colt_anaconda.txt
-*  Unofficial_Patch_vdata_items_item_w_crossbow_flaming.txt
-*  Unofficial_Patch_vdata_items_item_w_crossbow.txt
-*  Unofficial_Patch_vdata_items_item_w_deserteagle.txt
-*  Unofficial_Patch_vdata_items_item_w_flamethrower.txt
-*  Unofficial_Patch_vdata_items_item_w_glock_17c.txt
-*  Unofficial_Patch_vdata_items_item_w_grenade_frag.txt
-*  Unofficial_Patch_vdata_items_item_w_ithaca_m_37.txt
-*  Unofficial_Patch_vdata_items_item_w_mac_10.txt
-*  Unofficial_Patch_vdata_items_item_w_mingxiao_melee.txt
-*  Unofficial_Patch_vdata_items_item_w_mingxiao_spit.txt
-*  Unofficial_Patch_vdata_items_item_w_occultblade.txt
-*  Unofficial_Patch_vdata_items_item_w_rem_m_700_bach.txt
-*  Unofficial_Patch_vdata_items_item_w_remington_m_700.txt
-*  Unofficial_Patch_vdata_items_item_w_sheriff_sword.txt
-*  Unofficial_Patch_vdata_items_item_w_steyr_aug.txt
-*  Unofficial_Patch_vdata_items_item_w_supershotgun.txt
-*  Unofficial_Patch_vdata_items_item_w_thirtyeight.txt
-*  Unofficial_Patch_vdata_items_item_w_uzi.txt
-*  Unofficial_Patch_vdata_items_weapon_physcannon.txt
-*  Unofficial_Patch_vdata_signs_empire_note.txt
-*  Unofficial_Patch_vdata_signs_fortune_note.txt
-*  Unofficial_Patch_vdata_signs_library_note.txt
-*  Unofficial_Patch_vdata_signs_museum_note.txt
-*  Unofficial_Patch_vdata_signs_sinbin_note.txt
-*  Unofficial_Patch_vdata_signs_sinbin_temp.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_animalism1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_animalism2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_animalism3.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_auspex1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_blood_buff1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_bloodpool1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_brujahdisc1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_computers2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_containers1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_dementation1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_dementation2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_dementation3.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_dialogue_nosferatu.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_disciplines1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_dominate1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_dominate2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_dominate3.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_fail_animalism_1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_fail_animalism_2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_fail_dementation_1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_fail_dementation_2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_fail_dominate_1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_fail_dominate_2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_fail_obfuscate_1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_fail_potence_1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_fortitude2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_gangreldisc1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_get1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_inspection2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_malkaviandisc1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_masquerade1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_masquerade3.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_moving1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_nosferatudisc1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_obfuscate2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_obfuscate4.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_potence1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_potence2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_presence2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_protean2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_questlog1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_rangedcombat1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_rangedcombat2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_thaumaturgy1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_thaumaturgy2.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_thaumaturgy3.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_tireiron1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_toreadordisc1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_tremeredisc1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup_ventruedisc1.txt
-*  Unofficial_Patch_vdata_signs_tutorial_popup.txt
-*  Unofficial_Patch_vdata_signs_werewolf_note.txt
-*  Unofficial_Patch_vdata_system_charcreatewizard.txt
-*  Unofficial_Patch_vdata_system_clandoc000.txt
-*  Unofficial_Patch_vdata_system_credits.txt
-*  Unofficial_Patch_vdata_system_disciplinetgt_000.txt
-*  Unofficial_Patch_vdata_system_disciplinetgt_001.txt
-*  Unofficial_Patch_vdata_system_disciplinetgt_002.txt
-*  Unofficial_Patch_vdata_system_disciplinetgt_004.txt
-*  Unofficial_Patch_vdata_system_experience_table.txt
-*  Unofficial_Patch_vdata_system_feats.txt
-*  Unofficial_Patch_vdata_system_histories000.txt
-*  Unofficial_Patch_vdata_system_infobartypes.txt
-*  Unofficial_Patch_vdata_system_items.txt
-*  Unofficial_Patch_vdata_system_loadingtips.txt
-*  Unofficial_Patch_vdata_system_mapnames_localized.txt
-*  Unofficial_Patch_vdata_system_npctemplate000.txt
-*  Unofficial_Patch_vdata_system_npctemplate001.txt
-*  Unofficial_Patch_vdata_system_npctemplate004.txt
-*  Unofficial_Patch_vdata_system_npctemplate012.txt
-*  Unofficial_Patch_vdata_system_particleimpacttable.txt
-*  Unofficial_Patch_vdata_system_quests_chinatown.txt
-*  Unofficial_Patch_vdata_system_quests_downtown.txt
-*  Unofficial_Patch_vdata_system_quests_hollywood.txt
-*  Unofficial_Patch_vdata_system_quests_santamonica.txt
-*  Unofficial_Patch_vdata_system_rules.txt
-*  Unofficial_Patch_vdata_system_stats.txt
-*  Unofficial_Patch_vdata_system_strings.txt
-*  Unofficial_Patch_vdata_system_traiteffects000.txt
-*  Unofficial_Patch_vdata_system_vendors.txt
-*  [unreal_enb_final-246-1-4-1679021088.zip](https://www.nexusmods.com/vampirebloodlines/mods/246/?tab=files&file_id=757)
 *  [Vagabond Ventrue-288-1-0-1702943880.rar](https://www.nexusmods.com/vampirebloodlines/mods/288/?tab=files&file_id=917)
 *  [vampira.zip](https://www.moddb.com/addons/start/242282)
 *  [vampire   Joker  brujah-123-1-1573569086.rar](https://www.nexusmods.com/vampirebloodlines/mods/123/?tab=files&file_id=295)
@@ -886,7 +272,6 @@
 *  Vampire_maps_ch_glaze_1.bsp
 *  Vampire_maps_ch_hub_1.bsp
 *  Vampire_maps_ch_temple_3.bsp
-*  Vampire_maps_graphs_ch_hub_1.ain
 *  Vampire_maps_hw_ash_sewer_1.bsp
 *  Vampire_maps_hw_asphole_1.bsp
 *  Vampire_maps_hw_hub_1.bsp
@@ -906,6 +291,7 @@
 *  Vampire_maps_la_empire_1.bsp
 *  Vampire_maps_la_expipe_1.bsp
 *  Vampire_maps_la_hub_1.bsp
+*  Vampire_maps_la_malkavian_2.bsp
 *  Vampire_maps_la_parkinggarage_1.bsp
 *  Vampire_maps_la_skyline_1.bsp
 *  Vampire_maps_sm_apartment_1.bsp
@@ -942,13 +328,12 @@
 *  Vampire_pack008.vpk
 *  Vampire_pack009.vpk
 *  Vampire_pack010.vpk
+*  Vampire_pack100.vpk
 *  Vampire_pack101.vpk
-*  Vampire_pack102.vpk
 *  Vampire_python_bradbury_bradbury.py
 *  Vampire_python_cemetery_cemetery.py
 *  Vampire_python_chinatown_chinatown.py
 *  Vampire_python_crackhouse_crackhouse.py
-*  Vampire_python_demo_demo.pyc
 *  Vampire_python_downtown_downtown.py
 *  Vampire_python_fusyndicate_fusyndicate.py
 *  Vampire_python_gallery_gallery.py
@@ -964,10 +349,6 @@
 *  Vampire_python_tutorial_tutorial.py
 *  Vampire_python_ventrue_ventrue.py
 *  Vampire_python_warehouse_warehouse.py
-*  Vampire_resource_gameui_english.txt
-*  Vampire_resource_optionssubgameplay.res
-*  Vampire_resource_trackerscheme.res
-*  Vampire_scripts_liblist.gam
 *  Vampire_sound_character_dlg_chinatown_barabus_line1_col_e.mp3
 *  Vampire_sound_character_dlg_chinatown_barabus_line100_col_e.mp3
 *  Vampire_sound_character_dlg_chinatown_barabus_line101_col_e.mp3
@@ -1594,11 +975,11 @@
 *  Vampire_sound_character_dlg_main characters_regent_line871_col_e.mp3
 *  Vampire_sound_character_dlg_santa monica_bertram_line101_col_e.mp3
 *  Vampire_sound_character_dlg_santa monica_bertram_line161_col_e.mp3
+*  Vampire_sound_character_dlg_santa monica_bertram_line171_col_e.mp3
 *  Vampire_sound_character_dlg_santa monica_bertram_line181_col_e.mp3
 *  Vampire_sound_character_dlg_santa monica_bertram_line191_col_e.mp3
 *  Vampire_sound_character_dlg_santa monica_bertram_line501_col_e.mp3
 *  Vampire_sound_character_dlg_santa monica_bertram_line511_col_e.mp3
-*  Vampire_sound_character_dlg_santa monica_bertram_line691_col_e.mp3
 *  Vampire_sound_character_dlg_santa monica_dennis_line181_col_e.mp3
 *  Vampire_sound_character_dlg_santa monica_julius_line111_col_e.mp3
 *  Vampire_sound_character_dlg_santa monica_knox_line291_col_f.mp3
@@ -1630,7 +1011,6 @@
 *  [vampire_toreador.rar](https://www.moddb.com/addons/start/176545)
 *  [vampire_ventrue_-_toreador_beard_male.rar](https://www.moddb.com/addons/start/180082)
 *  [vampire_ventrue_female.rar](https://www.moddb.com/addons/start/220023)
-*  Vampire.exe
 *  [vampires males pack-229-1-1663703248.rar](https://www.nexusmods.com/vampirebloodlines/mods/229/?tab=files&file_id=655)
 *  [Ventrue  by Marius217-187-1-1630179822.rar](https://www.nexusmods.com/vampirebloodlines/mods/187/?tab=files&file_id=547)
 *  [Ventrue female reskin-277-v1-1697582925.7z](https://www.nexusmods.com/vampirebloodlines/mods/277/?tab=files&file_id=891)
@@ -1642,19 +1022,20 @@
 *  [Vesuvius Dark Brutal Horror mod-338-0-1-1739424557.zip](https://www.nexusmods.com/vampirebloodlines/mods/338/?tab=files&file_id=1173)
 *  [Viking_Embraced.rar](https://www.moddb.com/addons/start/216674)
 *  [visual fx begone-384-1-0-1764865036.7z](https://www.nexusmods.com/vampirebloodlines/mods/384/?tab=files&file_id=1403)
-*  [VNCS_No_Flashlight-298-1-1-1736082381.zip](https://www.nexusmods.com/vampirebloodlines/mods/298/?tab=files&file_id=1146)
 *  [VtmB Antitribu Lasombra black clothes-248-1-0-1678275328.rar](https://www.nexusmods.com/vampirebloodlines/mods/248/?tab=files&file_id=745)
 *  [VTMB HD Overhaul Complete 234 2.4 2026-08-27T17-21Z UIdbpgeC.zip](https://www.nexusmods.com/vampirebloodlines/mods/234/?tab=files&file_id=1599)
 *  [VTMB HD Overhaul Complete-234-2-2-1770216030.zip](https://www.nexusmods.com/vampirebloodlines/mods/234/?tab=files&file_id=1484)
 *  [VTMB Phone 441 0.5B 2026-11-08T23-58Z NWgpcFGA.zip](https://www.nexusmods.com/vampirebloodlines/mods/441/?tab=files&file_id=1768)
-*  [VTMB Protean Improved 1.3.1 419 1.3.2 2026-11-04T19-32Z kxJn5XbQ.zip](https://www.nexusmods.com/vampirebloodlines/mods/419/?tab=files&file_id=1749)
+*  [VTMB Protean Improved 1.4 419 1.4 2026-11-26T18-59Z 3Fuv0rId.zip](https://www.nexusmods.com/vampirebloodlines/mods/419/?tab=files&file_id=1874)
 *  [VTMB_Mega-Mod_2014b_Edition.rar](https://authored-files.wabbajack.org/VTMB_Mega-Mod_2014b_Edition.rar_9aae68f8-eefc-4b19-8e98-bb1b60f2302e)
-*  [VTMBNo-IntroFix-266-0-1-1688666578.rar](https://www.nexusmods.com/vampirebloodlines/mods/266/?tab=files&file_id=819)
-*  [VTMBup120.11 80 12.0.11 2026-11-11T14-24Z UIdbpgHv.exe](https://www.nexusmods.com/vampirebloodlines/mods/80/?tab=files&file_id=1785)
+*  [VTMBup120.15 80 12.0.15 2026-11-30T09-35Z DqeUNfUE.exe](https://www.nexusmods.com/vampirebloodlines/mods/80/?tab=files&file_id=1937)
 *  [VV_Posters-194-1-0-1636564291.7z](https://www.nexusmods.com/vampirebloodlines/mods/194/?tab=files&file_id=558)
+*  [VV-18-1-0.zip](https://www.nexusmods.com/vampirebloodlines/mods/18/?tab=files&file_id=24)
 *  [VV.rar](https://www.moddb.com/addons/start/178313)
 *  [War Games Overhaul - Repacked.7z](https://authored-files.wabbajack.org/War Games Overhaul - Repacked.7z_db1ee88b-a23f-434c-9dcf-eeb9908442ad)
 *  [War_Games.exe](https://www.moddb.com/downloads/start/304323)
+*  [Wardrobe 453 1.0 2026-11-26T22-48Z sPCTRq0n.zip](https://www.nexusmods.com/vampirebloodlines/mods/453/?tab=files&file_id=1880)
+*  [Wardrobe 453 1.2 2026-12-04T01-40Z QiyWsMWW.zip](https://www.nexusmods.com/vampirebloodlines/mods/453/?tab=files&file_id=1946)
 *  [Warrior_Wolf_Gangrel.rar](https://www.moddb.com/addons/start/179930)
 *  [Weapon Wheel V0.1 443 0.1 2026-11-09T16-06Z XhitZ4Ov.zip](https://www.nexusmods.com/vampirebloodlines/mods/443/?tab=files&file_id=1769)
 *  [World Texture Separation 1 3 234 2.4 2026-08-27T17-20Z cTVK2UF3.zip](https://www.nexusmods.com/vampirebloodlines/mods/234/?tab=files&file_id=1598)
