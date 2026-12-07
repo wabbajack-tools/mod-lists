@@ -1127,6 +1127,6 @@
 *  [XP32 Maximum Skeleton Special Extended-1988-5-06-1707663131.7z](https://www.nexusmods.com/skyrimspecialedition/mods/1988/?tab=files&file_id=469854)
 *  [XPMSSE - Nemesis - Script Fix - Enderal Edition-361-4-8-3-1644964407.7z](https://www.nexusmods.com/enderalspecialedition/mods/361/?tab=files&file_id=1709)
 *  [Zenderal - Grass Cache 1128 1 2026-11-03T00-48Z QgRn6NEjC.zip](https://www.nexusmods.com/enderalspecialedition/mods/1128/?tab=files&file_id=4703)
-*  [Zenderal - Patch Collection 1128 2.7 2026-12-07T01-08Z M1WtTFKRD.zip](https://www.nexusmods.com/enderalspecialedition/mods/1128/?tab=files&file_id=4882)
+*  [Zenderal - Patch Collection 1128 2.7.1 2026-12-07T14-28Z p8QXslcB4.zip](https://www.nexusmods.com/enderalspecialedition/mods/1128/?tab=files&file_id=4883)
 *  [Zodd'S Tactiacal Crossbows 190415 1 2026-09-02T04-58Z uhRBKso7J.zip](https://www.nexusmods.com/skyrimspecialedition/mods/190415/?tab=files&file_id=799003)
 *  [Zodd'S Tactiacal Crossbows Sneak 190415 1 2026-09-02T04-58Z OyYrPu3A6.zip](https://www.nexusmods.com/skyrimspecialedition/mods/190415/?tab=files&file_id=799004)
