@@ -1,8 +1,8 @@
 {
   "MachineURL": "Scrolls_of_Schtevie/VisionsOfVaermina",
   "Name": "Visions of Vaermina",
-  "Version": "3.2.1",
-  "ModListHash": "2is8sEZwP7c=",
+  "Version": "3.2.2",
+  "ModListHash": "xdfZBzy8po0=",
   "Archives": [
     {
       "Status": "Valid",
@@ -43615,6 +43615,22 @@
     {
       "Status": "Valid",
       "Original": {
+        "Hash": "MhDJueWnro8=",
+        "Meta": "[General]\ngameName=SkyrimSpecialEdition\ngameFile=Data\\Skyrim - Misc.bsa",
+        "Name": "Data_Skyrim - Misc.bsa",
+        "Size": 17658991,
+        "State": {
+          "$type": "GameFileSourceDownloader, Wabbajack.Lib",
+          "Game": "SkyrimSpecialEdition",
+          "GameFile": "Data\\Skyrim - Misc.bsa",
+          "GameVersion": "1.7.104.0",
+          "Hash": "MhDJueWnro8="
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
         "Hash": "IGnSauAhno8=",
         "Meta": "[General]\ngameName=SkyrimSpecialEdition\ngameFile=Data\\Skyrim - Interface.bsa",
         "Name": "Data_Skyrim - Interface.bsa",
@@ -43641,22 +43657,6 @@
           "GameFile": "Data\\Skyrim - Shaders.bsa",
           "GameVersion": "1.7.104.0",
           "Hash": "6n+UdS1Y8jw="
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "MhDJueWnro8=",
-        "Meta": "[General]\ngameName=SkyrimSpecialEdition\ngameFile=Data\\Skyrim - Misc.bsa",
-        "Name": "Data_Skyrim - Misc.bsa",
-        "Size": 17658991,
-        "State": {
-          "$type": "GameFileSourceDownloader, Wabbajack.Lib",
-          "Game": "SkyrimSpecialEdition",
-          "GameFile": "Data\\Skyrim - Misc.bsa",
-          "GameVersion": "1.7.104.0",
-          "Hash": "MhDJueWnro8="
         }
       }
     },
