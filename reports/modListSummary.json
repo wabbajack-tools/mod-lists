@@ -338,8 +338,8 @@
   {
     "name": "Dinoksetiid",
     "machineURL": "Geborgen/dinoksetiid",
-    "failed": 1,
-    "passed": 742,
+    "failed": 2,
+    "passed": 741,
     "updating": 0,
     "mirrored": 0,
     "link": "reports/Geborgen/dinoksetiid/status.json",
@@ -478,8 +478,8 @@
   {
     "name": "Aurbaesence",
     "machineURL": "Zediious/aurbaesence",
-    "failed": 1,
-    "passed": 2563,
+    "failed": 2,
+    "passed": 2562,
     "updating": 0,
     "mirrored": 0,
     "link": "reports/Zediious/aurbaesence/status.json",
@@ -642,20 +642,6 @@
     "has_failures": false,
     "small_image": "https://raw.githubusercontent.com/wabbajack-tools/mod-lists/master/reports/Modding-Lounge/The-Badlands_small.webp",
     "large_image": "https://raw.githubusercontent.com/wabbajack-tools/mod-lists/master/reports/Modding-Lounge/The-Badlands_large.webp"
-  },
-  {
-    "name": "A Blue Moon",
-    "machineURL": "Modding-Lounge/A-Blue-Moon",
-    "failed": 0,
-    "passed": 1085,
-    "updating": 0,
-    "mirrored": 0,
-    "link": "reports/Modding-Lounge/A-Blue-Moon/status.json",
-    "report": "reports/Modding-Lounge/A-Blue-Moon/status.md",
-    "modlist_missing": false,
-    "has_failures": false,
-    "small_image": "https://raw.githubusercontent.com/wabbajack-tools/mod-lists/master/reports/Modding-Lounge/A-Blue-Moon_small.webp",
-    "large_image": "https://raw.githubusercontent.com/wabbajack-tools/mod-lists/master/reports/Modding-Lounge/A-Blue-Moon_large.webp"
   },
   {
     "name": "The Nico Experience",
@@ -1304,8 +1290,8 @@
   {
     "name": "CharGrinn",
     "machineURL": "CharGrinn/CharGrinn",
-    "failed": 2,
-    "passed": 2572,
+    "failed": 3,
+    "passed": 2571,
     "updating": 0,
     "mirrored": 0,
     "link": "reports/CharGrinn/CharGrinn/status.json",
@@ -1318,8 +1304,8 @@
   {
     "name": "CharGrinn OSTIM",
     "machineURL": "CharGrinn/CharGrinnOSTIM",
-    "failed": 2,
-    "passed": 2664,
+    "failed": 3,
+    "passed": 2663,
     "updating": 0,
     "mirrored": 0,
     "link": "reports/CharGrinn/CharGrinnOSTIM/status.json",
@@ -2495,7 +2481,7 @@
     "name": "Project Ultrapunk",
     "machineURL": "VanStorm/ProjectUltrapunk",
     "failed": 0,
-    "passed": 393,
+    "passed": 398,
     "updating": 0,
     "mirrored": 0,
     "link": "reports/VanStorm/ProjectUltrapunk/status.json",
@@ -3110,14 +3096,14 @@
   {
     "name": "NG-EVO (Next Generation Enderal Visual Overhaul)",
     "machineURL": "NG-EVO/NG-EVO",
-    "failed": 0,
-    "passed": 1254,
+    "failed": 1,
+    "passed": 1253,
     "updating": 0,
     "mirrored": 0,
     "link": "reports/NG-EVO/NG-EVO/status.json",
     "report": "reports/NG-EVO/NG-EVO/status.md",
     "modlist_missing": false,
-    "has_failures": false,
+    "has_failures": true,
     "small_image": "https://raw.githubusercontent.com/wabbajack-tools/mod-lists/master/reports/NG-EVO/NG-EVO_small.webp",
     "large_image": "https://raw.githubusercontent.com/wabbajack-tools/mod-lists/master/reports/NG-EVO/NG-EVO_large.webp"
   },
@@ -3293,7 +3279,7 @@
     "name": "Garuda",
     "machineURL": "Luthiendeon/Garuda",
     "failed": 0,
-    "passed": 1795,
+    "passed": 1797,
     "updating": 0,
     "mirrored": 0,
     "link": "reports/Luthiendeon/Garuda/status.json",
@@ -3400,5 +3386,19 @@
     "has_failures": false,
     "small_image": "https://raw.githubusercontent.com/wabbajack-tools/mod-lists/master/reports/Borscht/WishGranter_small.webp",
     "large_image": "https://raw.githubusercontent.com/wabbajack-tools/mod-lists/master/reports/Borscht/WishGranter_large.webp"
+  },
+  {
+    "name": "A Blue Moon",
+    "machineURL": "Omnioculary/A-Blue-Moon",
+    "failed": 0,
+    "passed": 1085,
+    "updating": 0,
+    "mirrored": 0,
+    "link": "reports/Omnioculary/A-Blue-Moon/status.json",
+    "report": "reports/Omnioculary/A-Blue-Moon/status.md",
+    "modlist_missing": false,
+    "has_failures": false,
+    "small_image": "https://raw.githubusercontent.com/wabbajack-tools/mod-lists/master/reports/Omnioculary/A-Blue-Moon_small.webp",
+    "large_image": "https://raw.githubusercontent.com/wabbajack-tools/mod-lists/master/reports/Omnioculary/A-Blue-Moon_large.webp"
   }
 ]
