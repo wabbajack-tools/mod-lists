@@ -728,7 +728,7 @@
 *  [Flute Animation Fix-69609-1-3-1727765977.zip](https://www.nexusmods.com/skyrimspecialedition/mods/69609/?tab=files&file_id=547984)
 *  [Follower Stats-159406-1-0-12-1766336390.zip](https://www.nexusmods.com/skyrimspecialedition/mods/159406/?tab=files&file_id=700496)
 *  [FollowerParkour 186033 3.2 2026-10-09T00-37Z Ae46W7KJa.zip](https://www.nexusmods.com/skyrimspecialedition/mods/186033/?tab=files&file_id=816675)
-*  [FOMOD Plus for MO2 2.5.2-141001-1-20-1-1772117856.7z](https://www.nexusmods.com/skyrimspecialedition/mods/141001/?tab=files&file_id=725877)
+*  [FOMOD Plus For MO2 2.5.2 2088 1.20.0 2026-07-07T13-41Z QeX7iLwK0.7z](https://www.nexusmods.com/skyrimspecialedition/mods/141001/?tab=files&file_id=725877)
 *  [Food and Drink Have Descriptions-107292-2-8-1742569439.7z](https://www.nexusmods.com/skyrimspecialedition/mods/107292/?tab=files&file_id=608027)
 *  [Forget Spell 51125 1.3.2 2026-09-06T13-06Z izKcFpSFu.7z](https://www.nexusmods.com/skyrimspecialedition/mods/51125/?tab=files&file_id=801284)
 *  [Forgotten Containers (CID) - CC Fishing-105838-1-4-1-1706377327.zip](https://www.nexusmods.com/skyrimspecialedition/mods/105838/?tab=files&file_id=465407)
@@ -904,8 +904,8 @@
 *  lex_accent.tlx
 *  lex_ssceam.tlx
 *  lex_ssceam2.clx
-*  lex_sscebr.tlx
 *  lex_sscebr2.clx
+*  lex_ssceca.tlx
 *  lex_ssceca2.clx
 *  lex_tech.tlx
 *  lex_User_correct.tlx

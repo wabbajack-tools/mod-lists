@@ -969,7 +969,7 @@
 *  [Relationship Dialogue Overhaul - RDO Final-1187-Final.7z](https://www.nexusmods.com/skyrimspecialedition/mods/1187/?tab=files&file_id=1171)
 *  [Relationship Dialogue Overhaul - Update and MCM 1.0.5-44601-1-0-5-1635353663.rar](https://www.nexusmods.com/skyrimspecialedition/mods/44601/?tab=files&file_id=237381)
 *  [RELight 167186 8.1 2026-12-17T20-56Z 9LMpgZQEP.zip](https://www.nexusmods.com/skyrimspecialedition/mods/167186/?tab=files&file_id=859582)
-*  [RELight Official Light Addon - Community Shaders 174783 4.9 2026-12-08T01-02Z kATsM0eAX.zip](https://www.nexusmods.com/skyrimspecialedition/mods/174783/?tab=files&file_id=852653)
+*  [RELight Official Light Addon - Community Shaders 174783 4.10 2026-12-18T22-11Z 8gJHTOMXa.zip](https://www.nexusmods.com/skyrimspecialedition/mods/174783/?tab=files&file_id=860288)
 *  [Reliquary of Myth - Artifacts of Skyrim-31612-4-8-3-1743090878.7z](https://www.nexusmods.com/skyrimspecialedition/mods/31612/?tab=files&file_id=610458)
 *  [Reliquary of Myth Patch-41254-2-0-1617951163.7z](https://www.nexusmods.com/skyrimspecialedition/mods/41254/?tab=files&file_id=197032)
 *  [Remember Lockpick Angle-26838-4-2-1666611500.7z](https://www.nexusmods.com/skyrimspecialedition/mods/26838/?tab=files&file_id=326266)
