@@ -1,8 +1,8 @@
 {
   "MachineURL": "RRR/RRR",
   "Name": "Retro Revels Rewind",
-  "Version": "0.1.3.3",
-  "ModListHash": "3iJDKzlZ9n0=",
+  "Version": "0.1.3.4",
+  "ModListHash": "nJO7FhnCI8k=",
   "Archives": [
     {
       "Status": "Valid",
@@ -281,10 +281,10 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "udcRYY2de/k=",
+        "Hash": "gAMaX7siY4A=",
         "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/4130-more-nasty-critters-legendary-edition/",
-        "Name": "MoreNastyCrittersLE_v17_0A.7z",
-        "Size": 265104628,
+        "Name": "MoreNastyCrittersLE_v17-0B.7z",
+        "Size": 265088657,
         "State": {
           "$type": "HttpDownloader, Wabbajack.Lib",
           "Headers": [],
@@ -344,15 +344,15 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "KTZW4rbIFMc=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=68000\nfileID=1000370628",
-        "Name": "XP32 Maximum Skeleton Extended-68000-5-06-1707663181.7z",
-        "Size": 2358918,
+        "Hash": "GQfy5upUHRc=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=68000\nfileID=1000385101",
+        "Name": "XP32 Maximum Skeleton Extended 68000 5.07 2026-12-13T20-44Z qaywaIEj.7z",
+        "Size": 2364345,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
           "Author": "Team XPMSE",
           "Description": "XP32 Maximum Skeleton Extended is a completely redone version of \u0022XP32 Maximum Skeleton - XPMS\u0022 by xp32, for the HDT Physics Plugins and provides ingame customization features.",
-          "FileID": 1000370628,
+          "FileID": 1000385101,
           "GameName": "Skyrim",
           "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/68000/68000-1692502539-865230564.jpeg",
           "IsNSFW": true,
@@ -1091,37 +1091,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "6bssQsVLKVM=",
-        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Skyrim_English.STRINGS",
-        "Name": "Data_Strings_Skyrim_English.STRINGS",
-        "Size": 833753,
-        "State": {
-          "$type": "GameFileSourceDownloader, Wabbajack.Lib",
-          "Game": "Skyrim",
-          "GameFile": "Data\\Strings\\Skyrim_English.STRINGS",
-          "GameVersion": "1.9.32.0",
-          "Hash": "6bssQsVLKVM="
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "WR2tLagmt8Y=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=24909\nfileID=1000057539",
-        "Name": "aMidianBorn book of silence_ARMORS-24909-1-9.7z",
-        "Size": 372634763,
+        "Hash": "33+bysGLexE=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=91598\nfileID=1000281861",
+        "Name": "Havok Fix-91598-2-1.zip",
+        "Size": 72254,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "CaBaL- EmeraldReign-the AMB team",
-          "Description": "aMidianBorn high-resolution texture replacer complete package",
-          "FileID": 1000057539,
+          "Author": "rezy",
+          "Description": "Easy and performance-friendly way to play Skyrim above 60 FPS.",
+          "FileID": 1000281861,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/24909-1-1379951244.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/91598/91598-1538245282-794628549.png",
           "IsNSFW": false,
-          "ModID": 24909,
-          "Name": "aMidianBorn Book of Silence",
-          "Version": "1.9.1"
+          "ModID": 91598,
+          "Name": "(SKSE) Havok Fix",
+          "Version": "2.1"
         }
       }
     },
@@ -1136,6 +1120,20 @@
           "$type": "HttpDownloader, Wabbajack.Lib",
           "Headers": [],
           "Url": "https://www.loverslab.com/files/file/2376-anubs-animation-dump-reborn-sse-072025-slal-slsb/"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "1OnDpG0LUvw=",
+        "Meta": "[General]\nmanualURL=https://www.loverslab.com/blogs/entry/20178-tweaks/\nprompt=Please log into LoversLab, and download \u0027Aroused Nips Tweaked v1.6 (29-Jun-2020).7z\u0027.",
+        "Name": "Aroused Nips Tweaked v1.6 (29-Jun-2020).7z",
+        "Size": 15783,
+        "State": {
+          "$type": "ManualDownloader, Wabbajack.Lib",
+          "Prompt": "Please log into LoversLab, and download \u0027Aroused Nips Tweaked v1.6 (29-Jun-2020).7z\u0027.",
+          "Url": "https://www.loverslab.com/blogs/entry/20178-tweaks/"
         }
       }
     },
@@ -1177,14 +1175,14 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "VI02s+Iug8A=",
-        "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-10-5/",
-        "Name": "SLAL_Billyy_Animations v10.7 LE.7z",
-        "Size": 333454018,
+        "Hash": "ExFGEL60sLA=",
+        "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-12-4/",
+        "Name": "SLAL_Billyy_Animations v10.9 LE.7z",
+        "Size": 333657449,
         "State": {
           "$type": "HttpDownloader, Wabbajack.Lib",
           "Headers": [],
-          "Url": "https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-10-5/"
+          "Url": "https://www.loverslab.com/files/file/3999-billyys-slal-animations-2026-12-4/"
         }
       }
     },
@@ -1226,20 +1224,20 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "r6BY/zyJy1c=",
-        "Meta": "[General]\ngameName=skyrimse\nmodID=154707\nfileID=806052",
-        "Name": "LnR Pic Vex 154707 1 2026-09-16T06-08Z Sx9oEwJsE.zip",
-        "Size": 2949522848,
+        "Hash": "3Bnlap17YbA=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=76747\nfileID=1000248447",
+        "Name": "Bug Fixes v2 Beta 2-76747-2.zip",
+        "Size": 47067,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "vexation1977",
-          "Description": "",
-          "FileID": 806052,
-          "GameName": "SkyrimSpecialEdition",
-          "ImageURL": null,
-          "IsNSFW": true,
-          "ModID": 154707,
-          "Name": "",
+          "Author": "meh321",
+          "Description": "SKSE plugin that fixes some engine related bugs in game.",
+          "FileID": 1000248447,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/76747-0-1467370687.jpg",
+          "IsNSFW": false,
+          "ModID": 76747,
+          "Name": "Bug fixes",
           "Version": "1"
         }
       }
@@ -1297,6 +1295,27 @@
           "ModID": 63991,
           "Name": "DROPS",
           "Version": "3.0"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "Y+KLtDgALRU=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=73287\nfileID=1000194560",
+        "Name": "ELDERSCROLL FX - 1K-73287-1-0.7z",
+        "Size": 503146,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Gamwich",
+          "Description": "A rustic retexture of the Elderscroll, available in 4K and 2K textures.",
+          "FileID": 1000194560,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/73287-0-1454803391.jpg",
+          "IsNSFW": false,
+          "ModID": 73287,
+          "Name": "RUSTIC ELDERSCROLL",
+          "Version": "1.0"
         }
       }
     },
@@ -1387,21 +1406,35 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "NP0UJEXe3KQ=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=49036\nfileID=1000202419",
-        "Name": "First Person 3_4-49036-3-4.zip",
-        "Size": 198482,
+        "Hash": "MxQ9G2JJmLI=",
+        "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/3586-fadetattoos/",
+        "Name": "fadeTattoos_v1.0.7z",
+        "Size": 11064,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://www.loverslab.com/files/file/3586-fadetattoos/"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "TER7498sD1Y=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=11811\nfileID=1000313678",
+        "Name": "FNIS Creature Pack 7.6-11811-7-6-1582308240.7z",
+        "Size": 477593,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "meh321",
-          "Description": "See exactly what your character sees through their eyes. Toggleable with hotkey and many customization options.",
-          "FileID": 1000202419,
+          "Author": "fore",
+          "Description": "No custom animation possible for Skyrim? Wrong. [color=skyblue]FNIS Behaviors allows to add different types of animations to the game[/color]: idles/poses, sequenced, furniture, paired, killmoves, creatures, and others.",
+          "FileID": 1000313678,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/49036-1-1387620283.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/11811-1-1334942647.jpg",
           "IsNSFW": false,
-          "ModID": 49036,
-          "Name": "Immersive First Person View",
-          "Version": "3.4"
+          "ModID": 11811,
+          "Name": "Fores New Idles in Skyrim - FNIS",
+          "Version": "7.6"
         }
       }
     },
@@ -1443,6 +1476,27 @@
     {
       "Status": "Valid",
       "Original": {
+        "Hash": "oSEeS8om2Pk=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=40038\nfileID=1000239011",
+        "Name": "Bijin Warmaidens v3.1.2-40038-3-1-2.7z",
+        "Size": 196633738,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "rxkx22",
+          "Description": "This Mod changes the appearances of Lydia, Jordis, Iona, Aela, Mjoll, Uthgerd, Ria, Frea, Rayya, Njada, Annekke, Adelaisa, Jenassa, Illia, Delphine, Ingjard, Aranea, Eola, Borgakh, Brelyna, Beleval and Ugor.",
+          "FileID": 1000239011,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/40038-0-1468104160.jpg",
+          "IsNSFW": false,
+          "ModID": 40038,
+          "Name": "Bijin Warmaidens",
+          "Version": "3.1.2"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
         "Hash": "qt7RuspesOI=",
         "Meta": "[General]\ngameName=skyrim\nmodID=70363\nfileID=1000181660",
         "Name": "KS Hairdos - HDT Physics-70363-1-0.7z",
@@ -1464,20 +1518,41 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "C9OCmQ9pvUk=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=71054\nfileID=1000204033",
-        "Name": "Bijin NPCs v1.2-71054-1-2.7z",
-        "Size": 132837363,
+        "Hash": "w+Rfo1C71c8=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=63473\nfileID=1000212475",
+        "Name": "Bijin Wives v1.1-63473-1-1.7z",
+        "Size": 98308157,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
           "Author": "rxkx22",
-          "Description": "This mod will change the appearances of Vex, Sapphire, Irileth, Rikke, Hulda, Lisette, Carlotta, Karliah, Tonilia, Adrianne, Maven, Ingun, Gerdur and Idgrod the younger.",
-          "FileID": 1000204033,
+          "Description": "This mod will change the appearances of marriable characters(Camilla, Ysolda, Sylgja, Temba, Taarie, Muiri, Senna, Grelka and Morwen).",
+          "FileID": 1000212475,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/71054-0-1446369115.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/63473-0-1467949326.jpg",
           "IsNSFW": true,
-          "ModID": 71054,
-          "Name": "Bijin NPCs",
+          "ModID": 63473,
+          "Name": "Bijin Wives",
+          "Version": "1.1.1"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "M3i79cgR0/I=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=50471\nfileID=1000093989",
+        "Name": "MemoryBlockLog-50471-1-2.zip",
+        "Size": 386347,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Sheson",
+          "Description": "A SKSE plugin to log sizes of memory block 1 and 2",
+          "FileID": 1000093989,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/50471-1-1390958629.jpg",
+          "IsNSFW": false,
+          "ModID": 50471,
+          "Name": "Memory Blocks Log",
           "Version": "1.2"
         }
       }
@@ -1485,21 +1560,35 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "fADw+UfbArM=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=42492\nfileID=1000086664",
-        "Name": "Realistic Sun and Sunglare - ENB Edition-42492-3-0.rar",
-        "Size": 19188189,
+        "Hash": "3I23N9ZkVXg=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=93378\nfileID=1000296470",
+        "Name": "moreHUD Inventory Edition-93378-1-0-5-1556056485.7z",
+        "Size": 164741,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "prod80",
-          "Description": "Ultra realistic Sun \u0026 Sunglare textures for CoT and Vanilla",
-          "FileID": 1000086664,
+          "Author": "Ahzaab",
+          "Description": "This mod brings some features from moreHUD into the inventory menu.  From your inventory you can now see if enchantments are known by the player and other features.  Also increases the Item Card size for mods that have long effect descriptions",
+          "FileID": 1000296470,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/42492-1-1379511651.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/93378/93378-1535768626-140950682.png",
           "IsNSFW": false,
-          "ModID": 42492,
-          "Name": "Realistic Sun for Climates of Tamriel and Vanilla",
-          "Version": "3.0"
+          "ModID": 93378,
+          "Name": "moreHUD Inventory Edition",
+          "Version": "1.0.5"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "wopXc2KkDfA=",
+        "Meta": "[General]\ndirectURL=https://www.loverslab.com/blogs/entry/20178-tweaks/",
+        "Name": "Rape Tattoos Tweaked.7z",
+        "Size": 19187,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://www.loverslab.com/blogs/entry/20178-tweaks/"
         }
       }
     },
@@ -1548,21 +1637,35 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "N+XnMQOukHM=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=93005\nfileID=1000279971",
-        "Name": "RUSTIC DAEDRA - VANILLA - 2K-93005-2-0.7z",
-        "Size": 69806982,
+        "Hash": "NEAM4Tl7iTs=",
+        "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/1972-rydins-animations-resource-pack/",
+        "Name": "rydin_animations_slal_pack_v0.5a.rar",
+        "Size": 2101993,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://www.loverslab.com/files/file/1972-rydins-animations-resource-pack/"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "SyTzFNxc0xg=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=3018\nfileID=1000289597",
+        "Name": "Septim HD v.1.6.1-3018-1-6-1-1547263512.7z",
+        "Size": 12405777,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Gamwich",
-          "Description": "RUSTIC DAEDRA is a high resolution retexture of Skyrim\u0027s daedra. This includes the elemental daedra (the flame, frost, and storm atronachs), as well as the Dragonborn daedra, the lurker and seeker. Also included are the Dawnguard ancient frost atronach, and the Dragonborn ash guardian. 4K and 2K textures available.",
-          "FileID": 1000279971,
+          "Author": "TheAncientOneNM",
+          "Description": "Higher resolution default Septim Coin",
+          "FileID": 1000289597,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/93005/93005-1534040393-1924326272.jpeg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/3018/3018-1546559988-2121829888.png",
           "IsNSFW": false,
-          "ModID": 93005,
-          "Name": "RUSTIC DAEDRA",
-          "Version": "2.0"
+          "ModID": 3018,
+          "Name": "Septim HD",
+          "Version": "1.6.1"
         }
       }
     },
@@ -1653,48 +1756,6 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "Cw0iiwLs1RI=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=76623\nfileID=1000349457",
-        "Name": "TavernAIFix-le-76623-1-2-1646153041.7z",
-        "Size": 4595,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Andrelo",
-          "Description": "Fixes couple of  things in the behavior of tavern workers.",
-          "FileID": 1000349457,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/76623-0-1466931370.jpg",
-          "IsNSFW": false,
-          "ModID": 76623,
-          "Name": "Tavern AI fix",
-          "Version": "1.2"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "xO0UG9ME384=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=63478\nfileID=1000170248",
-        "Name": "True Storms - Thunder and Rain Redone (LITE)-63478-1-5.rar",
-        "Size": 21059746,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "fadingsignal",
-          "Description": "Adds 20 new, high quality intense thunder sounds with TRUE randomization, fixing the vanilla \u0026#34;thunder loop bug\u0026#34;, and new heavy rain/snow textures/shaders AND INTERIOR SOUNDS! Storms are scary! Fully compatible with PureWeather, CoT, NLA, TAZ.",
-          "FileID": 1000170248,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/63478-1-1426321431.jpg",
-          "IsNSFW": false,
-          "ModID": 63478,
-          "Name": "True Storms - Thunder and Rain Redone",
-          "Version": "1.5"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
         "Hash": "GQUCote2LNc=",
         "Meta": "[General]\ngameName=skyrim\nmodID=28642\nfileID=1000017623",
         "Name": "Ultimate HD Fire Effects -Low Resolution--28642-1-9.rar",
@@ -1752,6 +1813,27 @@
           "ModID": 4929,
           "Name": "A Quality World Map and Solstheim Map - With Roads",
           "Version": "9.0.1"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "WR2tLagmt8Y=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=24909\nfileID=1000057539",
+        "Name": "aMidianBorn book of silence_ARMORS-24909-1-9.7z",
+        "Size": 372634763,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "CaBaL- EmeraldReign-the AMB team",
+          "Description": "aMidianBorn high-resolution texture replacer complete package",
+          "FileID": 1000057539,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/24909-1-1379951244.jpg",
+          "IsNSFW": false,
+          "ModID": 24909,
+          "Name": "aMidianBorn Book of Silence",
+          "Version": "1.9.1"
         }
       }
     },
@@ -1884,6 +1966,48 @@
     {
       "Status": "Valid",
       "Original": {
+        "Hash": "r6BY/zyJy1c=",
+        "Meta": "[General]\ngameName=skyrimse\nmodID=154707\nfileID=806052",
+        "Name": "LnR Pic Vex 154707 1 2026-09-16T06-08Z Sx9oEwJsE.zip",
+        "Size": 2949522848,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "vexation1977",
+          "Description": "",
+          "FileID": 806052,
+          "GameName": "SkyrimSpecialEdition",
+          "ImageURL": null,
+          "IsNSFW": true,
+          "ModID": 154707,
+          "Name": "",
+          "Version": "1"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "C9OCmQ9pvUk=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=71054\nfileID=1000204033",
+        "Name": "Bijin NPCs v1.2-71054-1-2.7z",
+        "Size": 132837363,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "rxkx22",
+          "Description": "This mod will change the appearances of Vex, Sapphire, Irileth, Rikke, Hulda, Lisette, Carlotta, Karliah, Tonilia, Adrianne, Maven, Ingun, Gerdur and Idgrod the younger.",
+          "FileID": 1000204033,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/71054-0-1446369115.jpg",
+          "IsNSFW": true,
+          "ModID": 71054,
+          "Name": "Bijin NPCs",
+          "Version": "1.2"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
         "Hash": "VR2u5d8qBxU=",
         "Meta": "[General]\ngameName=skyrim\nmodID=66026\nfileID=1000230372",
         "Name": "Draugr.1k-66026-1-1.7z",
@@ -1947,20 +2071,20 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "mC+7aoEogpI=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=66428\nfileID=1000162750",
-        "Name": "Giant.1k-66428-1-0.7z",
-        "Size": 3225630,
+        "Hash": "+Hzpru45au4=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=67075\nfileID=1000164889",
+        "Name": "Hagraven.1k-67075-1-0.7z",
+        "Size": 1980630,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
           "Author": "Kajuan",
-          "Description": "Giant body and Giant outfit lore-friendly textures overhaul.",
-          "FileID": 1000162750,
+          "Description": "Hagraven and Glenmoril Witches skin-outfit texture overhaul. Include the Hagraven Feathers Ingredient.",
+          "FileID": 1000164889,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/66428-2-1433216252.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/67075-4-1434771362.jpg",
           "IsNSFW": false,
-          "ModID": 66428,
-          "Name": "GIANT",
+          "ModID": 67075,
+          "Name": "HAGRAVEN",
           "Version": "1.0"
         }
       }
@@ -1968,21 +2092,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "ux39ydWFTag=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=19841\nfileID=75689",
-        "Name": "LIAT v131-19841-1-31.zip",
-        "Size": 38824121,
+        "Hash": "+DMChgDtgZg=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=80867\nfileID=1000273127",
+        "Name": "Mammoth.2k-80867-1-1.7z",
+        "Size": 7486877,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "TheDDDee",
-          "Description": "Adds lots of NPC\u0027s and sounds to Skyrim\u0027s inns and taverns.",
-          "FileID": 75689,
+          "Author": "Kajuan",
+          "Description": "This is a texture overhaul of the Mammoth.",
+          "FileID": 1000273127,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/19841-1-1342277325.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/80867-1-1481763000.jpg",
           "IsNSFW": false,
-          "ModID": 19841,
-          "Name": "LIAT - Lively Inns And Taverns",
-          "Version": "1.31"
+          "ModID": 80867,
+          "Name": "MAMMOTH",
+          "Version": "1.1"
         }
       }
     },
@@ -2010,42 +2134,42 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "zskAtao6wyc=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=28363\nfileID=1000294349",
-        "Name": "Hvergelmir\u0027s Aesthetics - Beards 5.0-28363-5-0-1553200286.rar",
-        "Size": 124069879,
+        "Hash": "lYiOSSBpae0=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=107354\nfileID=1000345835",
+        "Name": "PAN_NPCs - Males 2 LE-107354-1-1-1639410276.rar",
+        "Size": 201711703,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Hvergelmir",
-          "Description": "The most popular (and only?) beard retexture mod for Skyrim, Beards - from Hvergelmir\u0027s Aesthetic series is now available for Skyrim: Special Edition and XBox One!\n\nBeards also enables previously unavailable beard styles Bethesda left out of the game (for good reason?)",
-          "FileID": 1000294349,
+          "Author": "Pandorable",
+          "Description": "Another 60 lads.",
+          "FileID": 1000345835,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/28363/28363-1553195745-995382416.jpeg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/107354/107354-1621725513-1512668890.png",
           "IsNSFW": false,
-          "ModID": 28363,
-          "Name": "Beards",
-          "Version": "5.0"
+          "ModID": 107354,
+          "Name": "Pandorable\u0027s NPCs - males 2",
+          "Version": "1.1"
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "cMnFIQW1+R0=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=98948\nfileID=1000309407",
-        "Name": "Pandorable\u0027s NPCs - Dragonborn-98948-1-1-1574986512.rar",
-        "Size": 73724264,
+        "Hash": "PTZxbUKF9Tk=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=13722\nfileID=74483",
+        "Name": "Eye of Beauty NPC eyes texture replacer-13722-6-1.rar",
+        "Size": 6241715,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Pandorable",
-          "Description": "Hold on to your hats, we\u0027re going to Solstheim.",
-          "FileID": 1000309407,
+          "Author": "Gabriel Mailhot as LogRaam",
+          "Description": "Feature:\n\n- New realistic and lore-friendly eyes textures;\n\n- Player only or player\u002Bnpc replacer;\n\n- Fully compatible with other eyes textures;\n\n- Include Humans, Elves, Orcs, Khajiits and Argonians;\n\n- Male and Female;\n\n- Fast-paced updates gives you more choice.",
+          "FileID": 74483,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/98948/98948-1570714757-1362103658.png",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/13722-1-1342239978.jpg",
           "IsNSFW": false,
-          "ModID": 98948,
-          "Name": "Pandorable\u0027s NPCs - Dragonborn",
-          "Version": "1.1"
+          "ModID": 13722,
+          "Name": "The Eyes Of Beauty",
+          "Version": "10.0.1"
         }
       }
     },
@@ -2073,20 +2197,20 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "lYiOSSBpae0=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=107354\nfileID=1000345835",
-        "Name": "PAN_NPCs - Males 2 LE-107354-1-1-1639410276.rar",
-        "Size": 201711703,
+        "Hash": "cMnFIQW1+R0=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=98948\nfileID=1000309407",
+        "Name": "Pandorable\u0027s NPCs - Dragonborn-98948-1-1-1574986512.rar",
+        "Size": 73724264,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
           "Author": "Pandorable",
-          "Description": "Another 60 lads.",
-          "FileID": 1000345835,
+          "Description": "Hold on to your hats, we\u0027re going to Solstheim.",
+          "FileID": 1000309407,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/107354/107354-1621725513-1512668890.png",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/98948/98948-1570714757-1362103658.png",
           "IsNSFW": false,
-          "ModID": 107354,
-          "Name": "Pandorable\u0027s NPCs - males 2",
+          "ModID": 98948,
+          "Name": "Pandorable\u0027s NPCs - Dragonborn",
           "Version": "1.1"
         }
       }
@@ -2094,21 +2218,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "5v4QU1Qjavo=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=30411\nfileID=1000294204",
-        "Name": "Hvergelmir\u0027s Aesthetics - Brows 4.0.1-30411-4-0-1-1552949053.rar",
-        "Size": 64464565,
+        "Hash": "5C1FjQxDOyU=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=98993\nfileID=1000375014",
+        "Name": "PAN_Initiates LE-98993-1-2-1-1726838029.rar",
+        "Size": 16719838,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Hvergelmir",
-          "Description": "The most popular eyebrow mod for Skyrim, Brows - from Hvergelmir\u0027s Aesthetic series.",
-          "FileID": 1000294204,
+          "Author": "Pandorable",
+          "Description": "A replacer for the two Dark Brotherhood Initiates.",
+          "FileID": 1000375014,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/30411/30411-1552871084-1799318447.jpeg",
-          "IsNSFW": false,
-          "ModID": 30411,
-          "Name": "Brows",
-          "Version": "4.0.1"
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/98993/98993-1725990398-1259877056.png",
+          "IsNSFW": true,
+          "ModID": 98993,
+          "Name": "Pandorable\u0027s Initiates",
+          "Version": "1.2.1"
         }
       }
     },
@@ -2136,6 +2260,48 @@
     {
       "Status": "Valid",
       "Original": {
+        "Hash": "N+XnMQOukHM=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=93005\nfileID=1000279971",
+        "Name": "RUSTIC DAEDRA - VANILLA - 2K-93005-2-0.7z",
+        "Size": 69806982,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Gamwich",
+          "Description": "RUSTIC DAEDRA is a high resolution retexture of Skyrim\u0027s daedra. This includes the elemental daedra (the flame, frost, and storm atronachs), as well as the Dragonborn daedra, the lurker and seeker. Also included are the Dawnguard ancient frost atronach, and the Dragonborn ash guardian. 4K and 2K textures available.",
+          "FileID": 1000279971,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/93005/93005-1534040393-1924326272.jpeg",
+          "IsNSFW": false,
+          "ModID": 93005,
+          "Name": "RUSTIC DAEDRA",
+          "Version": "2.0"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "1iqAn0zIq5w=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=65663\nfileID=1000274073",
+        "Name": "RUSTIC DRAGON CORPSE - 2K-65663-1-2.7z",
+        "Size": 10733459,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Gamwich",
+          "Description": "This mod adds a gory version of the skeleton for freshly killed dragons, and a clean version for ancient dragon remains (and skulls). 4K, 4K-2K, and 2K versions available.",
+          "FileID": 1000274073,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/65663-0-1431401016.jpg",
+          "IsNSFW": false,
+          "ModID": 65663,
+          "Name": "RUSTIC DRAGON CORPSE",
+          "Version": "1.2"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
         "Hash": "VDxJ9xSDTEs=",
         "Meta": "[General]\ngameName=skyrim\nmodID=103553\nfileID=1000322370",
         "Name": "RUSTIC DRAGONS-103553-2-0-1594577094.7z",
@@ -2151,6 +2317,27 @@
           "ModID": 103553,
           "Name": "RUSTIC DRAGONS",
           "Version": "2.0"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "5BsrwyuS4OE=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=73287\nfileID=1000194511",
+        "Name": "RUSTIC ELDERSCROLL - 2K-73287-1-0.7z",
+        "Size": 7492041,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Gamwich",
+          "Description": "A rustic retexture of the Elderscroll, available in 4K and 2K textures.",
+          "FileID": 1000194511,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/73287-0-1454803391.jpg",
+          "IsNSFW": false,
+          "ModID": 73287,
+          "Name": "RUSTIC ELDERSCROLL",
+          "Version": "1.0"
         }
       }
     },
@@ -2199,21 +2386,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "w9p1pDtV2/Q=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=67871\nfileID=1000273028",
-        "Name": "Skeleton.and.Human.Bones.1k-67871-1-2.7z",
-        "Size": 4892941,
+        "Hash": "R3Uj2ztZ7pg=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=4947\nfileID=28326",
+        "Name": "Sweet Mother HD-4947-2-0.7z",
+        "Size": 9200731,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Kajuan",
-          "Description": "Skeleton and human bones (bloody and random) lore-friendly texture overhaul. Include some edited Skeleton sounds.",
-          "FileID": 1000273028,
+          "Author": "ALH",
+          "Description": "New textures for the sexiest lady in Skyrim and her coffin.",
+          "FileID": 28326,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/67871/67871-1526352803-884871262.jpeg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/4947-1-1325288488.jpg",
           "IsNSFW": false,
-          "ModID": 67871,
-          "Name": "SKELETON",
-          "Version": "1.2"
+          "ModID": 4947,
+          "Name": "Sweet Mother - the Night Mother Improvement",
+          "Version": "2.0"
         }
       }
     },
@@ -2262,27 +2449,6 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "svj4trY8RMs=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=67525\nfileID=1000166729",
-        "Name": "Wispmother.1kx512-67525-1-0.7z",
-        "Size": 2075033,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Kajuan",
-          "Description": "Wispmother skin-outfit texture overhaul.",
-          "FileID": 1000166729,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/67525-10-1436047452.jpg",
-          "IsNSFW": false,
-          "ModID": 67525,
-          "Name": "WISPMOTHER",
-          "Version": "1.0"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
         "Hash": "U2p8B1BqCKU=",
         "Meta": "[General]\ngameName=skyrim\nmodID=11371\nfileID=37211",
         "Name": "83Willows WHITER TEETH-11371.7z",
@@ -2325,27 +2491,6 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "WL5FLUn1HXM=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=43921\nfileID=1000081948",
-        "Name": "BPT_Khajiit-43921-1-0.zip",
-        "Size": 5947490,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Gamwich",
-          "Description": "This mod takes the Bethesda hi-resolution animal and creatures textures, and enhances them for maximum performance while maintaining as much detail as possible. It was designed for people who want better performance in combat, and to lighten the load on their graphics card. Use with Bethesda Performance Textures - Armor - Clothes - Weapons.",
-          "FileID": 1000081948,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/43921-1-1381260568.jpg",
-          "IsNSFW": false,
-          "ModID": 43921,
-          "Name": "Bethesda Performance Textures - Animals and Creatures",
-          "Version": "1.2"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
         "Hash": "vg4qzXxcr5c=",
         "Meta": "[General]\ngameName=skyrim\nmodID=8080\nfileID=30352",
         "Name": "BetterTurnAnimationOnlyOnePose1-1-8080-1-1.rar",
@@ -2361,48 +2506,6 @@
           "ModID": 8080,
           "Name": "Better Turn Animation  only One pose",
           "Version": "1.1"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "oSEeS8om2Pk=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=40038\nfileID=1000239011",
-        "Name": "Bijin Warmaidens v3.1.2-40038-3-1-2.7z",
-        "Size": 196633738,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "rxkx22",
-          "Description": "This Mod changes the appearances of Lydia, Jordis, Iona, Aela, Mjoll, Uthgerd, Ria, Frea, Rayya, Njada, Annekke, Adelaisa, Jenassa, Illia, Delphine, Ingjard, Aranea, Eola, Borgakh, Brelyna, Beleval and Ugor.",
-          "FileID": 1000239011,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/40038-0-1468104160.jpg",
-          "IsNSFW": false,
-          "ModID": 40038,
-          "Name": "Bijin Warmaidens",
-          "Version": "3.1.2"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "w+Rfo1C71c8=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=63473\nfileID=1000212475",
-        "Name": "Bijin Wives v1.1-63473-1-1.7z",
-        "Size": 98308157,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "rxkx22",
-          "Description": "This mod will change the appearances of marriable characters(Camilla, Ysolda, Sylgja, Temba, Taarie, Muiri, Senna, Grelka and Morwen).",
-          "FileID": 1000212475,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/63473-0-1467949326.jpg",
-          "IsNSFW": true,
-          "ModID": 63473,
-          "Name": "Bijin Wives",
-          "Version": "1.1.1"
         }
       }
     },
@@ -2444,48 +2547,6 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "0qEvN6cZ2nA=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=66770\nfileID=1000272949",
-        "Name": "Falmer.1k-66770-1-1.7z",
-        "Size": 4711687,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Kajuan",
-          "Description": "Falmer skins, male and female, and female armor texture overhaul.",
-          "FileID": 1000272949,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/66770/66770-1526158872-2000167978.jpeg",
-          "IsNSFW": false,
-          "ModID": 66770,
-          "Name": "FALMER",
-          "Version": "1.1"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "TER7498sD1Y=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=11811\nfileID=1000313678",
-        "Name": "FNIS Creature Pack 7.6-11811-7-6-1582308240.7z",
-        "Size": 477593,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "fore",
-          "Description": "No custom animation possible for Skyrim? Wrong. [color=skyblue]FNIS Behaviors allows to add different types of animations to the game[/color]: idles/poses, sequenced, furniture, paired, killmoves, creatures, and others.",
-          "FileID": 1000313678,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/11811-1-1334942647.jpg",
-          "IsNSFW": false,
-          "ModID": 11811,
-          "Name": "Fores New Idles in Skyrim - FNIS",
-          "Version": "7.6"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
         "Hash": "Av7MLtBZGvM=",
         "Meta": "[General]\ngameName=skyrim\nmodID=40038\nfileID=1000239013",
         "Name": "High-resolution skin textures for UNP-40038-3-1-2.7z",
@@ -2501,6 +2562,48 @@
           "ModID": 40038,
           "Name": "Bijin Warmaidens",
           "Version": "3.1.2"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "zskAtao6wyc=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=28363\nfileID=1000294349",
+        "Name": "Hvergelmir\u0027s Aesthetics - Beards 5.0-28363-5-0-1553200286.rar",
+        "Size": 124069879,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Hvergelmir",
+          "Description": "The most popular (and only?) beard retexture mod for Skyrim, Beards - from Hvergelmir\u0027s Aesthetic series is now available for Skyrim: Special Edition and XBox One!\n\nBeards also enables previously unavailable beard styles Bethesda left out of the game (for good reason?)",
+          "FileID": 1000294349,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/28363/28363-1553195745-995382416.jpeg",
+          "IsNSFW": false,
+          "ModID": 28363,
+          "Name": "Beards",
+          "Version": "5.0"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "5v4QU1Qjavo=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=30411\nfileID=1000294204",
+        "Name": "Hvergelmir\u0027s Aesthetics - Brows 4.0.1-30411-4-0-1-1552949053.rar",
+        "Size": 64464565,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Hvergelmir",
+          "Description": "The most popular eyebrow mod for Skyrim, Brows - from Hvergelmir\u0027s Aesthetic series.",
+          "FileID": 1000294204,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/30411/30411-1552871084-1799318447.jpeg",
+          "IsNSFW": false,
+          "ModID": 30411,
+          "Name": "Brows",
+          "Version": "4.0.1"
         }
       }
     },
@@ -2564,27 +2667,6 @@
           "ModID": 3589,
           "Name": "Natural Eyes",
           "Version": "1.4"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "PTZxbUKF9Tk=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=13722\nfileID=74483",
-        "Name": "Eye of Beauty NPC eyes texture replacer-13722-6-1.rar",
-        "Size": 6241715,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Gabriel Mailhot as LogRaam",
-          "Description": "Feature:\n\n- New realistic and lore-friendly eyes textures;\n\n- Player only or player\u002Bnpc replacer;\n\n- Fully compatible with other eyes textures;\n\n- Include Humans, Elves, Orcs, Khajiits and Argonians;\n\n- Male and Female;\n\n- Fast-paced updates gives you more choice.",
-          "FileID": 74483,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/13722-1-1342239978.jpg",
-          "IsNSFW": false,
-          "ModID": 13722,
-          "Name": "The Eyes Of Beauty",
-          "Version": "10.0.1"
         }
       }
     },
@@ -2717,31 +2799,10 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "niD8a9jRJkQ=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=38326\nfileID=1000220827",
-        "Name": "Valerica-38326-1-7.7z",
-        "Size": 42698611,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "rxkx22",
-          "Description": "This Mod changes the appearance of Serana.",
-          "FileID": 1000220827,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/38326-0-1491245281.jpg",
-          "IsNSFW": false,
-          "ModID": 38326,
-          "Name": "Seranaholic",
-          "Version": "1.8"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "HPDLovCmaKc=",
+        "Hash": "50lEQI1TlYk=",
         "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/619-slavetats/",
-        "Name": "SlaveTats-anal-2014-07-20.7z",
-        "Size": 19664,
+        "Name": "SlaveTats-brat-2014-07-20.7z",
+        "Size": 5982,
         "State": {
           "$type": "HttpDownloader, Wabbajack.Lib",
           "Headers": [],
@@ -2752,21 +2813,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "ucadB13kx3Q=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=101362\nfileID=1000365787",
-        "Name": "Underwater Animations-101362-2-0-0-1689010842.zip",
-        "Size": 146724,
+        "Hash": "jfNCz7mgxcA=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=36510\nfileID=1000043824",
+        "Name": "  SLF Hair - Rough Hair - Lite 1K-36510-2-0.7z",
+        "Size": 4400927,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Artsick",
-          "Description": "New swimming animation!! Now with freestyle!",
-          "FileID": 1000365787,
+          "Author": "skyrimaguas",
+          "Description": "A simple mod that will improve the appearance of many NPCs (and your character too). Hand-made high-quality VANILLA hair texture replacer (HD-2K) with natural shine for realistic look. 100% Lore-Friendly.",
+          "FileID": 1000043824,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/101362/101362-1581606895-888831096.jpeg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/36510-4-1369779504.jpg",
           "IsNSFW": false,
-          "ModID": 101362,
-          "Name": "Stronger Swimming Animations",
-          "Version": "2.0.0"
+          "ModID": 36510,
+          "Name": "Superior Lore-Friendly Hair - HD textures",
+          "Version": "2.03"
         }
       }
     },
@@ -2788,6 +2849,48 @@
           "ModID": 13722,
           "Name": "The Eyes Of Beauty",
           "Version": "10.0.1"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "J2JG85rOnD8=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=13722\nfileID=87299",
+        "Name": "The Eyes Of Beauty Dawnguard Update-13722-7-1.rar",
+        "Size": 8630700,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Gabriel Mailhot as LogRaam",
+          "Description": "Feature:\n\n- New realistic and lore-friendly eyes textures;\n\n- Player only or player\u002Bnpc replacer;\n\n- Fully compatible with other eyes textures;\n\n- Include Humans, Elves, Orcs, Khajiits and Argonians;\n\n- Male and Female;\n\n- Fast-paced updates gives you more choice.",
+          "FileID": 87299,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/13722-1-1342239978.jpg",
+          "IsNSFW": false,
+          "ModID": 13722,
+          "Name": "The Eyes Of Beauty",
+          "Version": "10.0.1"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "Z+ptcgO1skM=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=38326\nfileID=1000240758",
+        "Name": "Seranaholic v1.8-38326-1-8.7z",
+        "Size": 45481007,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "rxkx22",
+          "Description": "This Mod changes the appearance of Serana.",
+          "FileID": 1000240758,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/38326-0-1491245281.jpg",
+          "IsNSFW": false,
+          "ModID": 38326,
+          "Name": "Seranaholic",
+          "Version": "1.8"
         }
       }
     },
@@ -2829,6 +2932,27 @@
     {
       "Status": "Valid",
       "Original": {
+        "Hash": "WL5FLUn1HXM=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=43921\nfileID=1000081948",
+        "Name": "BPT_Khajiit-43921-1-0.zip",
+        "Size": 5947490,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Gamwich",
+          "Description": "This mod takes the Bethesda hi-resolution animal and creatures textures, and enhances them for maximum performance while maintaining as much detail as possible. It was designed for people who want better performance in combat, and to lighten the load on their graphics card. Use with Bethesda Performance Textures - Armor - Clothes - Weapons.",
+          "FileID": 1000081948,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/43921-1-1381260568.jpg",
+          "IsNSFW": false,
+          "ModID": 43921,
+          "Name": "Bethesda Performance Textures - Animals and Creatures",
+          "Version": "1.2"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
         "Hash": "LzxNDswyQMk=",
         "Meta": "[General]\ngameName=skyrim\nmodID=31665\nfileID=1000010637",
         "Name": "High Res Female Face Makeup for SKSE-31665-v1-0.rar",
@@ -2858,20 +2982,6 @@
           "$type": "HttpDownloader, Wabbajack.Lib",
           "Headers": [],
           "Url": "https://www.loverslab.com/files/file/619-slavetats/"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "NEAM4Tl7iTs=",
-        "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/1972-rydins-animations-resource-pack/",
-        "Name": "rydin_animations_slal_pack_v0.5a.rar",
-        "Size": 2101993,
-        "State": {
-          "$type": "HttpDownloader, Wabbajack.Lib",
-          "Headers": [],
-          "Url": "https://www.loverslab.com/files/file/1972-rydins-animations-resource-pack/"
         }
       }
     },
@@ -2948,21 +3058,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "Z+ptcgO1skM=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=38326\nfileID=1000240758",
-        "Name": "Seranaholic v1.8-38326-1-8.7z",
-        "Size": 45481007,
+        "Hash": "xO0UG9ME384=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=63478\nfileID=1000170248",
+        "Name": "True Storms - Thunder and Rain Redone (LITE)-63478-1-5.rar",
+        "Size": 21059746,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "rxkx22",
-          "Description": "This Mod changes the appearance of Serana.",
-          "FileID": 1000240758,
+          "Author": "fadingsignal",
+          "Description": "Adds 20 new, high quality intense thunder sounds with TRUE randomization, fixing the vanilla \u0026#34;thunder loop bug\u0026#34;, and new heavy rain/snow textures/shaders AND INTERIOR SOUNDS! Storms are scary! Fully compatible with PureWeather, CoT, NLA, TAZ.",
+          "FileID": 1000170248,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/38326-0-1491245281.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/63478-1-1426321431.jpg",
           "IsNSFW": false,
-          "ModID": 38326,
-          "Name": "Seranaholic",
-          "Version": "1.8"
+          "ModID": 63478,
+          "Name": "True Storms - Thunder and Rain Redone",
+          "Version": "1.5"
         }
       }
     },
@@ -3011,6 +3121,27 @@
     {
       "Status": "Valid",
       "Original": {
+        "Hash": "ux39ydWFTag=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=19841\nfileID=75689",
+        "Name": "LIAT v131-19841-1-31.zip",
+        "Size": 38824121,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "TheDDDee",
+          "Description": "Adds lots of NPC\u0027s and sounds to Skyrim\u0027s inns and taverns.",
+          "FileID": 75689,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/19841-1-1342277325.jpg",
+          "IsNSFW": false,
+          "ModID": 19841,
+          "Name": "LIAT - Lively Inns And Taverns",
+          "Version": "1.31"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
         "Hash": "HUi4RZKeGZM=",
         "Meta": "[General]\ngameName=skyrim\nmodID=109031\nfileID=1000342477",
         "Name": "PAN_NPCs - Sovngarde-109031-1-0-1632155514.rar",
@@ -3026,48 +3157,6 @@
           "ModID": 109031,
           "Name": "Pandorable\u0027s Heroes of Sovngarde",
           "Version": "1.0"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "5C1FjQxDOyU=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=98993\nfileID=1000375014",
-        "Name": "PAN_Initiates LE-98993-1-2-1-1726838029.rar",
-        "Size": 16719838,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Pandorable",
-          "Description": "A replacer for the two Dark Brotherhood Initiates.",
-          "FileID": 1000375014,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/98993/98993-1725990398-1259877056.png",
-          "IsNSFW": true,
-          "ModID": 98993,
-          "Name": "Pandorable\u0027s Initiates",
-          "Version": "1.2.1"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "J2JG85rOnD8=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=13722\nfileID=87299",
-        "Name": "The Eyes Of Beauty Dawnguard Update-13722-7-1.rar",
-        "Size": 8630700,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Gabriel Mailhot as LogRaam",
-          "Description": "Feature:\n\n- New realistic and lore-friendly eyes textures;\n\n- Player only or player\u002Bnpc replacer;\n\n- Fully compatible with other eyes textures;\n\n- Include Humans, Elves, Orcs, Khajiits and Argonians;\n\n- Male and Female;\n\n- Fast-paced updates gives you more choice.",
-          "FileID": 87299,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/13722-1-1342239978.jpg",
-          "IsNSFW": false,
-          "ModID": 13722,
-          "Name": "The Eyes Of Beauty",
-          "Version": "10.0.1"
         }
       }
     },
@@ -3459,36 +3548,99 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "kD3s7gW1oDE=",
-        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Update_English.DLSTRINGS",
-        "Name": "Data_Strings_Update_English.DLSTRINGS",
-        "Size": 44864,
+        "Hash": "JubHLScuDoo=",
+        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Interface\\Translate_ENGLISH.txt",
+        "Name": "Data_Interface_Translate_ENGLISH.txt",
+        "Size": 20356,
         "State": {
           "$type": "GameFileSourceDownloader, Wabbajack.Lib",
           "Game": "Skyrim",
-          "GameFile": "Data\\Strings\\Update_English.DLSTRINGS",
+          "GameFile": "Data\\Interface\\Translate_ENGLISH.txt",
           "GameVersion": "1.9.32.0",
-          "Hash": "kD3s7gW1oDE="
+          "Hash": "JubHLScuDoo="
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "3Bnlap17YbA=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=76747\nfileID=1000248447",
-        "Name": "Bug Fixes v2 Beta 2-76747-2.zip",
-        "Size": 47067,
+        "Hash": "4enelixUUgQ=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=96734\nfileID=1000324151",
+        "Name": "Cobb Bug Fixes-96734-1-6-2-1597718148.zip",
+        "Size": 147888,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "meh321",
-          "Description": "SKSE plugin that fixes some engine related bugs in game.",
-          "FileID": 1000248447,
+          "Author": "DavidJCobb",
+          "Description": "A DLL which fixes bugs in Skyrim\u0027s game engine.",
+          "FileID": 1000324151,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/76747-0-1467370687.jpg",
+          "ImageURL": null,
           "IsNSFW": false,
-          "ModID": 76747,
-          "Name": "Bug fixes",
+          "ModID": 96734,
+          "Name": "Cobb Bug Fixes",
+          "Version": "1.6.2"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "neC29HAhWH0=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=33526\nfileID=1000018824",
+        "Name": "ShowRaceMenu PreCacheKiller 1_3-33526-1-3.7z",
+        "Size": 48336,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "kapaer",
+          "Description": "This mod keeps the game from CTD when start showRaceMenu. You can use many hair Mods, and almost no delay. It does not effect any other mods.",
+          "FileID": 1000018824,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/33526-1-1363663442.jpg",
+          "IsNSFW": false,
+          "ModID": 33526,
+          "Name": "ShowRaceMenu Precache Killer",
+          "Version": "1.3"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "1fzge18NmC8=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=105121\nfileID=1000327049",
+        "Name": "Spell Perk Item Distributor - LE-105121-1-0-1602977931.7z",
+        "Size": 38117,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "powerofthree",
+          "Description": "A SKSE plugin that can be used to add spells/leveled spells/perks/items/leveled items/shouts to every NPC in the game, using config files.",
+          "FileID": 1000327049,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/105121/105121-1602977222-667690041.png",
+          "IsNSFW": false,
+          "ModID": 105121,
+          "Name": "Spell Perk Item Distributor",
+          "Version": "1.0"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "Vm6FD3JEtlo=",
+        "Meta": "[General]\ngameName=skyrimse\nmodID=154707\nfileID=776534",
+        "Name": "Starter3 BodySlide Output 154707 1 2026-07-15T08-32Z JrECN2bQE.7z",
+        "Size": 900746130,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "vexation1977",
+          "Description": "",
+          "FileID": 776534,
+          "GameName": "SkyrimSpecialEdition",
+          "ImageURL": null,
+          "IsNSFW": true,
+          "ModID": 154707,
+          "Name": "",
           "Version": "1"
         }
       }
@@ -3496,76 +3648,41 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "MxQ9G2JJmLI=",
-        "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/3586-fadetattoos/",
-        "Name": "fadeTattoos_v1.0.7z",
-        "Size": 11064,
+        "Hash": "2UlJ7IDmrnQ=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=113501\nfileID=1000363520",
+        "Name": "PAN_WickedWitches LE-113501-1-0-1-1682030655.rar",
+        "Size": 16450861,
         "State": {
-          "$type": "HttpDownloader, Wabbajack.Lib",
-          "Headers": [],
-          "Url": "https://www.loverslab.com/files/file/3586-fadetattoos/"
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Pandorable",
+          "Description": "Small visual replacer of Illia and Selveni Nethri.",
+          "FileID": 1000363520,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/113501/113501-1666442273-819741065.png",
+          "IsNSFW": false,
+          "ModID": 113501,
+          "Name": "Pandorable\u0027s Wicked Witches - Illia Selveni",
+          "Version": "1.0.1"
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "J5rIU5+UFCk=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=51956\nfileID=1000315748",
-        "Name": "moreHUD-51956-3-0-2-1585513877.7z",
-        "Size": 246668,
+        "Hash": "wnqMDf3epcc=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=92686\nfileID=1000278160",
+        "Name": "RUSTIC FROSTBITE SPIDER - 2K-92686-1-0.7z",
+        "Size": 7430336,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Ahzaab",
-          "Description": "Adds more information to the HUD\n\n\n\nNow you can target an object such as a weapon, piece of armor, or an ingredient and see information about the object",
-          "FileID": 1000315748,
+          "Author": "Gamwich",
+          "Description": "RUSTIC FROSTBITE SPIDER is a high resolution retexture of the neglected Frostbite Spider, which Bethesda only made 1K textures for. Hardly sufficient for the giant spiders in the game.",
+          "FileID": 1000278160,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/51956-1-1394409451.png",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/92686/92686-1532392569-1577559372.jpeg",
           "IsNSFW": false,
-          "ModID": 51956,
-          "Name": "moreHUD",
-          "Version": "3.0.2"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "SyTzFNxc0xg=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=3018\nfileID=1000289597",
-        "Name": "Septim HD v.1.6.1-3018-1-6-1-1547263512.7z",
-        "Size": 12405777,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "TheAncientOneNM",
-          "Description": "Higher resolution default Septim Coin",
-          "FileID": 1000289597,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/3018/3018-1546559988-2121829888.png",
-          "IsNSFW": false,
-          "ModID": 3018,
-          "Name": "Septim HD",
-          "Version": "1.6.1"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "+Hzpru45au4=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=67075\nfileID=1000164889",
-        "Name": "Hagraven.1k-67075-1-0.7z",
-        "Size": 1980630,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Kajuan",
-          "Description": "Hagraven and Glenmoril Witches skin-outfit texture overhaul. Include the Hagraven Feathers Ingredient.",
-          "FileID": 1000164889,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/67075-4-1434771362.jpg",
-          "IsNSFW": false,
-          "ModID": 67075,
-          "Name": "HAGRAVEN",
+          "ModID": 92686,
+          "Name": "RUSTIC FROSTBITE SPIDER",
           "Version": "1.0"
         }
       }
@@ -3573,20 +3690,20 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "+DMChgDtgZg=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=80867\nfileID=1000273127",
-        "Name": "Mammoth.2k-80867-1-1.7z",
-        "Size": 7486877,
+        "Hash": "0qEvN6cZ2nA=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=66770\nfileID=1000272949",
+        "Name": "Falmer.1k-66770-1-1.7z",
+        "Size": 4711687,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
           "Author": "Kajuan",
-          "Description": "This is a texture overhaul of the Mammoth.",
-          "FileID": 1000273127,
+          "Description": "Falmer skins, male and female, and female armor texture overhaul.",
+          "FileID": 1000272949,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/80867-1-1481763000.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/66770/66770-1526158872-2000167978.jpeg",
           "IsNSFW": false,
-          "ModID": 80867,
-          "Name": "MAMMOTH",
+          "ModID": 66770,
+          "Name": "FALMER",
           "Version": "1.1"
         }
       }
@@ -3594,31 +3711,31 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "5BsrwyuS4OE=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=73287\nfileID=1000194511",
-        "Name": "RUSTIC ELDERSCROLL - 2K-73287-1-0.7z",
-        "Size": 7492041,
+        "Hash": "0YpqGYI0RcQ=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=38326\nfileID=1000220826",
+        "Name": "Texture update for all versions-38326-Skin.7z",
+        "Size": 67725406,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Gamwich",
-          "Description": "A rustic retexture of the Elderscroll, available in 4K and 2K textures.",
-          "FileID": 1000194511,
+          "Author": "rxkx22",
+          "Description": "This Mod changes the appearance of Serana.",
+          "FileID": 1000220826,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/73287-0-1454803391.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/38326-0-1491245281.jpg",
           "IsNSFW": false,
-          "ModID": 73287,
-          "Name": "RUSTIC ELDERSCROLL",
-          "Version": "1.0"
+          "ModID": 38326,
+          "Name": "Seranaholic",
+          "Version": "1.8"
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "50lEQI1TlYk=",
+        "Hash": "HPDLovCmaKc=",
         "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/619-slavetats/",
-        "Name": "SlaveTats-brat-2014-07-20.7z",
-        "Size": 5982,
+        "Name": "SlaveTats-anal-2014-07-20.7z",
+        "Size": 19664,
         "State": {
           "$type": "HttpDownloader, Wabbajack.Lib",
           "Headers": [],
@@ -3629,56 +3746,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "jfNCz7mgxcA=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=36510\nfileID=1000043824",
-        "Name": "  SLF Hair - Rough Hair - Lite 1K-36510-2-0.7z",
-        "Size": 4400927,
+        "Hash": "niD8a9jRJkQ=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=38326\nfileID=1000220827",
+        "Name": "Valerica-38326-1-7.7z",
+        "Size": 42698611,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "skyrimaguas",
-          "Description": "A simple mod that will improve the appearance of many NPCs (and your character too). Hand-made high-quality VANILLA hair texture replacer (HD-2K) with natural shine for realistic look. 100% Lore-Friendly.",
-          "FileID": 1000043824,
+          "Author": "rxkx22",
+          "Description": "This Mod changes the appearance of Serana.",
+          "FileID": 1000220827,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/36510-4-1369779504.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/38326-0-1491245281.jpg",
           "IsNSFW": false,
-          "ModID": 36510,
-          "Name": "Superior Lore-Friendly Hair - HD textures",
-          "Version": "2.03"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "Ocbju22JbMo=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=96856\nfileID=1000294710",
-        "Name": "VMHD - FemaleLowerEyeSocketFix - 2K-96856-1-0-1-1553619291.7z",
-        "Size": 32916,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Domain Wolf",
-          "Description": "This mod aims to replace the vanilla low quality character creation tintmasks (also known as makeup) with higher quality versions (up to 4K) for both humans and beast races! Also includes high quality dirt masks, for those extra messy characters out there. Male, Female, Argonian, and Khajiit support!",
-          "FileID": 1000294710,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/96856/96856-1553565410-42301500.png",
-          "IsNSFW": false,
-          "ModID": 96856,
-          "Name": "Vanilla Makeup HD - HD Racial Colors and Makeup for all Races and Genders",
-          "Version": "1.0"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "1OnDpG0LUvw=",
-        "Meta": "[General]\nmanualURL=https://www.loverslab.com/blogs/entry/20178-tweaks/\nprompt=Please log into LoversLab, and download \u0027Aroused Nips Tweaked v1.6 (29-Jun-2020).7z\u0027.",
-        "Name": "Aroused Nips Tweaked v1.6 (29-Jun-2020).7z",
-        "Size": 15783,
-        "State": {
-          "$type": "ManualDownloader, Wabbajack.Lib",
-          "Prompt": "Please log into LoversLab, and download \u0027Aroused Nips Tweaked v1.6 (29-Jun-2020).7z\u0027.",
-          "Url": "https://www.loverslab.com/blogs/entry/20178-tweaks/"
+          "ModID": 38326,
+          "Name": "Seranaholic",
+          "Version": "1.8"
         }
       }
     },
@@ -4007,135 +4089,86 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "ct1uK6ahO60=",
-        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Update_English.ILSTRINGS",
-        "Name": "Data_Strings_Update_English.ILSTRINGS",
-        "Size": 13055,
+        "Hash": "WST9kWEOn+M=",
+        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Skyrim_English.DLSTRINGS",
+        "Name": "Data_Strings_Skyrim_English.DLSTRINGS",
+        "Size": 2442981,
         "State": {
           "$type": "GameFileSourceDownloader, Wabbajack.Lib",
           "Game": "Skyrim",
-          "GameFile": "Data\\Strings\\Update_English.ILSTRINGS",
+          "GameFile": "Data\\Strings\\Skyrim_English.DLSTRINGS",
           "GameVersion": "1.9.32.0",
-          "Hash": "ct1uK6ahO60="
+          "Hash": "WST9kWEOn+M="
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "Y+KLtDgALRU=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=73287\nfileID=1000194560",
-        "Name": "ELDERSCROLL FX - 1K-73287-1-0.7z",
-        "Size": 503146,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Gamwich",
-          "Description": "A rustic retexture of the Elderscroll, available in 4K and 2K textures.",
-          "FileID": 1000194560,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/73287-0-1454803391.jpg",
-          "IsNSFW": false,
-          "ModID": 73287,
-          "Name": "RUSTIC ELDERSCROLL",
-          "Version": "1.0"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "M3i79cgR0/I=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=50471\nfileID=1000093989",
-        "Name": "MemoryBlockLog-50471-1-2.zip",
-        "Size": 386347,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Sheson",
-          "Description": "A SKSE plugin to log sizes of memory block 1 and 2",
-          "FileID": 1000093989,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/50471-1-1390958629.jpg",
-          "IsNSFW": false,
-          "ModID": 50471,
-          "Name": "Memory Blocks Log",
-          "Version": "1.2"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "3I23N9ZkVXg=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=93378\nfileID=1000296470",
-        "Name": "moreHUD Inventory Edition-93378-1-0-5-1556056485.7z",
-        "Size": 164741,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Ahzaab",
-          "Description": "This mod brings some features from moreHUD into the inventory menu.  From your inventory you can now see if enchantments are known by the player and other features.  Also increases the Item Card size for mods that have long effect descriptions",
-          "FileID": 1000296470,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/93378/93378-1535768626-140950682.png",
-          "IsNSFW": false,
-          "ModID": 93378,
-          "Name": "moreHUD Inventory Edition",
-          "Version": "1.0.5"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "wopXc2KkDfA=",
-        "Meta": "[General]\ndirectURL=https://www.loverslab.com/blogs/entry/20178-tweaks/",
-        "Name": "Rape Tattoos Tweaked.7z",
-        "Size": 19187,
+        "Hash": "+smK+JW30h8=",
+        "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/3587-rapetattoos/",
+        "Name": "rapeTattoos_v1.4.7z",
+        "Size": 24017,
         "State": {
           "$type": "HttpDownloader, Wabbajack.Lib",
           "Headers": [],
-          "Url": "https://www.loverslab.com/blogs/entry/20178-tweaks/"
+          "Url": "https://www.loverslab.com/files/file/3587-rapetattoos/"
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "hAVrBdLntnI=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=67247\nfileID=1000228983",
-        "Name": "Dragon.Priest.1k-67247-1-2.7z",
-        "Size": 4232505,
+        "Hash": "q/ypzmcf+hg=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=76197\nfileID=1000209368",
+        "Name": "Khinara Jade RaceMenu Preset - No Elf Ears-76197-4.rar",
+        "Size": 3824,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Kyndra72",
+          "Description": "A RaceMenu preset I created for my character Khinara Jade, based off of the amazing \u0022Adriana RaceMenu Preset\u0022 by StephieRawx. :3",
+          "FileID": 1000209368,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/76197-0-1465493744.jpg",
+          "IsNSFW": false,
+          "ModID": 76197,
+          "Name": "Khinara Jade - RaceMenu Preset",
+          "Version": "Final"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "o10dKX3kqoM=",
+        "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/619-slavetats/",
+        "Name": "AndroolSub.7z",
+        "Size": 50595,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://www.loverslab.com/files/file/619-slavetats/"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "w9p1pDtV2/Q=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=67871\nfileID=1000273028",
+        "Name": "Skeleton.and.Human.Bones.1k-67871-1-2.7z",
+        "Size": 4892941,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
           "Author": "Kajuan",
-          "Description": "Dragon Priests and Acolytes skin-outfit-armor texture overhaul.",
-          "FileID": 1000228983,
+          "Description": "Skeleton and human bones (bloody and random) lore-friendly texture overhaul. Include some edited Skeleton sounds.",
+          "FileID": 1000273028,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/67247-0-1435729524.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/67871/67871-1526352803-884871262.jpeg",
           "IsNSFW": false,
-          "ModID": 67247,
-          "Name": "DRAGON PRIEST",
+          "ModID": 67871,
+          "Name": "SKELETON",
           "Version": "1.2"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "0YpqGYI0RcQ=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=38326\nfileID=1000220826",
-        "Name": "Texture update for all versions-38326-Skin.7z",
-        "Size": 67725406,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "rxkx22",
-          "Description": "This Mod changes the appearance of Serana.",
-          "FileID": 1000220826,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/38326-0-1491245281.jpg",
-          "IsNSFW": false,
-          "ModID": 38326,
-          "Name": "Seranaholic",
-          "Version": "1.8"
         }
       }
     },
@@ -4408,99 +4441,57 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "UU+q6aVQyGo=",
-        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Update_English.STRINGS",
-        "Name": "Data_Strings_Update_English.STRINGS",
-        "Size": 20312,
+        "Hash": "yNzuZmJMLTg=",
+        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Skyrim_English.ILSTRINGS",
+        "Name": "Data_Strings_Skyrim_English.ILSTRINGS",
+        "Size": 2711842,
         "State": {
           "$type": "GameFileSourceDownloader, Wabbajack.Lib",
           "Game": "Skyrim",
-          "GameFile": "Data\\Strings\\Update_English.STRINGS",
+          "GameFile": "Data\\Strings\\Skyrim_English.ILSTRINGS",
           "GameVersion": "1.9.32.0",
-          "Hash": "UU+q6aVQyGo="
+          "Hash": "yNzuZmJMLTg="
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "4enelixUUgQ=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=96734\nfileID=1000324151",
-        "Name": "Cobb Bug Fixes-96734-1-6-2-1597718148.zip",
-        "Size": 147888,
+        "Hash": "W2ZVJpYWsh4=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=72725\nfileID=1000212870",
+        "Name": "Crash Fixes v12 - Beta 4-72725-12.zip",
+        "Size": 228101,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "DavidJCobb",
-          "Description": "A DLL which fixes bugs in Skyrim\u0027s game engine.",
-          "FileID": 1000324151,
+          "Author": "meh321",
+          "Description": "Fixes some of the crashes in Skyrim.",
+          "FileID": 1000212870,
           "GameName": "Skyrim",
-          "ImageURL": null,
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/72725-0-1453033416.jpg",
           "IsNSFW": false,
-          "ModID": 96734,
-          "Name": "Cobb Bug Fixes",
-          "Version": "1.6.2"
+          "ModID": 72725,
+          "Name": "Crash fixes",
+          "Version": "12"
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "neC29HAhWH0=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=33526\nfileID=1000018824",
-        "Name": "ShowRaceMenu PreCacheKiller 1_3-33526-1-3.7z",
-        "Size": 48336,
+        "Hash": "hAVrBdLntnI=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=67247\nfileID=1000228983",
+        "Name": "Dragon.Priest.1k-67247-1-2.7z",
+        "Size": 4232505,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "kapaer",
-          "Description": "This mod keeps the game from CTD when start showRaceMenu. You can use many hair Mods, and almost no delay. It does not effect any other mods.",
-          "FileID": 1000018824,
+          "Author": "Kajuan",
+          "Description": "Dragon Priests and Acolytes skin-outfit-armor texture overhaul.",
+          "FileID": 1000228983,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/33526-1-1363663442.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/67247-0-1435729524.jpg",
           "IsNSFW": false,
-          "ModID": 33526,
-          "Name": "ShowRaceMenu Precache Killer",
-          "Version": "1.3"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "1fzge18NmC8=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=105121\nfileID=1000327049",
-        "Name": "Spell Perk Item Distributor - LE-105121-1-0-1602977931.7z",
-        "Size": 38117,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "powerofthree",
-          "Description": "A SKSE plugin that can be used to add spells/leveled spells/perks/items/leveled items/shouts to every NPC in the game, using config files.",
-          "FileID": 1000327049,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/105121/105121-1602977222-667690041.png",
-          "IsNSFW": false,
-          "ModID": 105121,
-          "Name": "Spell Perk Item Distributor",
-          "Version": "1.0"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "1iqAn0zIq5w=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=65663\nfileID=1000274073",
-        "Name": "RUSTIC DRAGON CORPSE - 2K-65663-1-2.7z",
-        "Size": 10733459,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Gamwich",
-          "Description": "This mod adds a gory version of the skeleton for freshly killed dragons, and a clean version for ancient dragon remains (and skulls). 4K, 4K-2K, and 2K versions available.",
-          "FileID": 1000274073,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/65663-0-1431401016.jpg",
-          "IsNSFW": false,
-          "ModID": 65663,
-          "Name": "RUSTIC DRAGON CORPSE",
+          "ModID": 67247,
+          "Name": "DRAGON PRIEST",
           "Version": "1.2"
         }
       }
@@ -4508,42 +4499,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "R3Uj2ztZ7pg=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=4947\nfileID=28326",
-        "Name": "Sweet Mother HD-4947-2-0.7z",
-        "Size": 9200731,
+        "Hash": "AAVZ0hO+ioo=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=75861\nfileID=1000211176",
+        "Name": "Full Bounce Kit-75861-1-0.rar",
+        "Size": 36999,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "ALH",
-          "Description": "New textures for the sexiest lady in Skyrim and her coffin.",
-          "FileID": 28326,
+          "Author": "Gamefever",
+          "Description": "From the Worlds Leader in UUNP Slider Sets.  Largest Armor Add-on ever made.\r\n\n500\u002B UUNP Armors, many of them unique, features full game integration and both HDT and Non-HDT with Bodyslide.  26 Male Chest Pieces at this time.\r\n\n\u0026#34;Plug and Play Ready\u0026#34;\r\n\n",
+          "FileID": 1000211176,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/4947-1-1325288488.jpg",
-          "IsNSFW": false,
-          "ModID": 4947,
-          "Name": "Sweet Mother - the Night Mother Improvement",
-          "Version": "2.0"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "q/ypzmcf+hg=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=76197\nfileID=1000209368",
-        "Name": "Khinara Jade RaceMenu Preset - No Elf Ears-76197-4.rar",
-        "Size": 3824,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Kyndra72",
-          "Description": "A RaceMenu preset I created for my character Khinara Jade, based off of the amazing \u0022Adriana RaceMenu Preset\u0022 by StephieRawx. :3",
-          "FileID": 1000209368,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/76197-0-1465493744.jpg",
-          "IsNSFW": false,
-          "ModID": 76197,
-          "Name": "Khinara Jade - RaceMenu Preset",
-          "Version": "Final"
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/75861-0-1489777313.jpg",
+          "IsNSFW": true,
+          "ModID": 75861,
+          "Name": "The Book of UUNP Bodyslide - UNP - Sevenbase",
+          "Version": "1.67"
         }
       }
     },
@@ -4809,71 +4779,120 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "SLDKju9V9T8=",
-        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Video\\BGS_Logo.bik",
-        "Name": "Data_Video_BGS_Logo.bik",
-        "Size": 1809540,
+        "Hash": "NP0UJEXe3KQ=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=49036\nfileID=1000202419",
+        "Name": "First Person 3_4-49036-3-4.zip",
+        "Size": 198482,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "meh321",
+          "Description": "See exactly what your character sees through their eyes. Toggleable with hotkey and many customization options.",
+          "FileID": 1000202419,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/49036-1-1387620283.jpg",
+          "IsNSFW": false,
+          "ModID": 49036,
+          "Name": "Immersive First Person View",
+          "Version": "3.4"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "6bssQsVLKVM=",
+        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Skyrim_English.STRINGS",
+        "Name": "Data_Strings_Skyrim_English.STRINGS",
+        "Size": 833753,
         "State": {
           "$type": "GameFileSourceDownloader, Wabbajack.Lib",
           "Game": "Skyrim",
-          "GameFile": "Data\\Video\\BGS_Logo.bik",
+          "GameFile": "Data\\Strings\\Skyrim_English.STRINGS",
           "GameVersion": "1.9.32.0",
-          "Hash": "SLDKju9V9T8="
+          "Hash": "6bssQsVLKVM="
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "+smK+JW30h8=",
-        "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/3587-rapetattoos/",
-        "Name": "rapeTattoos_v1.4.7z",
-        "Size": 24017,
-        "State": {
-          "$type": "HttpDownloader, Wabbajack.Lib",
-          "Headers": [],
-          "Url": "https://www.loverslab.com/files/file/3587-rapetattoos/"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "2UlJ7IDmrnQ=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=113501\nfileID=1000363520",
-        "Name": "PAN_WickedWitches LE-113501-1-0-1-1682030655.rar",
-        "Size": 16450861,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Pandorable",
-          "Description": "Small visual replacer of Illia and Selveni Nethri.",
-          "FileID": 1000363520,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/113501/113501-1666442273-819741065.png",
-          "IsNSFW": false,
-          "ModID": 113501,
-          "Name": "Pandorable\u0027s Wicked Witches - Illia Selveni",
-          "Version": "1.0.1"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "wnqMDf3epcc=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=92686\nfileID=1000278160",
-        "Name": "RUSTIC FROSTBITE SPIDER - 2K-92686-1-0.7z",
-        "Size": 7430336,
+        "Hash": "3iatRouGSmY=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=92055\nfileID=1000275701",
+        "Name": "RUSTIC SPRIGGAN - 2K-92055-1-0.7z",
+        "Size": 15743759,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
           "Author": "Gamwich",
-          "Description": "RUSTIC FROSTBITE SPIDER is a high resolution retexture of the neglected Frostbite Spider, which Bethesda only made 1K textures for. Hardly sufficient for the giant spiders in the game.",
-          "FileID": 1000278160,
+          "Description": "RUSTIC SPRIGGAN  is a hi-res retexture of the four types of Spriggans found in Skyrim. 4K and 2K texture options available. Optional textures for the animated leaf effect added.",
+          "FileID": 1000275701,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/92686/92686-1532392569-1577559372.jpeg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/92055/92055-1529538755-1961555251.jpeg",
           "IsNSFW": false,
-          "ModID": 92686,
-          "Name": "RUSTIC FROSTBITE SPIDER",
+          "ModID": 92055,
+          "Name": "RUSTIC SPRIGGAN",
+          "Version": "1.02"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "A/uo3erHmCA=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=75861\nfileID=1000244927",
+        "Name": "Missing DBboots Texture-75861-1-671.7z",
+        "Size": 488623,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Gamefever",
+          "Description": "From the Worlds Leader in UUNP Slider Sets.  Largest Armor Add-on ever made.\r\n\n500\u002B UUNP Armors, many of them unique, features full game integration and both HDT and Non-HDT with Bodyslide.  26 Male Chest Pieces at this time.\r\n\n\u0026#34;Plug and Play Ready\u0026#34;\r\n\n",
+          "FileID": 1000244927,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/75861-0-1489777313.jpg",
+          "IsNSFW": true,
+          "ModID": 75861,
+          "Name": "The Book of UUNP Bodyslide - UNP - Sevenbase",
+          "Version": "1.67"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "ULgnJX+TQmw=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=76197\nfileID=1000209297",
+        "Name": "Khinara Jade RaceMenu Preset-76197-Final.rar",
+        "Size": 1998,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Kyndra72",
+          "Description": "A RaceMenu preset I created for my character Khinara Jade, based off of the amazing \u0022Adriana RaceMenu Preset\u0022 by StephieRawx. :3",
+          "FileID": 1000209297,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/76197-0-1465493744.jpg",
+          "IsNSFW": false,
+          "ModID": 76197,
+          "Name": "Khinara Jade - RaceMenu Preset",
+          "Version": "Final"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "lr38GvlSdVM=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=77415\nfileID=1000214830",
+        "Name": "RUSTIC DEATH HOUND - 2K-1K-77415-1-0.7z",
+        "Size": 2388175,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Gamwich",
+          "Description": "High resolution retexture of the Death Hound from the Dawnguard DLC. 4K and 2K resolutions available.",
+          "FileID": 1000214830,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/77415-0-1469589919.jpg",
+          "IsNSFW": false,
+          "ModID": 77415,
+          "Name": "RUSTIC DEATH HOUND",
           "Version": "1.0"
         }
       }
@@ -4881,21 +4900,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "AAVZ0hO+ioo=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=75861\nfileID=1000211176",
-        "Name": "Full Bounce Kit-75861-1-0.rar",
-        "Size": 36999,
+        "Hash": "rA79Lx/T3IY=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=101362\nfileID=1000365788",
+        "Name": "Surface Animations-101362-2-0-0-1689010890.zip",
+        "Size": 39865,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Gamefever",
-          "Description": "From the Worlds Leader in UUNP Slider Sets.  Largest Armor Add-on ever made.\r\n\n500\u002B UUNP Armors, many of them unique, features full game integration and both HDT and Non-HDT with Bodyslide.  26 Male Chest Pieces at this time.\r\n\n\u0026#34;Plug and Play Ready\u0026#34;\r\n\n",
-          "FileID": 1000211176,
+          "Author": "Artsick",
+          "Description": "New swimming animation!! Now with freestyle!",
+          "FileID": 1000365788,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/75861-0-1489777313.jpg",
-          "IsNSFW": true,
-          "ModID": 75861,
-          "Name": "The Book of UUNP Bodyslide - UNP - Sevenbase",
-          "Version": "1.67"
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/101362/101362-1581606895-888831096.jpeg",
+          "IsNSFW": false,
+          "ModID": 101362,
+          "Name": "Stronger Swimming Animations",
+          "Version": "2.0.0"
         }
       }
     },
@@ -5180,62 +5199,36 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "W2ZVJpYWsh4=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=72725\nfileID=1000212870",
-        "Name": "Crash Fixes v12 - Beta 4-72725-12.zip",
-        "Size": 228101,
+        "Hash": "kD3s7gW1oDE=",
+        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Update_English.DLSTRINGS",
+        "Name": "Data_Strings_Update_English.DLSTRINGS",
+        "Size": 44864,
         "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "meh321",
-          "Description": "Fixes some of the crashes in Skyrim.",
-          "FileID": 1000212870,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/72725-0-1453033416.jpg",
-          "IsNSFW": false,
-          "ModID": 72725,
-          "Name": "Crash fixes",
-          "Version": "12"
+          "$type": "GameFileSourceDownloader, Wabbajack.Lib",
+          "Game": "Skyrim",
+          "GameFile": "Data\\Strings\\Update_English.DLSTRINGS",
+          "GameVersion": "1.9.32.0",
+          "Hash": "kD3s7gW1oDE="
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "ULgnJX+TQmw=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=76197\nfileID=1000209297",
-        "Name": "Khinara Jade RaceMenu Preset-76197-Final.rar",
-        "Size": 1998,
+        "Hash": "A8Vf5U51bTs=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=53059\nfileID=1000105201",
+        "Name": "Darkbrotherhood door retexture-53059-1-0.rar",
+        "Size": 13244998,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Kyndra72",
-          "Description": "A RaceMenu preset I created for my character Khinara Jade, based off of the amazing \u0022Adriana RaceMenu Preset\u0022 by StephieRawx. :3",
-          "FileID": 1000209297,
+          "Author": "KinderBueno",
+          "Description": "A little HD retexture of the darkbrotherhood door !",
+          "FileID": 1000105201,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/76197-0-1465493744.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/53059-1-1397666827.jpg",
           "IsNSFW": false,
-          "ModID": 76197,
-          "Name": "Khinara Jade - RaceMenu Preset",
-          "Version": "Final"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "lr38GvlSdVM=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=77415\nfileID=1000214830",
-        "Name": "RUSTIC DEATH HOUND - 2K-1K-77415-1-0.7z",
-        "Size": 2388175,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Gamwich",
-          "Description": "High resolution retexture of the Death Hound from the Dawnguard DLC. 4K and 2K resolutions available.",
-          "FileID": 1000214830,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/77415-0-1469589919.jpg",
-          "IsNSFW": false,
-          "ModID": 77415,
-          "Name": "RUSTIC DEATH HOUND",
+          "ModID": 53059,
+          "Name": "HD Dark brotherhood door",
           "Version": "1.0"
         }
       }
@@ -5243,21 +5236,42 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "rA79Lx/T3IY=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=101362\nfileID=1000365788",
-        "Name": "Surface Animations-101362-2-0-0-1689010890.zip",
-        "Size": 39865,
+        "Hash": "y7ibkwn/q9Q=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=68131\nfileID=1000169009",
+        "Name": "Troll.2k-68131-1-0.7z",
+        "Size": 18783692,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Artsick",
-          "Description": "New swimming animation!! Now with freestyle!",
-          "FileID": 1000365788,
+          "Author": "Kajuan",
+          "Description": "Skin and armor texture overhaul of all the Trolls, including the dlc01 armored trolls",
+          "FileID": 1000169009,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/101362/101362-1581606895-888831096.jpeg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/68131/68131-1526374936-1032599994.jpeg",
           "IsNSFW": false,
-          "ModID": 101362,
-          "Name": "Stronger Swimming Animations",
-          "Version": "2.0.0"
+          "ModID": 68131,
+          "Name": "TROLL",
+          "Version": "1.0"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "Ocbju22JbMo=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=96856\nfileID=1000294710",
+        "Name": "VMHD - FemaleLowerEyeSocketFix - 2K-96856-1-0-1-1553619291.7z",
+        "Size": 32916,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Domain Wolf",
+          "Description": "This mod aims to replace the vanilla low quality character creation tintmasks (also known as makeup) with higher quality versions (up to 4K) for both humans and beast races! Also includes high quality dirt masks, for those extra messy characters out there. Male, Female, Argonian, and Khajiit support!",
+          "FileID": 1000294710,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/96856/96856-1553565410-42301500.png",
+          "IsNSFW": false,
+          "ModID": 96856,
+          "Name": "Vanilla Makeup HD - HD Racial Colors and Makeup for all Races and Genders",
+          "Version": "1.0"
         }
       }
     },
@@ -5314,6 +5328,27 @@
           "$type": "HttpDownloader, Wabbajack.Lib",
           "Headers": [],
           "Url": "https://www.loverslab.com/blogs/entry/20178-tweaks/"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "J5rIU5+UFCk=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=51956\nfileID=1000315748",
+        "Name": "moreHUD-51956-3-0-2-1585513877.7z",
+        "Size": 246668,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Ahzaab",
+          "Description": "Adds more information to the HUD\n\n\n\nNow you can target an object such as a weapon, piece of armor, or an ingredient and see information about the object",
+          "FileID": 1000315748,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/51956-1-1394409451.png",
+          "IsNSFW": false,
+          "ModID": 51956,
+          "Name": "moreHUD",
+          "Version": "3.0.2"
         }
       }
     },
@@ -5544,35 +5579,79 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "abdYttRHLYg=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=17491\nfileID=1000025119",
-        "Name": "D13 Faster Get up Stand up animation-17491-2-0.rar",
-        "Size": 41599,
+        "Hash": "ct1uK6ahO60=",
+        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Update_English.ILSTRINGS",
+        "Name": "Data_Strings_Update_English.ILSTRINGS",
+        "Size": 13055,
         "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "DarkAngel13",
-          "Description": "Did it always bug you that it took ages for dovahkiin, the strongest creature in Skyrim SOOOOOO long to stand up? Well this will make you stand up twice as fast, and it still looks realistic.",
-          "FileID": 1000025119,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/17491-1-1337695730.jpg",
-          "IsNSFW": false,
-          "ModID": 17491,
-          "Name": "D13 Faster GET UP STAND UP animation vanilla friendly",
-          "Version": "2.1"
+          "$type": "GameFileSourceDownloader, Wabbajack.Lib",
+          "Game": "Skyrim",
+          "GameFile": "Data\\Strings\\Update_English.ILSTRINGS",
+          "GameVersion": "1.9.32.0",
+          "Hash": "ct1uK6ahO60="
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "o10dKX3kqoM=",
-        "Meta": "[General]\ndirectURL=https://www.loverslab.com/files/file/619-slavetats/",
-        "Name": "AndroolSub.7z",
-        "Size": 50595,
+        "Hash": "rjEgRicGNj4=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=53996\nfileID=1000109251",
+        "Name": "HDT Physics Extensions-53996-14-28.7z",
+        "Size": 1916922,
         "State": {
-          "$type": "HttpDownloader, Wabbajack.Lib",
-          "Headers": [],
-          "Url": "https://www.loverslab.com/files/file/619-slavetats/"
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "HydrogensaysHDT",
+          "Description": "is an SKSE plugin that applies the existing Havok physics engine (not generic animations) to other uses in Skyrim. Swishing hair, flowing skirts, or the ever popular bouncing boobs.",
+          "FileID": 1000109251,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/53996-1-1399990856.jpg",
+          "IsNSFW": false,
+          "ModID": 53996,
+          "Name": "HDT Physics Extensions",
+          "Version": "14.28"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "A7mys8f1DWY=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=85443\nfileID=1000249855",
+        "Name": "Load Game CTD Fix-85443-1.zip",
+        "Size": 38326,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Utopium",
+          "Description": "An SKSE plugin to prevent crashing that may occur when loading games from the main menu in a heavily modded Skyrim setup.",
+          "FileID": 1000249855,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/85443-0-1500516496.jpg",
+          "IsNSFW": false,
+          "ModID": 85443,
+          "Name": "Load Game CTD Fix",
+          "Version": "1"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "mC+7aoEogpI=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=66428\nfileID=1000162750",
+        "Name": "Giant.1k-66428-1-0.7z",
+        "Size": 3225630,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Kajuan",
+          "Description": "Giant body and Giant outfit lore-friendly textures overhaul.",
+          "FileID": 1000162750,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/66428-2-1433216252.jpg",
+          "IsNSFW": false,
+          "ModID": 66428,
+          "Name": "GIANT",
+          "Version": "1.0"
         }
       }
     },
@@ -5864,20 +5943,99 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "33+bysGLexE=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=91598\nfileID=1000281861",
-        "Name": "Havok Fix-91598-2-1.zip",
-        "Size": 72254,
+        "Hash": "Cw0iiwLs1RI=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=76623\nfileID=1000349457",
+        "Name": "TavernAIFix-le-76623-1-2-1646153041.7z",
+        "Size": 4595,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "rezy",
-          "Description": "Easy and performance-friendly way to play Skyrim above 60 FPS.",
-          "FileID": 1000281861,
+          "Author": "Andrelo",
+          "Description": "Fixes couple of  things in the behavior of tavern workers.",
+          "FileID": 1000349457,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/91598/91598-1538245282-794628549.png",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/76623-0-1466931370.jpg",
           "IsNSFW": false,
-          "ModID": 91598,
-          "Name": "(SKSE) Havok Fix",
+          "ModID": 76623,
+          "Name": "Tavern AI fix",
+          "Version": "1.2"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "UU+q6aVQyGo=",
+        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Update_English.STRINGS",
+        "Name": "Data_Strings_Update_English.STRINGS",
+        "Size": 20312,
+        "State": {
+          "$type": "GameFileSourceDownloader, Wabbajack.Lib",
+          "Game": "Skyrim",
+          "GameFile": "Data\\Strings\\Update_English.STRINGS",
+          "GameVersion": "1.9.32.0",
+          "Hash": "UU+q6aVQyGo="
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "ZMOwK8anZcY=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=52717\nfileID=1000106159",
+        "Name": "Enchantment Reload Fix-52717-1-2.7z",
+        "Size": 71979,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "egocarib",
+          "Description": "Fixes the bug that causes weapon enchantments to drain more charges, and increase drastically in price, after the game is reloaded.",
+          "FileID": 1000106159,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/52717-1-1396744500.jpg",
+          "IsNSFW": false,
+          "ModID": 52717,
+          "Name": "Enchantment Reload Fix",
+          "Version": "1.2"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "svj4trY8RMs=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=67525\nfileID=1000166729",
+        "Name": "Wispmother.1kx512-67525-1-0.7z",
+        "Size": 2075033,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Kajuan",
+          "Description": "Wispmother skin-outfit texture overhaul.",
+          "FileID": 1000166729,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/67525-10-1436047452.jpg",
+          "IsNSFW": false,
+          "ModID": 67525,
+          "Name": "WISPMOTHER",
+          "Version": "1.0"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "abdYttRHLYg=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=17491\nfileID=1000025119",
+        "Name": "D13 Faster Get up Stand up animation-17491-2-0.rar",
+        "Size": 41599,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "DarkAngel13",
+          "Description": "Did it always bug you that it took ages for dovahkiin, the strongest creature in Skyrim SOOOOOO long to stand up? Well this will make you stand up twice as fast, and it still looks realistic.",
+          "FileID": 1000025119,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/17491-1-1337695730.jpg",
+          "IsNSFW": false,
+          "ModID": 17491,
+          "Name": "D13 Faster GET UP STAND UP animation vanilla friendly",
           "Version": "2.1"
         }
       }
@@ -5885,105 +6043,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "Bp8GM7ESNK4=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=100672\nfileID=1000310633",
-        "Name": "SrtCrashFix_v1.1-100672-1-1-1577136576.zip",
-        "Size": 60316,
+        "Hash": "Nw6U6flvL9I=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=38326\nfileID=1000240759",
+        "Name": "High-res skin texture for v1.8-38326-1-8.7z",
+        "Size": 20939632,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "mrsrt",
-          "Description": "The patch fixes the crash on game loading when you install too many animations with FNIS. May also give you increased fps and loading speed.",
-          "FileID": 1000310633,
+          "Author": "rxkx22",
+          "Description": "This Mod changes the appearance of Serana.",
+          "FileID": 1000240759,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/100672/100672-1576972156-356466321.png",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/38326-0-1491245281.jpg",
           "IsNSFW": false,
-          "ModID": 100672,
-          "Name": "Animation Limit Crash Fix LE",
-          "Version": "1.1"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "A8Vf5U51bTs=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=53059\nfileID=1000105201",
-        "Name": "Darkbrotherhood door retexture-53059-1-0.rar",
-        "Size": 13244998,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "KinderBueno",
-          "Description": "A little HD retexture of the darkbrotherhood door !",
-          "FileID": 1000105201,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/53059-1-1397666827.jpg",
-          "IsNSFW": false,
-          "ModID": 53059,
-          "Name": "HD Dark brotherhood door",
-          "Version": "1.0"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "3iatRouGSmY=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=92055\nfileID=1000275701",
-        "Name": "RUSTIC SPRIGGAN - 2K-92055-1-0.7z",
-        "Size": 15743759,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Gamwich",
-          "Description": "RUSTIC SPRIGGAN  is a hi-res retexture of the four types of Spriggans found in Skyrim. 4K and 2K texture options available. Optional textures for the animated leaf effect added.",
-          "FileID": 1000275701,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/92055/92055-1529538755-1961555251.jpeg",
-          "IsNSFW": false,
-          "ModID": 92055,
-          "Name": "RUSTIC SPRIGGAN",
-          "Version": "1.02"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "A/uo3erHmCA=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=75861\nfileID=1000244927",
-        "Name": "Missing DBboots Texture-75861-1-671.7z",
-        "Size": 488623,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Gamefever",
-          "Description": "From the Worlds Leader in UUNP Slider Sets.  Largest Armor Add-on ever made.\r\n\n500\u002B UUNP Armors, many of them unique, features full game integration and both HDT and Non-HDT with Bodyslide.  26 Male Chest Pieces at this time.\r\n\n\u0026#34;Plug and Play Ready\u0026#34;\r\n\n",
-          "FileID": 1000244927,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/75861-0-1489777313.jpg",
-          "IsNSFW": true,
-          "ModID": 75861,
-          "Name": "The Book of UUNP Bodyslide - UNP - Sevenbase",
-          "Version": "1.67"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "y7ibkwn/q9Q=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=68131\nfileID=1000169009",
-        "Name": "Troll.2k-68131-1-0.7z",
-        "Size": 18783692,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Kajuan",
-          "Description": "Skin and armor texture overhaul of all the Trolls, including the dlc01 armored trolls",
-          "FileID": 1000169009,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/68131/68131-1526374936-1032599994.jpeg",
-          "IsNSFW": false,
-          "ModID": 68131,
-          "Name": "TROLL",
-          "Version": "1.0"
+          "ModID": 38326,
+          "Name": "Seranaholic",
+          "Version": "1.8"
         }
       }
     },
@@ -6235,63 +6309,37 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "rjEgRicGNj4=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=53996\nfileID=1000109251",
-        "Name": "HDT Physics Extensions-53996-14-28.7z",
-        "Size": 1916922,
+        "Hash": "SLDKju9V9T8=",
+        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Video\\BGS_Logo.bik",
+        "Name": "Data_Video_BGS_Logo.bik",
+        "Size": 1809540,
         "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "HydrogensaysHDT",
-          "Description": "is an SKSE plugin that applies the existing Havok physics engine (not generic animations) to other uses in Skyrim. Swishing hair, flowing skirts, or the ever popular bouncing boobs.",
-          "FileID": 1000109251,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/53996-1-1399990856.jpg",
-          "IsNSFW": false,
-          "ModID": 53996,
-          "Name": "HDT Physics Extensions",
-          "Version": "14.28"
+          "$type": "GameFileSourceDownloader, Wabbajack.Lib",
+          "Game": "Skyrim",
+          "GameFile": "Data\\Video\\BGS_Logo.bik",
+          "GameVersion": "1.9.32.0",
+          "Hash": "SLDKju9V9T8="
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "A7mys8f1DWY=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=85443\nfileID=1000249855",
-        "Name": "Load Game CTD Fix-85443-1.zip",
-        "Size": 38326,
+        "Hash": "ucadB13kx3Q=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=101362\nfileID=1000365787",
+        "Name": "Underwater Animations-101362-2-0-0-1689010842.zip",
+        "Size": 146724,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Utopium",
-          "Description": "An SKSE plugin to prevent crashing that may occur when loading games from the main menu in a heavily modded Skyrim setup.",
-          "FileID": 1000249855,
+          "Author": "Artsick",
+          "Description": "New swimming animation!! Now with freestyle!",
+          "FileID": 1000365787,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/85443-0-1500516496.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/101362/101362-1581606895-888831096.jpeg",
           "IsNSFW": false,
-          "ModID": 85443,
-          "Name": "Load Game CTD Fix",
-          "Version": "1"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "Nw6U6flvL9I=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=38326\nfileID=1000240759",
-        "Name": "High-res skin texture for v1.8-38326-1-8.7z",
-        "Size": 20939632,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "rxkx22",
-          "Description": "This Mod changes the appearance of Serana.",
-          "FileID": 1000240759,
-          "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/38326-0-1491245281.jpg",
-          "IsNSFW": false,
-          "ModID": 38326,
-          "Name": "Seranaholic",
-          "Version": "1.8"
+          "ModID": 101362,
+          "Name": "Stronger Swimming Animations",
+          "Version": "2.0.0"
         }
       }
     },
@@ -6580,37 +6628,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "JubHLScuDoo=",
-        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Interface\\Translate_ENGLISH.txt",
-        "Name": "Data_Interface_Translate_ENGLISH.txt",
-        "Size": 20356,
-        "State": {
-          "$type": "GameFileSourceDownloader, Wabbajack.Lib",
-          "Game": "Skyrim",
-          "GameFile": "Data\\Interface\\Translate_ENGLISH.txt",
-          "GameVersion": "1.9.32.0",
-          "Hash": "JubHLScuDoo="
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "ZMOwK8anZcY=",
-        "Meta": "[General]\ngameName=skyrim\nmodID=52717\nfileID=1000106159",
-        "Name": "Enchantment Reload Fix-52717-1-2.7z",
-        "Size": 71979,
+        "Hash": "fADw+UfbArM=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=42492\nfileID=1000086664",
+        "Name": "Realistic Sun and Sunglare - ENB Edition-42492-3-0.rar",
+        "Size": 19188189,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "egocarib",
-          "Description": "Fixes the bug that causes weapon enchantments to drain more charges, and increase drastically in price, after the game is reloaded.",
-          "FileID": 1000106159,
+          "Author": "prod80",
+          "Description": "Ultra realistic Sun \u0026 Sunglare textures for CoT and Vanilla",
+          "FileID": 1000086664,
           "GameName": "Skyrim",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/52717-1-1396744500.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/42492-1-1379511651.jpg",
           "IsNSFW": false,
-          "ModID": 52717,
-          "Name": "Enchantment Reload Fix",
-          "Version": "1.2"
+          "ModID": 42492,
+          "Name": "Realistic Sun for Climates of Tamriel and Vanilla",
+          "Version": "3.0"
         }
       }
     },
@@ -6909,22 +6941,6 @@
           "ModID": 51038,
           "Name": "SKSE ini pre-download for lazy users",
           "Version": "1.2"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "WST9kWEOn+M=",
-        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Skyrim_English.DLSTRINGS",
-        "Name": "Data_Strings_Skyrim_English.DLSTRINGS",
-        "Size": 2442981,
-        "State": {
-          "$type": "GameFileSourceDownloader, Wabbajack.Lib",
-          "Game": "Skyrim",
-          "GameFile": "Data\\Strings\\Skyrim_English.DLSTRINGS",
-          "GameVersion": "1.9.32.0",
-          "Hash": "WST9kWEOn+M="
         }
       }
     },
@@ -7243,16 +7259,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "yNzuZmJMLTg=",
-        "Meta": "[General]\ngameName=Skyrim\ngameFile=Data\\Strings\\Skyrim_English.ILSTRINGS",
-        "Name": "Data_Strings_Skyrim_English.ILSTRINGS",
-        "Size": 2711842,
+        "Hash": "Bp8GM7ESNK4=",
+        "Meta": "[General]\ngameName=skyrim\nmodID=100672\nfileID=1000310633",
+        "Name": "SrtCrashFix_v1.1-100672-1-1-1577136576.zip",
+        "Size": 60316,
         "State": {
-          "$type": "GameFileSourceDownloader, Wabbajack.Lib",
-          "Game": "Skyrim",
-          "GameFile": "Data\\Strings\\Skyrim_English.ILSTRINGS",
-          "GameVersion": "1.9.32.0",
-          "Hash": "yNzuZmJMLTg="
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "mrsrt",
+          "Description": "The patch fixes the crash on game loading when you install too many animations with FNIS. May also give you increased fps and loading speed.",
+          "FileID": 1000310633,
+          "GameName": "Skyrim",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/110/images/100672/100672-1576972156-356466321.png",
+          "IsNSFW": false,
+          "ModID": 100672,
+          "Name": "Animation Limit Crash Fix LE",
+          "Version": "1.1"
         }
       }
     }
