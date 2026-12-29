@@ -52,7 +52,7 @@
 *  [Combat Evolved-56147-2-4b.7z](https://www.nexusmods.com/skyrim/mods/56147/?tab=files&file_id=1000216241)
 *  [Corrected Daedric Hood Hair Update ESP-75861-1-67.7z](https://www.nexusmods.com/skyrim/mods/75861/?tab=files&file_id=1000244740)
 *  [Crash Fixes v12 - Beta 4-72725-12.zip](https://www.nexusmods.com/skyrim/mods/72725/?tab=files&file_id=1000212870)
-*  [Creature Framework 1.1.0-pre2.7z](https://www.loverslab.com/files/file/10316-osmelmc-mod-tweaks/)
+*  [Creature Framework 1.1.0-pre2.7z](https://www.loverslab.com/files/file/1622-creature-framework/)
 *  [Cumshot 2.3 - Installer for LE and SE.7z](https://www.loverslab.com/files/file/437-cumshot/)
 *  [D13 Faster Get up Stand up animation-17491-2-0.rar](https://www.nexusmods.com/skyrim/mods/17491/?tab=files&file_id=1000025119)
 *  [D3DX9_42 - Wrapper v3-75795-3.zip](https://www.nexusmods.com/skyrim/mods/75795/?tab=files&file_id=1000207412)
