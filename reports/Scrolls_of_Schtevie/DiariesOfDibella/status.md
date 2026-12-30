@@ -1397,7 +1397,7 @@
 *  [Fluffworks Quality-56361-1-1f-1646241621.7z](https://www.nexusmods.com/skyrimspecialedition/mods/56361/?tab=files&file_id=267650)
 *  [Fluffy Beds and Bedrolls-93201-1-5-1724716620.rar](https://www.nexusmods.com/skyrimspecialedition/mods/93201/?tab=files&file_id=535717)
 *  [Fluffy Wall Mounted Animal Trophies 2k-90369-1-3-1711076364.rar](https://www.nexusmods.com/skyrimspecialedition/mods/90369/?tab=files&file_id=483006)
-*  [FlufyFox_SLAL_SE_C 3.7.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2197626&confirm=1&t=1&csrfKey=f7b56dc78b874ef67482619fb27f828b)
+*  [FlufyFox_SLAL_SE_C 3.7.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2203495&confirm=1&t=1&csrfKey=117ca61ee83dbfd326a64a793d93343b)
 *  [FlufyFox_SLAL_SE_Human 3.6.2.rar](https://www.loverslab.com/files/file/19463-flufyfox-slal-pack-update-27052024/?do=download&r=2197627&confirm=1&t=1&csrfKey=f7b56dc78b874ef67482619fb27f828b)
 *  [Flute Animation Fix-69609-1-3-1727765977.zip](https://www.nexusmods.com/skyrimspecialedition/mods/69609/?tab=files&file_id=547984)
 *  [For Honor in Skyrim-151478-1-8-1768709955.zip](https://www.nexusmods.com/skyrimspecialedition/mods/151478/?tab=files&file_id=710759)
