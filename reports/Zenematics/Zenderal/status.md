@@ -1108,6 +1108,6 @@
 *  [Xyn's Elemental Cloak Spells-59946-1-1-1639344775.rar](https://www.nexusmods.com/skyrimspecialedition/mods/59946/?tab=files&file_id=248643)
 *  [Zenderal - Grass Cache 1128 1 2026-11-03T00-48Z QgRn6NEjC.zip](https://www.nexusmods.com/enderalspecialedition/mods/1128/?tab=files&file_id=4703)
 *  [Zenderal - Grass Cache 1128 2 2026-12-30T15-52Z 8XgWVujpx.zip](https://www.nexusmods.com/enderalspecialedition/mods/1128/?tab=files&file_id=5010)
-*  [Zenderal - Patch Collection 1128 3.0.0 2026-12-30T15-47Z rovcxHndK.zip](https://www.nexusmods.com/enderalspecialedition/mods/1128/?tab=files&file_id=5009)
+*  [Zenderal - Patch Collection 1128 3.0.1 2026-12-30T18-29Z QgRn6NEGx.zip](https://www.nexusmods.com/enderalspecialedition/mods/1128/?tab=files&file_id=5013)
 *  [Zodd'S Tactiacal Crossbows 190415 1 2026-09-02T04-58Z uhRBKso7J.zip](https://www.nexusmods.com/skyrimspecialedition/mods/190415/?tab=files&file_id=799003)
 *  [Zodd'S Tactiacal Crossbows Sneak 190415 1 2026-09-02T04-58Z OyYrPu3A6.zip](https://www.nexusmods.com/skyrimspecialedition/mods/190415/?tab=files&file_id=799004)
