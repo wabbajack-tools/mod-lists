@@ -1477,7 +1477,7 @@
 *  [Survival Mode - Disable By Default-59049-1-0-0-1637864324.zip](https://www.nexusmods.com/skyrimspecialedition/mods/59049/?tab=files&file_id=244329)
 *  [Swindlers Den 110737 1.4 2026-08-02T19-55Z vlGiB971x.7z](https://www.nexusmods.com/skyrimspecialedition/mods/110737/?tab=files&file_id=784688)
 *  [Switch Camera During Dialogue-95269-1-0-1690012114.zip](https://www.nexusmods.com/skyrimspecialedition/mods/95269/?tab=files&file_id=409386)
-*  [Synthesis.zip](https://github.com/Mutagen-Modding/Synthesis/releases/download/0.37.1/Synthesis.zip)
+*  [Synthesis.zip](https://github.com/Mutagen-Modding/Synthesis/archive/refs/tags/0.37.1.zip)
 *  [Take a Nap-113255-1-02-1723980562.zip](https://www.nexusmods.com/skyrimspecialedition/mods/113255/?tab=files&file_id=532636)
 *  [Take a Seat - OAR Animations-54193-1-01-1685814645.zip](https://www.nexusmods.com/skyrimspecialedition/mods/54193/?tab=files&file_id=394681)
 *  [Talkative Dragon Priests (se-ae) - ESL version-83735-1-1675349918.rar](https://www.nexusmods.com/skyrimspecialedition/mods/83735/?tab=files&file_id=355548)
