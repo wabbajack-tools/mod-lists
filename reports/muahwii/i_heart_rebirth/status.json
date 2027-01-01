@@ -1,8 +1,8 @@
 {
   "MachineURL": "muahwii/i_heart_rebirth",
   "Name": "I Heart Rebirth: Director\u0027s Cut (OpenMW)",
-  "Version": "0.1.8",
-  "ModListHash": "UcuyJV6lWFQ=",
+  "Version": "0.1.11",
+  "ModListHash": "qa7JE+dcO8U=",
   "Archives": [
     {
       "Status": "Valid",
@@ -84,14 +84,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "ELSkanXk6Es=",
-        "Meta": "[General]\ndirectURL=https://gitlab.com/modding-openmw/distant-fixes-lua-edition/-/package_files/247672549/download",
-        "Name": "DistantFixesLuaEdition_1.4.7z",
-        "Size": 25694,
+        "Hash": "YJZy+I+LWQc=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=49278\nfileID=1000022863",
+        "Name": "KirelsInteriorWeatherCleanedandupdatedwithtes3cmd_V1.0Edit.7z",
+        "Size": 659558,
         "State": {
-          "$type": "HttpDownloader, Wabbajack.Lib",
-          "Headers": [],
-          "Url": "https://gitlab.com/modding-openmw/distant-fixes-lua-edition/-/package_files/247672549/download"
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Kirel",
+          "Description": "Plays weather sound effects in interior cells, but not in places like\n\ncaves, ruins, etc and places you wouldn\u0027t expect to hear them - all\n\nwith little or no FPS hit.",
+          "FileID": 1000022863,
+          "GameName": "Morrowind",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/49278/49278-1612480072-57112747.jpeg",
+          "IsNSFW": false,
+          "ModID": 49278,
+          "Name": "Kirel\u0027s Interior Weather",
+          "Version": "V1.0"
         }
       }
     },
@@ -112,21 +119,56 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "Dw9JwUiutXg=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=61122\nfileID=1000075270",
-        "Name": "Slim Enemy Bars 61122 1.2.2 2026-12-07T20-57Z kg1zgas5.zip",
-        "Size": 26090,
+        "Hash": "PFaQYWyqEdI=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=37795\nfileID=1000072939",
+        "Name": "Morrowind Rebirth 37795 7.2 2026-10-23T19-19Z nOlkOzNs.rar",
+        "Size": 284303129,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "fasmods",
-          "Description": "Vanilla-friendly floating health bars with exact look! Plug-and-play, configurable, slim code, good performance. OpenMW.",
-          "FileID": 1000075270,
+          "Author": "Trancemaster_1988",
+          "Description": "Morrowind Rebirth is a comprehensive overhaul of The Elder Scrolls III: Morrowind, designed to breathe new life into Vvardenfell through extensive world redesigns, expanded exploration, rebalanced gameplay, enhanced visuals, and a wealth of new content.",
+          "FileID": 1000072939,
           "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/61122/61122-1796728409-1281961411.jpg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/37795-1-1403543584.jpg",
+          "IsNSFW": true,
+          "ModID": 37795,
+          "Name": "Morrowind Rebirth",
+          "Version": "7.2"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "JQya1CTcDcg=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=55508\nfileID=1000072084",
+        "Name": "OpenMW Impact Effects 55508 1.8b 2026-10-09T19-11Z YUgrUZkv.zip",
+        "Size": 9771780,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "taitechnic",
+          "Description": "Adds visual effects and sounds when you hit objects in the world. For OpenMW 0.49 development version.",
+          "FileID": 1000072084,
+          "GameName": "Morrowind",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/55508/55508-1732926148-1534225161.png",
           "IsNSFW": false,
-          "ModID": 61122,
-          "Name": "Slim Enemy Bars - vanilla-style floating healthbars",
-          "Version": "1.2.2"
+          "ModID": 55508,
+          "Name": "OpenMW Impact Effects",
+          "Version": "1.0b"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "Sc4Z81dXJiU=",
+        "Meta": "[General]\ndirectURL=https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.8/IHeartRebirth_CoreFiles.zip",
+        "Name": "IHeartRebirth_CoreFiles.zip",
+        "Size": 2655594,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.8/IHeartRebirth_CoreFiles.zip"
         }
       }
     },
@@ -280,21 +322,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "8DxX3KZ+lCM=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=52237\nfileID=1000075882",
-        "Name": "MorrowindInteriorsProject_0.7.7.7z",
-        "Size": 54038024,
+        "Hash": "PyVQr31wokI=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=45886\nfileID=1000059262",
+        "Name": "GlowintheDahrk_3.3.0.7z",
+        "Size": 11433050,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "GrumblingVomit",
-          "Description": "Adds exteriors to all interior cells with windows. So far, Molag Mar, Caldera, Pelagiad, and Gnisis.",
-          "FileID": 1000075882,
+          "Author": "Melchior Dahrk and NullCascade",
+          "Description": "This is a modern, pluginless replacement of the old Windows Glow mods with many more features besides! Windows Glow suffered from every mod needing a patch to work with it. Glow in the Dahrk handles this automatically through the meshes themselves with a powerful code by NullCascade which can switch the visible portion of meshes on the fly.",
+          "FileID": 1000059262,
           "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/52237/52237-1693867225-212082577.jpeg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/45886/45886-1532322751-262693364.png",
           "IsNSFW": false,
-          "ModID": 52237,
-          "Name": "Morrowind Interiors Project",
-          "Version": "0.6"
+          "ModID": 45886,
+          "Name": "Glow in the Dahrk",
+          "Version": "3.2.2"
         }
       }
     },
@@ -322,27 +364,6 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "PFaQYWyqEdI=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=37795\nfileID=1000072939",
-        "Name": "Morrowind Rebirth 37795 7.2 2026-10-23T19-19Z nOlkOzNs.rar",
-        "Size": 284303129,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Trancemaster_1988",
-          "Description": "Morrowind Rebirth is a comprehensive overhaul of The Elder Scrolls III: Morrowind, designed to breathe new life into Vvardenfell through extensive world redesigns, expanded exploration, rebalanced gameplay, enhanced visuals, and a wealth of new content.",
-          "FileID": 1000072939,
-          "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/37795-1-1403543584.jpg",
-          "IsNSFW": true,
-          "ModID": 37795,
-          "Name": "Morrowind Rebirth",
-          "Version": "7.2"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
         "Hash": "fcW0UHiGXwo=",
         "Meta": "[General]\ngameName=morrowind\nmodID=43311\nfileID=1000002958",
         "Name": "Skies .IV-43311--IV.zip",
@@ -358,6 +379,104 @@
           "ModID": 43311,
           "Name": "skies .iv",
           "Version": "4.0"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "lDJ0uEO4FOg=",
+        "Meta": "[General]\ndirectURL=https://github.com/muahwii/Morrowind-Rebirth-HD-Textures/releases/download/v1.0.0/Morrowind_Rebirth_HD_Textures_v1.0.0.zip",
+        "Name": "Morrowind_Rebirth_HD_Textures_v1.0.0.zip",
+        "Size": 359252207,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://github.com/muahwii/Morrowind-Rebirth-HD-Textures/releases/download/v1.0.0/Morrowind_Rebirth_HD_Textures_v1.0.0.zip"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "3dWTq41LAfk=",
+        "Meta": "[General]\ndirectURL=https://github.com/muahwii/Morrowind-Rebirth-HD-Textures/releases/download/v1.0.0/Morrowind_Rebirth_Normal_Specular_Maps_v1.0.0.zip",
+        "Name": "Morrowind_Rebirth_Normal_Specular_Maps_v1.0.0.zip",
+        "Size": 783782636,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://github.com/muahwii/Morrowind-Rebirth-HD-Textures/releases/download/v1.0.0/Morrowind_Rebirth_Normal_Specular_Maps_v1.0.0.zip"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "jQwE+UAlj9Q=",
+        "Meta": "[General]\ndirectURL=https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/MET_Normal_Specular_Maps_Part1_v1.0.0.zip",
+        "Name": "MET_Normal_Specular_Maps_Part1_v1.0.0.zip",
+        "Size": 1027273465,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/MET_Normal_Specular_Maps_Part1_v1.0.0.zip"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "B15BdLcDdrI=",
+        "Meta": "[General]\ndirectURL=https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/MET_Normal_Specular_Maps_Part2_v1.0.0.zip",
+        "Name": "MET_Normal_Specular_Maps_Part2_v1.0.0.zip",
+        "Size": 1303011846,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/MET_Normal_Specular_Maps_Part2_v1.0.0.zip"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "U+dLRtCesDY=",
+        "Meta": "[General]\ndirectURL=https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/TamrielData_HD_Normal_Specular_Maps_Part1_v1.0.0.zip",
+        "Name": "TamrielData_HD_Normal_Specular_Maps_Part1_v1.0.0.zip",
+        "Size": 1631745434,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/TamrielData_HD_Normal_Specular_Maps_Part1_v1.0.0.zip"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "mMB4bmqg8As=",
+        "Meta": "[General]\ndirectURL=https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/TamrielData_HD_Normal_Specular_Maps_Part2_v1.0.0.zip",
+        "Name": "TamrielData_HD_Normal_Specular_Maps_Part2_v1.0.0.zip",
+        "Size": 1371178500,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/TamrielData_HD_Normal_Specular_Maps_Part2_v1.0.0.zip"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "W7Q6kYgyggk=",
+        "Meta": "[General]\ndirectURL=https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/TamrielData_HD_Normal_Specular_Maps_Part3_v1.0.0.zip",
+        "Name": "TamrielData_HD_Normal_Specular_Maps_Part3_v1.0.0.zip",
+        "Size": 1694948586,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/TamrielData_HD_Normal_Specular_Maps_Part3_v1.0.0.zip"
         }
       }
     },
@@ -400,27 +519,6 @@
           "ModID": 45399,
           "Name": "Project Atlas",
           "Version": "0.7.1"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "kfRb90IXc1I=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=44921\nfileID=1000070346",
-        "Name": "SkyMain_26.09a.7z",
-        "Size": 7663616,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "SHOTN Team",
-          "Description": "100\u002B quests, including new regional questlines for the Imperial Guilds, bounty hunting, and miscellaneous quests; 290\u002B exterior cells of hand-crafted landscape; 330\u002B interior cells, including the massive cities of Karthwasten and Dragonstar, towns, camps, and dozens of locations for you to loot in classic TES fashion.",
-          "FileID": 1000070346,
-          "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/44921-4-1493667940.png",
-          "IsNSFW": false,
-          "ModID": 44921,
-          "Name": "Skyrim Home Of The Nords",
-          "Version": "23.02"
         }
       }
     },
@@ -532,42 +630,56 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "PyVQr31wokI=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=45886\nfileID=1000059262",
-        "Name": "GlowintheDahrk_3.3.0.7z",
-        "Size": 11433050,
+        "Hash": "g+GVf9U/nTQ=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=49616\nfileID=1000024242",
+        "Name": "WeaponSheathingAdditions_1.1.7z",
+        "Size": 193276,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Melchior Dahrk and NullCascade",
-          "Description": "This is a modern, pluginless replacement of the old Windows Glow mods with many more features besides! Windows Glow suffered from every mod needing a patch to work with it. Glow in the Dahrk handles this automatically through the meshes themselves with a powerful code by NullCascade which can switch the visible portion of meshes on the fly.",
-          "FileID": 1000059262,
+          "Author": "Remiros",
+          "Description": "Adds sheaths to weapons that previously didn\u0027t have any",
+          "FileID": 1000024242,
           "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/45886/45886-1532322751-262693364.png",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/49616/49616-1619867403-603446324.png",
           "IsNSFW": false,
-          "ModID": 45886,
-          "Name": "Glow in the Dahrk",
-          "Version": "3.2.2"
+          "ModID": 49616,
+          "Name": "Weapon Sheathing Additions",
+          "Version": "1.1"
         }
       }
     },
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "LogEiwcLmaA=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=52237\nfileID=1000056095",
-        "Name": "MorrowindInteriorsProjectBloodmoon_0.7.5.7z",
-        "Size": 4466512,
+        "Hash": "ELSkanXk6Es=",
+        "Meta": "[General]\ndirectURL=https://gitlab.com/modding-openmw/distant-fixes-lua-edition/-/package_files/247672549/download",
+        "Name": "DistantFixesLuaEdition_1.4.7z",
+        "Size": 25694,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://gitlab.com/modding-openmw/distant-fixes-lua-edition/-/package_files/247672549/download"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "rdii6E6I03Y=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=50087\nfileID=1000043304",
+        "Name": "Nordsshutyourwindows_2.1.7z",
+        "Size": 3431374,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "GrumblingVomit",
-          "Description": "Adds exteriors to all interior cells with windows. So far, Molag Mar, Caldera, Pelagiad, and Gnisis.",
-          "FileID": 1000056095,
+          "Author": "Vegetto",
+          "Description": "Nord\u0027s windows have a wooden shutter, open in the day and closed at night.",
+          "FileID": 1000043304,
           "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/52237/52237-1693867225-212082577.jpeg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/50087/50087-1627577908-645793875.png",
           "IsNSFW": false,
-          "ModID": 52237,
-          "Name": "Morrowind Interiors Project",
-          "Version": "0.6"
+          "ModID": 50087,
+          "Name": "Nords shut your windows",
+          "Version": "1.4"
         }
       }
     },
@@ -637,27 +749,6 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "JQya1CTcDcg=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=55508\nfileID=1000072084",
-        "Name": "OpenMW Impact Effects 55508 1.8b 2026-10-09T19-11Z YUgrUZkv.zip",
-        "Size": 9771780,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "taitechnic",
-          "Description": "Adds visual effects and sounds when you hit objects in the world. For OpenMW 0.49 development version.",
-          "FileID": 1000072084,
-          "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/55508/55508-1732926148-1534225161.png",
-          "IsNSFW": false,
-          "ModID": 55508,
-          "Name": "OpenMW Impact Effects",
-          "Version": "1.0b"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
         "Hash": "IGo5ZrovTGI=",
         "Meta": "[General]\ngameName=morrowind\nmodID=54782\nfileID=1000074111",
         "Name": "OpenMW Dynamic Actors 54782 1.37e 2026-11-14T20-52Z ELHCLMIB.zip",
@@ -679,15 +770,15 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "/kJppFj6/9U=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=61426\nfileID=1000076895",
-        "Name": "TR And Morrowind Rebirth OpenMW Patch Hub 1.0.4 61426 5 2026-12-31T18-14Z zf8JfVb7.zip",
-        "Size": 2007931,
+        "Hash": "EZxtbyF/bVo=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=61426\nfileID=1000076905",
+        "Name": "TR And Morrowind Rebirth OpenMW Patch Hub 1.0.5 61426 7 2026-12-31T21-34Z AbOYbCIf.zip",
+        "Size": 2013142,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
           "Author": "muahwii",
           "Description": "383 pure OpenMW Lua (.omwscripts) compatibility patches for Tamriel Rebuilt and Morrowind Rebirth, plus SHOTN, PC, and TOTSP. Zero dirty ESPs, live FOMOD load-order auto-scan, and safe mid-save. Not tested with alot of Grass mods. working on patches. best used with I heart vanilla directors cut",
-          "FileID": 1000076895,
+          "FileID": 1000076905,
           "GameName": "Morrowind",
           "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/61426/61426-1798214031-753412914.jpg",
           "IsNSFW": false,
@@ -700,14 +791,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "Sc4Z81dXJiU=",
-        "Meta": "[General]\ndirectURL=https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.8/IHeartRebirth_CoreFiles.zip",
-        "Name": "IHeartRebirth_CoreFiles.zip",
-        "Size": 2655594,
+        "Hash": "ITHlow55khY=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=57698\nfileID=1000058741",
+        "Name": "Daedra Use Bound Equipment for OpenMW-57698-2-2-0-1764320414.7z",
+        "Size": 5389,
         "State": {
-          "$type": "HttpDownloader, Wabbajack.Lib",
-          "Headers": [],
-          "Url": "https://github.com/muahwii/I-Heart-Rebirth-Directors-Cut/releases/download/v0.1.8/IHeartRebirth_CoreFiles.zip"
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "alerom1612",
+          "Description": "Removes Daedra\u0027s weapons and armor after their death.",
+          "FileID": 1000058741,
+          "GameName": "Morrowind",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/57698/57698-1761570453-1087098508.png",
+          "IsNSFW": false,
+          "ModID": 57698,
+          "Name": "Daedra Use Bound Equipment for OpenMW",
+          "Version": "2.1.0"
         }
       }
     },
@@ -750,6 +848,27 @@
           "ModID": 46599,
           "Name": "Graphic Herbalism - MWSE and OpenMW Edition",
           "Version": "1.04"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "kfRb90IXc1I=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=44921\nfileID=1000070346",
+        "Name": "SkyMain_26.09a.7z",
+        "Size": 7663616,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "SHOTN Team",
+          "Description": "100\u002B quests, including new regional questlines for the Imperial Guilds, bounty hunting, and miscellaneous quests; 290\u002B exterior cells of hand-crafted landscape; 330\u002B interior cells, including the massive cities of Karthwasten and Dragonstar, towns, camps, and dozens of locations for you to loot in classic TES fashion.",
+          "FileID": 1000070346,
+          "GameName": "Morrowind",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/44921-4-1493667940.png",
+          "IsNSFW": false,
+          "ModID": 44921,
+          "Name": "Skyrim Home Of The Nords",
+          "Version": "23.02"
         }
       }
     },
@@ -840,6 +959,48 @@
     {
       "Status": "Valid",
       "Original": {
+        "Hash": "8DxX3KZ+lCM=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=52237\nfileID=1000075882",
+        "Name": "MorrowindInteriorsProject_0.7.7.7z",
+        "Size": 54038024,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "GrumblingVomit",
+          "Description": "Adds exteriors to all interior cells with windows. So far, Molag Mar, Caldera, Pelagiad, and Gnisis.",
+          "FileID": 1000075882,
+          "GameName": "Morrowind",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/52237/52237-1693867225-212082577.jpeg",
+          "IsNSFW": false,
+          "ModID": 52237,
+          "Name": "Morrowind Interiors Project",
+          "Version": "0.6"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "LogEiwcLmaA=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=52237\nfileID=1000056095",
+        "Name": "MorrowindInteriorsProjectBloodmoon_0.7.5.7z",
+        "Size": 4466512,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "GrumblingVomit",
+          "Description": "Adds exteriors to all interior cells with windows. So far, Molag Mar, Caldera, Pelagiad, and Gnisis.",
+          "FileID": 1000056095,
+          "GameName": "Morrowind",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/52237/52237-1693867225-212082577.jpeg",
+          "IsNSFW": false,
+          "ModID": 52237,
+          "Name": "Morrowind Interiors Project",
+          "Version": "0.6"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
         "Hash": "9LRFBPrphDw=",
         "Meta": "[General]\ngameName=morrowind\nmodID=50517\nfileID=1000076229",
         "Name": "Vapourmist 5.1.0 50517 5.1.0 2026-12-21T23-35Z 2G6yGZ8r.7z",
@@ -861,98 +1022,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "Jc+7nBLax0w=",
-        "Meta": "[General]\ndirectURL=https://gitlab.com/modding-openmw/harvest-lights/-/package_files/382509233/download",
-        "Name": "HarvestLights_1.8.7z",
-        "Size": 12908,
-        "State": {
-          "$type": "HttpDownloader, Wabbajack.Lib",
-          "Headers": [],
-          "Url": "https://gitlab.com/modding-openmw/harvest-lights/-/package_files/382509233/download"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "zJ34Yzo361o=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=60256\nfileID=1000071217",
-        "Name": "Max Yari Script Services (MSS) 60256 2 2026-09-25T22-06Z 5VduVakx.zip",
-        "Size": 4613,
+        "Hash": "Dw9JwUiutXg=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=61122\nfileID=1000075270",
+        "Name": "Slim Enemy Bars 61122 1.2.2 2026-12-07T20-57Z kg1zgas5.zip",
+        "Size": 26090,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "MaxYari",
-          "Description": "A shared script library that many of my mods require. Shares the data between different mods reducing the amount of engine requests they do and potentially improving performance.",
-          "FileID": 1000071217,
+          "Author": "fasmods",
+          "Description": "Vanilla-friendly floating health bars with exact look! Plug-and-play, configurable, slim code, good performance. OpenMW.",
+          "FileID": 1000075270,
           "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/60256/60256-1789732764-228299813.png",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/61122/61122-1796728409-1281961411.jpg",
           "IsNSFW": false,
-          "ModID": 60256,
-          "Name": "Max Yari\u0027s Script Services",
-          "Version": "1"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "++Ixq5cOp8U=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=44922\nfileID=1000070347",
-        "Name": "CyrMain_26.09a.7z",
-        "Size": 12342755,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "ProvinceCyrodiil",
-          "Description": "PRE-ALPHA. Located between the great ports of Cyrodiil, Hammerfell, Valenwood and Summerset, the isle of Stirk offers a safe harbor to the many trade ships that sail on the wide Abecean Sea. Though poor and provincial compared to the mighty cities of Cyrodiil, the island thrives on passing trade and the rich fishing grounds that surround it.",
-          "FileID": 1000070347,
-          "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/44922-10-1493673501.png",
-          "IsNSFW": false,
-          "ModID": 44922,
-          "Name": "Province Cyrodiil",
-          "Version": "22.12"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "ITHlow55khY=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=57698\nfileID=1000058741",
-        "Name": "Daedra Use Bound Equipment for OpenMW-57698-2-2-0-1764320414.7z",
-        "Size": 5389,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "alerom1612",
-          "Description": "Removes Daedra\u0027s weapons and armor after their death.",
-          "FileID": 1000058741,
-          "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/57698/57698-1761570453-1087098508.png",
-          "IsNSFW": false,
-          "ModID": 57698,
-          "Name": "Daedra Use Bound Equipment for OpenMW",
-          "Version": "2.1.0"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "rdii6E6I03Y=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=50087\nfileID=1000043304",
-        "Name": "Nordsshutyourwindows_2.1.7z",
-        "Size": 3431374,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Vegetto",
-          "Description": "Nord\u0027s windows have a wooden shutter, open in the day and closed at night.",
-          "FileID": 1000043304,
-          "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/50087/50087-1627577908-645793875.png",
-          "IsNSFW": false,
-          "ModID": 50087,
-          "Name": "Nords shut your windows",
-          "Version": "1.4"
+          "ModID": 61122,
+          "Name": "Slim Enemy Bars - vanilla-style floating healthbars",
+          "Version": "1.2.2"
         }
       }
     },
@@ -980,42 +1064,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "rqrt11U3SbY=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=54784\nfileID=1000045374",
-        "Name": "DistantEbonTower_1.0.7z",
-        "Size": 26752,
+        "Hash": "zJ34Yzo361o=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=60256\nfileID=1000071217",
+        "Name": "Max Yari Script Services (MSS) 60256 2 2026-09-25T22-06Z 5VduVakx.zip",
+        "Size": 4613,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "GrumblingVomit",
-          "Description": "Makes the mesh underneath Ebon Tower larger so it renders from farther away in OpenMW.",
-          "FileID": 1000045374,
+          "Author": "MaxYari",
+          "Description": "A shared script library that many of my mods require. Shares the data between different mods reducing the amount of engine requests they do and potentially improving performance.",
+          "FileID": 1000071217,
           "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/54784/54784-1717367170-1481339454.jpeg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/60256/60256-1789732764-228299813.png",
           "IsNSFW": false,
-          "ModID": 54784,
-          "Name": "Distant Ebon Tower for OpenMW",
-          "Version": "1.0"
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "xWHj/QscN/A=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=47588\nfileID=1000022864",
-        "Name": "ExpansionDelay_1.3.7z",
-        "Size": 6438,
-        "State": {
-          "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Half11",
-          "Description": "This mod fixes Bethesda\u0027s overly enthusiastic expansion hooks by delaying the Dark Brotherhood attacks (for Tribunal) and limiting intrustive dialogue topics to a few NPCs (Bloodmoon).",
-          "FileID": 1000022864,
-          "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/47588/47588-1581374365-1608782573.png",
-          "IsNSFW": false,
-          "ModID": 47588,
-          "Name": "Expansion Delay",
-          "Version": "1.3"
+          "ModID": 60256,
+          "Name": "Max Yari\u0027s Script Services",
+          "Version": "1"
         }
       }
     },
@@ -1043,21 +1106,70 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "g+GVf9U/nTQ=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=49616\nfileID=1000024242",
-        "Name": "WeaponSheathingAdditions_1.1.7z",
-        "Size": 193276,
+        "Hash": "++Ixq5cOp8U=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=44922\nfileID=1000070347",
+        "Name": "CyrMain_26.09a.7z",
+        "Size": 12342755,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Remiros",
-          "Description": "Adds sheaths to weapons that previously didn\u0027t have any",
-          "FileID": 1000024242,
+          "Author": "ProvinceCyrodiil",
+          "Description": "PRE-ALPHA. Located between the great ports of Cyrodiil, Hammerfell, Valenwood and Summerset, the isle of Stirk offers a safe harbor to the many trade ships that sail on the wide Abecean Sea. Though poor and provincial compared to the mighty cities of Cyrodiil, the island thrives on passing trade and the rich fishing grounds that surround it.",
+          "FileID": 1000070347,
           "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/49616/49616-1619867403-603446324.png",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/44922-10-1493673501.png",
           "IsNSFW": false,
-          "ModID": 49616,
-          "Name": "Weapon Sheathing Additions",
-          "Version": "1.1"
+          "ModID": 44922,
+          "Name": "Province Cyrodiil",
+          "Version": "22.12"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "Jc+7nBLax0w=",
+        "Meta": "[General]\ndirectURL=https://gitlab.com/modding-openmw/harvest-lights/-/package_files/382509233/download",
+        "Name": "HarvestLights_1.8.7z",
+        "Size": 12908,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://gitlab.com/modding-openmw/harvest-lights/-/package_files/382509233/download"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "5jBxEgvVa+E=",
+        "Meta": "[General]\ndirectURL=https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/IHR_Prebuilt_Navmesh_v1.0.0.zip",
+        "Name": "IHR_Prebuilt_Navmesh_v1.0.0.zip",
+        "Size": 962618713,
+        "State": {
+          "$type": "HttpDownloader, Wabbajack.Lib",
+          "Headers": [],
+          "Url": "https://github.com/muahwii/OpenMW-PBR-Normal-Specular-Maps/releases/download/v1.0.0/IHR_Prebuilt_Navmesh_v1.0.0.zip"
+        }
+      }
+    },
+    {
+      "Status": "Valid",
+      "Original": {
+        "Hash": "xWHj/QscN/A=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=47588\nfileID=1000022864",
+        "Name": "ExpansionDelay_1.3.7z",
+        "Size": 6438,
+        "State": {
+          "$type": "NexusDownloader, Wabbajack.Lib",
+          "Author": "Half11",
+          "Description": "This mod fixes Bethesda\u0027s overly enthusiastic expansion hooks by delaying the Dark Brotherhood attacks (for Tribunal) and limiting intrustive dialogue topics to a few NPCs (Bloodmoon).",
+          "FileID": 1000022864,
+          "GameName": "Morrowind",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/47588/47588-1581374365-1608782573.png",
+          "IsNSFW": false,
+          "ModID": 47588,
+          "Name": "Expansion Delay",
+          "Version": "1.3"
         }
       }
     },
@@ -1127,37 +1239,21 @@
     {
       "Status": "Valid",
       "Original": {
-        "Hash": "pFPJ9f2pE/g=",
-        "Meta": "[General]\ngameName=Morrowind\ngameFile=Morrowind.ini",
-        "Name": "Morrowind.ini",
-        "Size": 26797,
-        "State": {
-          "$type": "GameFileSourceDownloader, Wabbajack.Lib",
-          "Game": "Morrowind",
-          "GameFile": "Morrowind.ini",
-          "GameVersion": "1.6.1820",
-          "Hash": "pFPJ9f2pE/g="
-        }
-      }
-    },
-    {
-      "Status": "Valid",
-      "Original": {
-        "Hash": "YJZy+I+LWQc=",
-        "Meta": "[General]\ngameName=morrowind\nmodID=49278\nfileID=1000022863",
-        "Name": "KirelsInteriorWeatherCleanedandupdatedwithtes3cmd_V1.0Edit.7z",
-        "Size": 659558,
+        "Hash": "rqrt11U3SbY=",
+        "Meta": "[General]\ngameName=morrowind\nmodID=54784\nfileID=1000045374",
+        "Name": "DistantEbonTower_1.0.7z",
+        "Size": 26752,
         "State": {
           "$type": "NexusDownloader, Wabbajack.Lib",
-          "Author": "Kirel",
-          "Description": "Plays weather sound effects in interior cells, but not in places like\n\ncaves, ruins, etc and places you wouldn\u0027t expect to hear them - all\n\nwith little or no FPS hit.",
-          "FileID": 1000022863,
+          "Author": "GrumblingVomit",
+          "Description": "Makes the mesh underneath Ebon Tower larger so it renders from farther away in OpenMW.",
+          "FileID": 1000045374,
           "GameName": "Morrowind",
-          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/49278/49278-1612480072-57112747.jpeg",
+          "ImageURL": "https://staticdelivery.nexusmods.com/mods/100/images/54784/54784-1717367170-1481339454.jpeg",
           "IsNSFW": false,
-          "ModID": 49278,
-          "Name": "Kirel\u0027s Interior Weather",
-          "Version": "V1.0"
+          "ModID": 54784,
+          "Name": "Distant Ebon Tower for OpenMW",
+          "Version": "1.0"
         }
       }
     },
